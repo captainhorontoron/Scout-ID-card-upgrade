@@ -3,12 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Auto Bangladesh Scouts ID Card - AD0154</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@700&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <title>Bangladesh Scouts ID Card - AD0154</title>
 
   <style>
     :root {
@@ -26,24 +21,6 @@
       --color-label: #636261;         /* লেবেল ও Issue Date: */
       --color-return: #424242;        /* "if found..." লেখা */
       --color-white: #FFFFFF;         /* হেডার ও ফুটার */
-
-      /* Exact Font Sizes */
-      --fs-header-bn: 27px;
-      --fs-header-en: 19px;
-      --fs-name: 22px;
-      --fs-role: 14.5px;
-      --fs-group: 16.5px;
-      --fs-district: 13px;
-      --fs-bs-label: 15px;
-      --fs-bs-id: 21px;
-      --fs-expire: 15.5px;
-
-      --fs-back-label: 13.5px;
-      --fs-back-value: 16.5px;
-      --fs-address: 14px;
-      --fs-issue: 14.5px;
-      --fs-return: 13px;
-      --fs-footer: 19px;
     }
 
     * {
@@ -54,11 +31,11 @@
 
     body {
       background: #E5E7EB;
-      font-family: 'DejaVu Sans', Verdana, 'Noto Sans', sans-serif;
+      font-family: 'DejaVu Sans', Verdana, -apple-system, BlinkMacSystemFont, sans-serif;
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 18px 12px 40px;
+      padding: 16px 10px 40px;
       gap: 16px;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
@@ -71,7 +48,7 @@
       background: #FFFFFF;
       padding: 14px;
       border-radius: 10px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -99,7 +76,7 @@
       background: var(--scout-purple);
       color: #FFFFFF;
       border: none;
-      padding: 9px 15px;
+      padding: 10px 16px;
       border-radius: 6px;
       font-family: inherit;
       font-size: 13px;
@@ -119,10 +96,11 @@
       min-height: 16px;
     }
 
-    /* ================= RESPONSIVE STAGE (NO TEXT BREAKING ON MOBILE) ================= */
+    /* ================= CARD WRAPPER ================= */
     #previewStage {
-      position: relative;
-      overflow: hidden;
+      width: 100%;
+      display: flex;
+      justify-content: center;
     }
 
     .card-wrapper {
@@ -130,8 +108,10 @@
       flex-direction: column;
       gap: 10px;
       width: 540px;
+      min-width: 540px;
       background: #FFFFFF;
       padding: 12px;
+      transform-origin: top center;
     }
 
     .id-card {
@@ -161,4 +141,378 @@
       height: 60px;
       border-radius: 50%;
       background: #FFFFFF;
-      overflow
+      overflow: hidden;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-ring img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .header-titles {
+      color: var(--color-white);
+      line-height: 1.12;
+      white-space: nowrap;
+    }
+
+    .header-bn {
+      font-size: 27px;
+      font-weight: 700;
+      color: var(--color-white);
+    }
+
+    .header-en {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      margin-top: 2px;
+      color: var(--color-white);
+    }
+
+    .blood-drop {
+      position: relative;
+      width: 44px;
+      height: 54px;
+      flex-shrink: 0;
+    }
+
+    .blood-drop svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .blood-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-top: 13px;
+      color: var(--color-white);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .stripe-green {
+      height: 11px;
+      background: var(--scout-green);
+    }
+
+    .stripe-purple {
+      height: 11px;
+      background: var(--scout-purple);
+    }
+
+    .front-body {
+      padding: 16px 20px 12px 16px;
+      display: grid;
+      grid-template-columns: 132px 1fr;
+      gap: 16px;
+    }
+
+    .left-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .photo-box {
+      width: 126px;
+      height: 132px;
+      overflow: hidden;
+      background: #F3F4F6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #9CA3AF;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .bs-id-label {
+      margin-top: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--color-black);
+    }
+
+    .bs-id-badge {
+      margin-top: 4px;
+      background: var(--scout-purple);
+      color: var(--color-white);
+      font-size: 21px;
+      font-weight: 700;
+      padding: 6px 20px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding-top: 6px;
+      min-width: 0;
+    }
+
+    .member-name {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--color-black);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .member-role {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--color-role);
+      margin-top: 4px;
+      white-space: nowrap;
+    }
+
+    .member-group {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--color-group);
+      margin-top: 12px;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+
+    .member-district {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-district);
+      margin-top: 6px;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+
+    .expire-date {
+      text-align: right;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--color-expire);
+      margin-top: 42px;
+      white-space: nowrap;
+    }
+
+    /* ================= BACK SIDE ================= */
+    .back-body {
+      padding: 16px 22px 10px 26px;
+    }
+
+    .back-top {
+      display: grid;
+      grid-template-columns: 1fr 140px;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .info-group {
+      margin-bottom: 10px;
+    }
+
+    .info-label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--color-label);
+      margin-bottom: 2px;
+    }
+
+    .info-value {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--color-black);
+      line-height: 1.22;
+      white-space: nowrap;
+    }
+
+    .info-address-wrap {
+      margin-top: 14px;
+    }
+
+    .info-address {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-black);
+      margin-top: 10px;
+      white-space: nowrap;
+    }
+
+    .qr-box {
+      width: 138px;
+      height: 138px;
+      justify-self: end;
+      margin-top: 6px;
+      background: #F3F4F6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #9CA3AF;
+    }
+
+    .qr-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .back-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-top: 34px;
+    }
+
+    .issue-date {
+      font-size: 14.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .issue-date .label {
+      color: var(--color-label);
+    }
+
+    .issue-date .date {
+      color: var(--color-black);
+    }
+
+    .return-note {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--color-return);
+      line-height: 1.3;
+    }
+
+    .back-footer {
+      background: var(--scout-green);
+      color: var(--color-white);
+      text-align: center;
+      padding: 6px 12px;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    @media print {
+      body { background: #FFFFFF; padding: 0; }
+      .control-panel { display: none; }
+      .card-wrapper { transform: none !important; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="control-panel">
+    <h3>Auto ID Card Upgrader</h3>
+    <p>১ম আইডি কার্ডের ছবিটা আপলোড করো — লোগো, ছবি ও QR কোড অটোমেটিক বসে যাবে।</p>
+
+    <div class="btn-row">
+      <label for="cardUpload" class="upload-label">1. Upload 1st ID Card</label>
+      <input type="file" id="cardUpload" accept="image/*" />
+      <button class="action-btn green" onclick="downloadHD()">2. Download HD PNG</button>
+      <button class="action-btn dark" onclick="window.print()">Print / PDF</button>
+    </div>
+
+    <div class="status-msg" id="statusMsg"></div>
+  </div>
+
+  <div id="previewStage">
+    <div class="card-wrapper" id="captureArea">
+
+      <!-- FRONT CARD -->
+      <div class="id-card">
+        <div class="front-header">
+          <div class="header-left">
+            <div class="logo-ring" id="logoContainer">
+              <span style="font-size:10px;color:#666;">Logo</span>
+            </div>
+            <div class="header-titles">
+              <div class="header-bn">বাংলাদেশ স্কাউটস</div>
+              <div class="header-en">BANGLADESH SCOUTS</div>
+            </div>
+          </div>
+
+          <div class="blood-drop">
+            <svg viewBox="0 0 64 80" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 4 C32 4 6 36 6 52 C6 66.36 17.64 78 32 78 C46.36 78 58 66.36 58 52 C58 36 32 4 32 4 Z"
+                    fill="#D62828" stroke="#FFFFFF" stroke-width="2.5"/>
+            </svg>
+            <span class="blood-text" contenteditable="true" spellcheck="false">A+</span>
+          </div>
+        </div>
+
+        <div class="stripe-green"></div>
+
+        <div class="front-body">
+          <div class="left-col">
+            <div class="photo-box" id="photoContainer">Photo</div>
+            <div class="bs-id-label">BS ID</div>
+            <div class="bs-id-badge" contenteditable="true" spellcheck="false">AD0154</div>
+          </div>
+
+          <div class="right-col">
+            <div>
+              <div class="member-name" contenteditable="true" spellcheck="false">Shahriar Ahmed</div>
+              <div class="member-role" contenteditable="true" spellcheck="false">Rover Scout</div>
+              <div class="member-group" contenteditable="true" spellcheck="false">Friends Open Scout Group, Dhaka</div>
+              <div class="member-district" contenteditable="true" spellcheck="false">Bangladesh Scouts, Dhaka District Rover</div>
+            </div>
+
+            <div class="expire-date" contenteditable="true" spellcheck="false">Expire Date: 31 Dec, 2031</div>
+          </div>
+        </div>
+
+        <div class="stripe-green"></div>
+      </div>
+
+      <!-- BACK CARD -->
+      <div class="id-card">
+        <div class="stripe-purple"></div>
+
+        <div class="back-body">
+          <div class="back-top">
+            <div>
+              <div class="info-group">
+                <div class="info-label">Father's Name</div>
+                <div class="info-value" contenteditable="true" spellcheck="false">Jahangir Hossain Bepari</div>
+              </div>
+
+              <div class="info-group">
+                <div class="info-label">Mother's Name</div>
+                <div class="info-value" contenteditable="true" spellcheck="false">Suraiya Akter Josna</div>
+              </div>
+
+              <div class="info-group">
+                <div class="info-label">Contact Number</div>
+                <div class="info-value" contenteditable="true" spellcheck="false">01533151948</div>
+              </div>
+
+              <div class="info-address-wrap">
+                <div class="info-label">Present Address</div>
+                <div class="info-address" contenteditable="true" spellcheck="false">Holan, 01, Dakshin Khan, Dhaka</div>
+              </div>
+            </div>
+
+            <div class="qr-box" id="qrContainer">QR Code</div>
+          </div>
+
+          <div class="back-bottom">
+            <div class="issue-date">
+              <span class="label">Issue Date:</span>
+              <span class="date" contenteditable="true"
