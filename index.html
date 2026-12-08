@@ -3,24 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bangladesh Scouts ID Card - AD0154</title>
-
+  <title>Shahriar Ahmed - Europass CV (Excelia Hotel Management)</title>
   <style>
     :root {
-      /* Official Card Theme Colors */
-      --scout-purple: #7B1E7E;
-      --scout-green: #0E8547;
-      --blood-red: #D62828;
-
-      /* Exact Requested Text Colors */
-      --color-black: #000000;         /* নাম ও মূল তথ্য */
-      --color-role: #195014;          /* Rover Scout */
-      --color-group: #0B0994;         /* গ্রুপের নাম */
-      --color-district: #04014F;      /* Dhaka District Rover */
-      --color-expire: #BB1E1B;        /* Expire Date */
-      --color-label: #636261;         /* লেবেল ও Issue Date: */
-      --color-return: #424242;        /* "if found..." লেখা */
-      --color-white: #FFFFFF;         /* হেডার ও ফুটার */
+      --eu-navy: #0e4194;
+      --eu-blue: #1d5b9b;
+      --eu-light: #f0f4fa;
+      --text-main: #1f2328;
+      --text-muted: #525860;
+      --border: #d8dee6;
+      --white: #ffffff;
     }
 
     * {
@@ -30,489 +22,587 @@
     }
 
     body {
-      background: #E5E7EB;
-      font-family: 'DejaVu Sans', Verdana, -apple-system, BlinkMacSystemFont, sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 16px 10px 40px;
-      gap: 16px;
+      background: #e9edf2;
+      color: var(--text-main);
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 9.6pt;
+      line-height: 1.42;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
 
-    /* ================= CONTROL PANEL ================= */
-    .control-panel {
-      width: 540px;
-      max-width: 100%;
-      background: #FFFFFF;
-      padding: 14px;
-      border-radius: 10px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      text-align: center;
-    }
-
-    .control-panel h3 {
-      font-size: 15.5px;
-      color: #111827;
-    }
-
-    .control-panel p {
-      font-size: 12.5px;
-      color: #4B5563;
-    }
-
-    .btn-row {
-      display: flex;
-      gap: 8px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .upload-label, .action-btn {
-      background: var(--scout-purple);
-      color: #FFFFFF;
-      border: none;
-      padding: 10px 16px;
+    /* Screen-only control bar */
+    .toolbar {
+      max-width: 210mm;
+      margin: 14px auto 10px;
+      padding: 10px 14px;
+      background: var(--eu-navy);
+      color: #ffffff;
       border-radius: 6px;
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-block;
-    }
-
-    .action-btn.green { background: var(--scout-green); }
-    .action-btn.dark { background: #1F2937; }
-    #cardUpload { display: none; }
-
-    .status-msg {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--scout-green);
-      min-height: 16px;
-    }
-
-    /* ================= CARD WRAPPER ================= */
-    #previewStage {
-      width: 100%;
       display: flex;
-      justify-content: center;
-    }
-
-    .card-wrapper {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      width: 540px;
-      min-width: 540px;
-      background: #FFFFFF;
-      padding: 12px;
-      transform-origin: top center;
-    }
-
-    .id-card {
-      width: 100%;
-      background: #FFFFFF;
-      overflow: hidden;
-      border: 1px solid #E5E7EB;
-    }
-
-    /* ================= FRONT SIDE ================= */
-    .front-header {
-      background: var(--scout-purple);
-      padding: 10px 20px 10px 24px;
-      display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn {
+      background: #ffffff;
+      color: var(--eu-navy);
+      border: none;
+      padding: 7px 13px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #e6eef9;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* A4 Page Container */
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 24px;
+      background: var(--white);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+      padding: 13mm 15mm 14mm;
+    }
+
+    /* Header */
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 11px;
+      border-bottom: 2.5px solid var(--eu-navy);
+      margin-bottom: 13px;
     }
 
     .header-left {
-      display: flex;
-      align-items: center;
-      gap: 14px;
+      flex: 1;
     }
 
-    .logo-ring {
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      background: #FFFFFF;
-      overflow: hidden;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .logo-ring img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .header-titles {
-      color: var(--color-white);
-      line-height: 1.12;
-      white-space: nowrap;
-    }
-
-    .header-bn {
-      font-size: 27px;
+    .eu-tag {
+      font-size: 8.5pt;
       font-weight: 700;
-      color: var(--color-white);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--eu-blue);
+      margin-bottom: 3px;
     }
 
-    .header-en {
-      font-size: 19px;
+    .candidate-name {
+      font-size: 20pt;
       font-weight: 700;
-      letter-spacing: 0.6px;
-      margin-top: 2px;
-      color: var(--color-white);
+      color: var(--eu-navy);
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      margin-bottom: 6px;
     }
 
-    .blood-drop {
-      position: relative;
-      width: 44px;
-      height: 54px;
-      flex-shrink: 0;
-    }
-
-    .blood-drop svg {
-      width: 100%;
-      height: 100%;
-    }
-
-    .blood-text {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding-top: 13px;
-      color: var(--color-white);
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    .stripe-green {
-      height: 11px;
-      background: var(--scout-green);
-    }
-
-    .stripe-purple {
-      height: 11px;
-      background: var(--scout-purple);
-    }
-
-    .front-body {
-      padding: 16px 20px 12px 16px;
+    .contact-grid {
       display: grid;
-      grid-template-columns: 132px 1fr;
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 3px 16px;
+      font-size: 8.8pt;
+      color: var(--text-main);
     }
 
-    .left-col {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
+    .contact-item strong {
+      color: var(--eu-navy);
+      font-weight: 600;
+    }
+
+    .contact-item a {
+      color: var(--eu-blue);
+      text-decoration: none;
     }
 
     .photo-box {
-      width: 126px;
-      height: 132px;
+      width: 32mm;
+      height: 40mm;
+      border: 1px solid var(--border);
+      border-radius: 3px;
       overflow: hidden;
-      background: #F3F4F6;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      color: #9CA3AF;
+      flex-shrink: 0;
+      display: none;
+      background: #f8f9fb;
+    }
+
+    .photo-box.has-photo {
+      display: block;
     }
 
     .photo-box img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
     }
 
-    .bs-id-label {
-      margin-top: 10px;
-      font-size: 15px;
+    /* Sections */
+    .section {
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 10.5pt;
       font-weight: 700;
-      color: var(--color-black);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--eu-navy);
+      background: var(--eu-light);
+      border-left: 3.5px solid var(--eu-navy);
+      padding: 4px 8px;
+      margin-bottom: 8px;
     }
 
-    .bs-id-badge {
-      margin-top: 4px;
-      background: var(--scout-purple);
-      color: var(--color-white);
-      font-size: 21px;
-      font-weight: 700;
-      padding: 6px 20px;
-      border-radius: 999px;
-      letter-spacing: 0.4px;
+    .about-text {
+      text-align: justify;
+      color: var(--text-main);
+      padding: 0 2px;
     }
 
-    .right-col {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding-top: 6px;
-      min-width: 0;
-    }
-
-    .member-name {
-      font-size: 22px;
-      font-weight: 700;
-      color: var(--color-black);
-      line-height: 1.2;
-      white-space: nowrap;
-    }
-
-    .member-role {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--color-role);
-      margin-top: 4px;
-      white-space: nowrap;
-    }
-
-    .member-group {
-      font-size: 16.5px;
-      font-weight: 700;
-      color: var(--color-group);
-      margin-top: 12px;
-      line-height: 1.3;
-      white-space: nowrap;
-    }
-
-    .member-district {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--color-district);
-      margin-top: 6px;
-      line-height: 1.3;
-      white-space: nowrap;
-    }
-
-    .expire-date {
-      text-align: right;
-      font-size: 15.5px;
-      font-weight: 700;
-      color: var(--color-expire);
-      margin-top: 42px;
-      white-space: nowrap;
-    }
-
-    /* ================= BACK SIDE ================= */
-    .back-body {
-      padding: 16px 22px 10px 26px;
-    }
-
-    .back-top {
+    /* Two-column Europass entries */
+    .entry {
       display: grid;
-      grid-template-columns: 1fr 140px;
-      gap: 12px;
-      align-items: start;
+      grid-template-columns: 36mm 1fr;
+      gap: 10px;
+      margin-bottom: 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
-    .info-group {
-      margin-bottom: 10px;
+    .entry:last-child {
+      margin-bottom: 0;
     }
 
-    .info-label {
-      font-size: 13.5px;
+    .entry-meta {
+      font-size: 8.4pt;
+      color: var(--text-muted);
+      line-height: 1.35;
+      padding-top: 1px;
+    }
+
+    .entry-date {
       font-weight: 700;
-      color: var(--color-label);
-      margin-bottom: 2px;
+      color: var(--eu-blue);
+      display: block;
     }
 
-    .info-value {
-      font-size: 16.5px;
+    .entry-title {
+      font-size: 9.8pt;
       font-weight: 700;
-      color: var(--color-black);
-      line-height: 1.22;
-      white-space: nowrap;
-    }
-
-    .info-address-wrap {
-      margin-top: 14px;
-    }
-
-    .info-address {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--color-black);
-      margin-top: 10px;
-      white-space: nowrap;
-    }
-
-    .qr-box {
-      width: 138px;
-      height: 138px;
-      justify-self: end;
-      margin-top: 6px;
-      background: #F3F4F6;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      color: #9CA3AF;
-    }
-
-    .qr-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .back-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-top: 34px;
-    }
-
-    .issue-date {
-      font-size: 14.5px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .issue-date .label {
-      color: var(--color-label);
-    }
-
-    .issue-date .date {
-      color: var(--color-black);
-    }
-
-    .return-note {
-      text-align: center;
-      font-size: 13px;
-      font-weight: 400;
-      color: var(--color-return);
+      color: var(--text-main);
       line-height: 1.3;
     }
 
-    .back-footer {
-      background: var(--scout-green);
-      color: var(--color-white);
+    .entry-org {
+      font-size: 9pt;
+      font-weight: 600;
+      color: var(--eu-blue);
+      margin-bottom: 3px;
+    }
+
+    .entry-sub {
+      font-size: 8.6pt;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .entry-list {
+      margin-left: 14px;
+      margin-top: 2px;
+    }
+
+    .entry-list li {
+      margin-bottom: 2.5px;
+    }
+
+    /* Language Table */
+    .mother-tongue {
+      font-size: 9pt;
+      margin-bottom: 6px;
+    }
+
+    .lang-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.5pt;
+      margin-bottom: 4px;
+    }
+
+    .lang-table th,
+    .lang-table td {
+      border: 1px solid var(--border);
+      padding: 4px 6px;
       text-align: center;
-      padding: 6px 12px;
-      font-size: 19px;
+      vertical-align: middle;
+    }
+
+    .lang-table th {
+      background: var(--eu-light);
+      color: var(--eu-navy);
       font-weight: 700;
-      letter-spacing: 0.3px;
+    }
+
+    .lang-table td:first-child,
+    .lang-table td:last-child,
+    .lang-table th:first-child,
+    .lang-table th:last-child {
+      text-align: left;
+    }
+
+    .cefr-note {
+      font-size: 7.8pt;
+      color: var(--text-muted);
+    }
+
+    /* Compact lists for skills, honours, references */
+    .simple-list {
+      margin-left: 15px;
+    }
+
+    .simple-list li {
+      margin-bottom: 3.5px;
+      break-inside: avoid;
+    }
+
+    .simple-list strong {
+      color: var(--text-main);
+    }
+
+    /* Print rules */
+    @page {
+      size: A4;
+      margin: 12mm 14mm;
     }
 
     @media print {
-      body { background: #FFFFFF; padding: 0; }
-      .control-panel { display: none; }
-      .card-wrapper { transform: none !important; padding: 0; }
+      body {
+        background: #ffffff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
     }
   </style>
 </head>
 <body>
 
-  <div class="control-panel">
-    <h3>Auto ID Card Upgrader</h3>
-    <p>১ম আইডি কার্ডের ছবিটা আপলোড করো — লোগো, ছবি ও QR কোড অটোমেটিক বসে যাবে।</p>
-
-    <div class="btn-row">
-      <label for="cardUpload" class="upload-label">1. Upload 1st ID Card</label>
-      <input type="file" id="cardUpload" accept="image/*" />
-      <button class="action-btn green" onclick="downloadHD()">2. Download HD PNG</button>
-      <button class="action-btn dark" onclick="window.print()">Print / PDF</button>
+  <div class="toolbar">
+    <div><strong>Europass CV Ready</strong> — Save as A4 PDF (Margins: None, Background Graphics: ON)</div>
+    <div class="toolbar-actions">
+      <input type="file" id="photoInput" accept="image/*" style="display:none;" />
+      <button type="button" class="btn btn-secondary" onclick="document.getElementById('photoInput').click()">+ Add Formal Photo (Optional)</button>
+      <button type="button" class="btn btn-secondary" id="removePhotoBtn" style="display:none;" onclick="removePhoto()">Remove Photo</button>
+      <button type="button" class="btn" onclick="window.print()">Save / Print as PDF</button>
     </div>
-
-    <div class="status-msg" id="statusMsg"></div>
   </div>
 
-  <div id="previewStage">
-    <div class="card-wrapper" id="captureArea">
-
-      <!-- FRONT CARD -->
-      <div class="id-card">
-        <div class="front-header">
-          <div class="header-left">
-            <div class="logo-ring" id="logoContainer">
-              <span style="font-size:10px;color:#666;">Logo</span>
-            </div>
-            <div class="header-titles">
-              <div class="header-bn">বাংলাদেশ স্কাউটস</div>
-              <div class="header-en">BANGLADESH SCOUTS</div>
-            </div>
-          </div>
-
-          <div class="blood-drop">
-            <svg viewBox="0 0 64 80" xmlns="http://www.w3.org/2000/svg">
-              <path d="M32 4 C32 4 6 36 6 52 C6 66.36 17.64 78 32 78 C46.36 78 58 66.36 58 52 C58 36 32 4 32 4 Z"
-                    fill="#D62828" stroke="#FFFFFF" stroke-width="2.5"/>
-            </svg>
-            <span class="blood-text" contenteditable="true" spellcheck="false">A+</span>
-          </div>
+  <main class="page">
+    <!-- HEADER -->
+    <header class="cv-header">
+      <div class="header-left">
+        <div class="eu-tag">Curriculum Vitae · Europass Format</div>
+        <h1 class="candidate-name">SHAHRIAR AHMED</h1>
+        <div class="contact-grid">
+          <div class="contact-item"><strong>Date of birth:</strong> 02/11/2007</div>
+          <div class="contact-item"><strong>Nationality:</strong> Bangladeshi</div>
+          <div class="contact-item"><strong>Phone:</strong> +880 1533-151948</div>
+          <div class="contact-item"><strong>Email:</strong> scoutshahriarahmed@gmail.com</div>
+          <div class="contact-item"><strong>Address:</strong> Dakshinkhan, Uttara, 1230 Dhaka, Bangladesh</div>
+          <div class="contact-item"><strong>Website:</strong> <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></div>
         </div>
+      </div>
+      <div class="photo-box" id="photoBox">
+        <img id="photoPreview" alt="Shahriar Ahmed" />
+      </div>
+    </header>
 
-        <div class="stripe-green"></div>
+    <!-- ABOUT ME -->
+    <section class="section">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        Hospitality management student completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (240 UK Credits / 120 ECTS, Bac+2 equivalent) in February 2027, with attended front-desk operations training. Applying for Year 3 direct entry into the Bachelor in Hospitality – Hotel Management Track (Bac+3) at Excelia Hotel &amp; Tourism School for September 2027. Hands-on experience in ceremonial guest protocol, high-volume event registration, emergency crowd safety, and independent brand operations across English, Bengali, Hindi, Urdu, and French (A2).
+      </p>
+    </section>
 
-        <div class="front-body">
-          <div class="left-col">
-            <div class="photo-box" id="photoContainer">Photo</div>
-            <div class="bs-id-label">BS ID</div>
-            <div class="bs-id-badge" contenteditable="true" spellcheck="false">AD0154</div>
-          </div>
+    <!-- EDUCATION AND TRAINING -->
+    <section class="section">
+      <h2 class="section-title">Education and Training</h2>
 
-          <div class="right-col">
-            <div>
-              <div class="member-name" contenteditable="true" spellcheck="false">Shahriar Ahmed</div>
-              <div class="member-role" contenteditable="true" spellcheck="false">Rover Scout</div>
-              <div class="member-group" contenteditable="true" spellcheck="false">Friends Open Scout Group, Dhaka</div>
-              <div class="member-district" contenteditable="true" spellcheck="false">Bangladesh Scouts, Dhaka District Rover</div>
-            </div>
-
-            <div class="expire-date" contenteditable="true" spellcheck="false">Expire Date: 31 Dec, 2031</div>
-          </div>
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">07/2026 – 02/2027</span>
+          <span>(Expected)<br>Dhaka, Bangladesh</span>
         </div>
-
-        <div class="stripe-green"></div>
+        <div>
+          <div class="entry-title">OTHM Level 5 Extended Diploma in Tourism and Hospitality Management</div>
+          <div class="entry-org">Awarding Body: OTHM Qualifications, United Kingdom (Ofqual QAN: 610/0336/0 | RN5284)</div>
+          <div class="entry-sub">Delivery Centre: AIMS Academy (Bangladesh), Dhaka (ID: DHA124) | OTHM LRN: 260716054 (Registered: 16/07/2026)</div>
+          <div class="entry-sub"><strong>EQF Level 5</strong> | 240 UK Credits / <strong>120 ECTS</strong> | 2,400 TQT / 1,200 GLH (Bac+2 / Year 2 Bachelor's equivalent)</div>
+          <ul class="entry-list">
+            <li><strong>Level 4 (60 ECTS):</strong> Academic Writing and Research Skills; Business Environment for Tourism and Hospitality; Services Marketing in Tourism and Hospitality; Sustainability in Tourism and Hospitality; Events Management; The Development of the Tourism and Hospitality Industry.</li>
+            <li><strong>Level 5 (60 ECTS):</strong> Digital Marketing Management for Tourism and Hospitality; Operations Management; Management Accounting; Management of Human Resources; Customer Relationship Management; Contemporary Issues in Tourism and Hospitality.</li>
+          </ul>
+        </div>
       </div>
 
-      <!-- BACK CARD -->
-      <div class="id-card">
-        <div class="stripe-purple"></div>
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">04/2026 – 07/2026</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Front Desk &amp; Front Office Operations (Attended)</div>
+          <div class="entry-org">Bangladesh Hotel Management and Tourism Training Institute (BHMTTI), Dhaka</div>
+        </div>
+      </div>
 
-        <div class="back-body">
-          <div class="back-top">
-            <div>
-              <div class="info-group">
-                <div class="info-label">Father's Name</div>
-                <div class="info-value" contenteditable="true" spellcheck="false">Jahangir Hossain Bepari</div>
-              </div>
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">07/2023 – 08/2025</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Higher Secondary Certificate (HSC) — Science</div>
+          <div class="entry-org">Bangladesh Air Force Shaheen College Kurmitola, Dhaka Cantt (EIIN: 107859)</div>
+          <div class="entry-sub">Grade: <strong>GPA 4.50 / 5.00</strong> (Roll: 101499 | Reg. No: 2010784281)</div>
+        </div>
+      </div>
 
-              <div class="info-group">
-                <div class="info-label">Mother's Name</div>
-                <div class="info-value" contenteditable="true" spellcheck="false">Suraiya Akter Josna</div>
-              </div>
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">01/2021 – 05/2023</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Secondary School Certificate (SSC) — Science</div>
+          <div class="entry-org">Civil Aviation High School, Kurmitola, Dhaka (ID: BM01116)</div>
+          <div class="entry-sub">Grade: <strong>GPA 5.00 / 5.00</strong></div>
+        </div>
+      </div>
+    </section>
 
-              <div class="info-group">
-                <div class="info-label">Contact Number</div>
-                <div class="info-value" contenteditable="true" spellcheck="false">01533151948</div>
-              </div>
+    <!-- EXPERIENCE, LEADERSHIP & OPERATIONS -->
+    <section class="section">
+      <h2 class="section-title">Experience, Leadership &amp; Operations</h2>
 
-              <div class="info-address-wrap">
-                <div class="info-label">Present Address</div>
-                <div class="info-address" contenteditable="true" spellcheck="false">Holan, 01, Dakshin Khan, Dhaka</div>
-              </div>
-            </div>
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">Founder</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Founder — the elléGENTS</div>
+          <ul class="entry-list">
+            <li>Established and managed an independent youth apparel brand; handled product direction, visual positioning, pricing, and direct customer communication.</li>
+          </ul>
+        </div>
+      </div>
 
-            <div class="qr-box" id="qrContainer">QR Code</div>
-          </div>
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">12/2025 – Present</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Rover Mate</div>
+          <div class="entry-org">Friends Open Scout Group, Bangladesh Scouts (BS ID: AD0154)</div>
+          <ul class="entry-list">
+            <li>Trained in unit leadership (69th Course for Rover Mate), first aid, and fire safety; coordinated camp logistics across national and university-level scout gatherings.</li>
+            <li>Executed frontline emergency fire response, crowd evacuation, and relief distribution during the Korail Slum Fire (25/11/2025).</li>
+          </ul>
+        </div>
+      </div>
 
-          <div class="back-bottom">
-            <div class="issue-date">
-              <span class="label">Issue Date:</span>
-              <span class="date" contenteditable="true"
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">01/2024 – 09/2026</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Event &amp; Front-Desk Operations Volunteer</div>
+          <div class="entry-org">British Council Bangladesh, Bangladesh Red Crescent Society &amp; VBD</div>
+          <ul class="entry-list">
+            <li>Operated front-desk check-in, visitor guidance, and session crowd flow at a British Council event (09/2026).</li>
+            <li>Coordinated guest reception and hospitality logistics for 300+ attendees at the 2nd National Cultural Fiesta (2024) and food/guest operations for Special Olympics / SWID Bangladesh events.</li>
+            <li>Managed high-volume public service queues for 1,500+ children (National Vitamin A+ Campaign) and 400+ students (Typhoid Vaccination Campaign, 10/2025 – 11/2025), plus a 3-month municipal civic campaign with BRAC and DNCC.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">07/2023 – 07/2025</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Cadet Sergeant</div>
+          <div class="entry-org">56 BNCC Squadron (Air Wing), BAF Shaheen College Kurmitola (Cadet No: 23561321)</div>
+          <ul class="entry-list">
+            <li>Managed ceremonial guest protocol, venue coordination, and squad discipline for institutional college events; trained junior Batch-24th cadets.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-meta">
+          <span class="entry-date">01/2018 – 06/2023</span>
+          <span>Dhaka, Bangladesh</span>
+        </div>
+        <div>
+          <div class="entry-title">Patrol Leader (Service Stage)</div>
+          <div class="entry-org">159th Civil Aviation High School Scout Group</div>
+          <ul class="entry-list">
+            <li>Directed patrol operations for 5 years; completed Patrol Leaders' Training Course (PLTC).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANGUAGE SKILLS -->
+    <section class="section" style="break-inside: avoid;">
+      <h2 class="section-title">Language Skills</h2>
+      <div class="mother-tongue"><strong>Mother tongue(s):</strong> Bengali</div>
+      <table class="lang-table">
+        <thead>
+          <tr>
+            <th>Language</th>
+            <th>Listening</th>
+            <th>Reading</th>
+            <th>Spoken Interaction</th>
+            <th>Spoken Production</th>
+            <th>Writing</th>
+            <th>Verification / Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>English</strong></td>
+            <td>B2</td>
+            <td>B2</td>
+            <td>B2</td>
+            <td>B2</td>
+            <td>B2</td>
+            <td>Studied/assessed in English (UK OTHM); IELTS Academic scheduled Q1 2027</td>
+          </tr>
+          <tr>
+            <td><strong>French</strong></td>
+            <td>A2</td>
+            <td>A2</td>
+            <td>A2</td>
+            <td>A2</td>
+            <td>A2</td>
+            <td>DELF A1 Certified (70/100, 09/2026); A2 completed at Alliance Française de Dhaka; DELF A2 exam 12/12/2026</td>
+          </tr>
+          <tr>
+            <td><strong>Hindi</strong></td>
+            <td>B2</td>
+            <td>–</td>
+            <td>B2</td>
+            <td>B2</td>
+            <td>–</td>
+            <td>Spoken and listening proficiency</td>
+          </tr>
+          <tr>
+            <td><strong>Urdu</strong></td>
+            <td>B2</td>
+            <td>–</td>
+            <td>B2</td>
+            <td>B2</td>
+            <td>–</td>
+            <td>Spoken and listening proficiency</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="cefr-note">Levels: A1 and A2: Basic user – B1 and B2: Independent user – C1 and C2: Proficient user (Common European Framework of Reference for Languages)</div>
+    </section>
+
+    <!-- PRACTICAL SKILLS & INDUSTRY EXPOSURE -->
+    <section class="section" style="break-inside: avoid;">
+      <h2 class="section-title">Practical Skills &amp; Industry Exposure</h2>
+      <ul class="simple-list">
+        <li><strong>Guest &amp; Event Operations:</strong> Front-desk registration, ceremonial guest protocol, queue/crowd management, crisis composure, and multilingual guest communication.</li>
+        <li><strong>Industry &amp; Safety Exposure:</strong> Attended technical sessions on high-rise building fire safety, egress protocols, and digital security (IFSSE 2026, ESSAB), and conducted B2B hospitality operations discussions with houseboat fleet (HOAB) and Sundarbans eco-resort (ROAS) associations at BYTE 2026 / BTTF 2025.</li>
+        <li><strong>Digital &amp; Outdoor:</strong> Microsoft Word, Excel, PowerPoint; web portfolio management (www.captainhorontoron.com); self-managed 7-day mountain trek logistics (Saka Haphong &amp; Tajindong, 03/2026).</li>
+      </ul>
+    </section>
+
+    <!-- HONOURS AND DISTINCTIONS -->
+    <section class="section" style="break-inside: avoid;">
+      <h2 class="section-title">Honours and Distinctions</h2>
+      <ul class="simple-list">
+        <li><strong>11/2026:</strong> Certificate of BNCC Appreciation (BAF Shaheen College Kurmitola, Ref: 06.03.2600.577.95.003.26.005/52A) &amp; Batch-23rd Award of Excellence.</li>
+        <li><strong>2024:</strong> 3rd Position (Project Display) — 5th Higgs Boson National Science Festival.</li>
+        <li><strong>2023:</strong> Honorary Best Student Award — Cambrian School, Dhaka.</li>
+      </ul>
+    </section>
+
+    <!-- REFERENCES -->
+    <section class="section" style="break-inside: avoid;">
+      <h2 class="section-title">References</h2>
+      <ul class="simple-list">
+        <li><strong>Papiya Khan</strong> — Professor Under Officer &amp; Flight Commander (BNCC), BAF Shaheen College Kurmitola, Dhaka (Signed attestation on file).</li>
+        <li>Academic (AIMS Academy, Dhaka) and scouting (Friends Open Scout Group, Dhaka) references available upon request.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    const photoInput = document.getElementById('photoInput');
+    const photoBox = document.getElementById('photoBox');
+    const photoPreview = document.getElementById('photoPreview');
+    const removePhotoBtn = document.getElementById('removePhotoBtn');
+
+    photoInput.addEventListener('change', function (e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (evt) {
+        photoPreview.src = evt.target.result;
+        photoBox.classList.add('has-photo');
+        removePhotoBtn.style.display = 'inline-block';
+      };
+      reader.readAsDataURL(file);
+    });
+
+    function removePhoto() {
+      photoPreview.src = '';
+      photoBox.classList.remove('has-photo');
+      removePhotoBtn.style.display = 'none';
+      photoInput.value = '';
+    }
+  </script>
+</body>
+</html>
