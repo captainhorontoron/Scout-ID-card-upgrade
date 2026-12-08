@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shahriar Ahmed - Europass CV (Excelia Hotel Management)</title>
+  <title>Shahriar_Ahmed_CV_UK_Ireland_2027</title>
   <style>
     :root {
       --eu-navy: #0e4194;
@@ -25,8 +25,8 @@
       background: #e9edf2;
       color: var(--text-main);
       font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 9.6pt;
-      line-height: 1.42;
+      font-size: 9pt;
+      line-height: 1.36;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
@@ -34,49 +34,98 @@
     /* Screen-only control bar */
     .toolbar {
       max-width: 210mm;
-      margin: 14px auto 10px;
-      padding: 10px 14px;
-      background: var(--eu-navy);
+      margin: 12px auto 10px;
+      padding: 12px 14px;
+      background: #14284b;
       color: #ffffff;
       border-radius: 6px;
+      font-size: 12.5px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .toolbar-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      font-size: 13px;
+      gap: 8px;
     }
 
-    .toolbar-actions {
+    .toolbar-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
       align-items: center;
+      gap: 8px;
     }
 
-    .btn {
-      background: #ffffff;
-      color: var(--eu-navy);
-      border: none;
-      padding: 7px 13px;
+    .mode-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 6px 11px;
       border-radius: 4px;
       font-weight: 600;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .mode-btn.active {
+      background: #ffffff;
+      color: #0e4194;
+      border-color: #ffffff;
+    }
+
+    .btn-primary {
+      background: #22c55e;
+      color: #052e16;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
       font-size: 12.5px;
       cursor: pointer;
     }
 
-    .btn:hover {
-      background: #e6eef9;
+    .btn-primary:hover {
+      background: #4ade80;
     }
 
     .btn-secondary {
       background: rgba(255, 255, 255, 0.16);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      padding: 6px 11px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 12px;
+      cursor: pointer;
     }
 
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.25);
+    .toolbar-field {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      color: #e2e8f0;
+    }
+
+    .toolbar-field input[type="text"] {
+      width: 112px;
+      padding: 4px 7px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: #ffffff;
+      color: #111827;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .toolbar-note {
+      font-size: 11.2px;
+      color: #fde68a;
+      line-height: 1.35;
     }
 
     /* A4 Page Container */
@@ -86,7 +135,20 @@
       margin: 0 auto 24px;
       background: var(--white);
       box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
-      padding: 13mm 15mm 14mm;
+      padding: 10mm 13mm 11mm;
+    }
+
+    /* Mode visibility rules */
+    body.mode-uk .eu-only {
+      display: none !important;
+    }
+
+    body.mode-eu .uk-only {
+      display: none !important;
+    }
+
+    .hidden {
+      display: none !important;
     }
 
     /* Header */
@@ -94,39 +156,39 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 16px;
-      padding-bottom: 11px;
-      border-bottom: 2.5px solid var(--eu-navy);
-      margin-bottom: 13px;
+      gap: 14px;
+      padding-bottom: 9px;
+      border-bottom: 2px solid var(--eu-navy);
+      margin-bottom: 10px;
     }
 
     .header-left {
       flex: 1;
     }
 
-    .eu-tag {
-      font-size: 8.5pt;
+    .cv-tag {
+      font-size: 8pt;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--eu-blue);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .candidate-name {
-      font-size: 20pt;
+      font-size: 18.5pt;
       font-weight: 700;
       color: var(--eu-navy);
       letter-spacing: 0.02em;
-      line-height: 1.15;
-      margin-bottom: 6px;
+      line-height: 1.12;
+      margin-bottom: 5px;
     }
 
     .contact-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 3px 16px;
-      font-size: 8.8pt;
+      gap: 2.5px 14px;
+      font-size: 8.4pt;
       color: var(--text-main);
     }
 
@@ -141,8 +203,8 @@
     }
 
     .photo-box {
-      width: 32mm;
-      height: 40mm;
+      width: 28mm;
+      height: 36mm;
       border: 1px solid var(--border);
       border-radius: 3px;
       overflow: hidden;
@@ -151,7 +213,7 @@
       background: #f8f9fb;
     }
 
-    .photo-box.has-photo {
+    body.mode-eu .photo-box.has-photo {
       display: block;
     }
 
@@ -162,47 +224,55 @@
       display: block;
     }
 
-    /* Sections */
+    /* Sections & Bulletproof Anti-Orphan Wrapper */
     .section {
-      margin-bottom: 12px;
+      margin-bottom: 9.5px;
+    }
+
+    .keep-together {
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .section-title {
-      font-size: 10.5pt;
+      font-size: 9.6pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--eu-navy);
       background: var(--eu-light);
       border-left: 3.5px solid var(--eu-navy);
-      padding: 4px 8px;
-      margin-bottom: 8px;
+      padding: 3.5px 8px;
+      margin-bottom: 6px;
+      break-after: avoid;
+      page-break-after: avoid;
     }
 
     .about-text {
       text-align: justify;
       color: var(--text-main);
-      padding: 0 2px;
+      padding: 0 1px;
     }
 
-    /* Two-column Europass entries */
+    /* Two-column entries */
     .entry {
       display: grid;
-      grid-template-columns: 36mm 1fr;
-      gap: 10px;
-      margin-bottom: 8px;
+      grid-template-columns: 34mm 1fr;
+      gap: 9px;
+      margin-bottom: 6.5px;
       break-inside: avoid;
       page-break-inside: avoid;
     }
 
-    .entry:last-child {
+    .section > .entry:last-child,
+    .keep-together:last-child > .entry:last-child {
       margin-bottom: 0;
     }
 
     .entry-meta {
-      font-size: 8.4pt;
+      font-size: 8pt;
       color: var(--text-muted);
-      line-height: 1.35;
+      line-height: 1.32;
       padding-top: 1px;
     }
 
@@ -213,51 +283,52 @@
     }
 
     .entry-title {
-      font-size: 9.8pt;
+      font-size: 9.2pt;
       font-weight: 700;
       color: var(--text-main);
-      line-height: 1.3;
+      line-height: 1.28;
     }
 
     .entry-org {
-      font-size: 9pt;
+      font-size: 8.5pt;
       font-weight: 600;
       color: var(--eu-blue);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .entry-sub {
-      font-size: 8.6pt;
+      font-size: 8.1pt;
       color: var(--text-muted);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
+      line-height: 1.32;
     }
 
     .entry-list {
-      margin-left: 14px;
+      margin-left: 13px;
       margin-top: 2px;
     }
 
     .entry-list li {
-      margin-bottom: 2.5px;
+      margin-bottom: 2px;
     }
 
     /* Language Table */
     .mother-tongue {
-      font-size: 9pt;
-      margin-bottom: 6px;
+      font-size: 8.5pt;
+      margin-bottom: 5px;
     }
 
     .lang-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 8.5pt;
-      margin-bottom: 4px;
+      font-size: 8pt;
+      margin-bottom: 3px;
     }
 
     .lang-table th,
     .lang-table td {
       border: 1px solid var(--border);
-      padding: 4px 6px;
+      padding: 3.5px 5px;
       text-align: center;
       vertical-align: middle;
     }
@@ -276,28 +347,25 @@
     }
 
     .cefr-note {
-      font-size: 7.8pt;
+      font-size: 7.4pt;
       color: var(--text-muted);
     }
 
-    /* Compact lists for skills, honours, references */
+    /* Compact lists */
     .simple-list {
-      margin-left: 15px;
+      margin-left: 14px;
     }
 
     .simple-list li {
-      margin-bottom: 3.5px;
+      margin-bottom: 2.8px;
       break-inside: avoid;
-    }
-
-    .simple-list strong {
-      color: var(--text-main);
+      page-break-inside: avoid;
     }
 
     /* Print rules */
     @page {
       size: A4;
-      margin: 12mm 14mm;
+      margin: 10mm 12mm;
     }
 
     @media print {
@@ -317,64 +385,94 @@
     }
   </style>
 </head>
-<body>
+<body class="mode-uk">
 
+  <!-- SCREEN-ONLY TOOLBAR -->
   <div class="toolbar">
-    <div><strong>Europass CV Ready</strong> — Save as A4 PDF (Margins: None, Background Graphics: ON)</div>
-    <div class="toolbar-actions">
-      <input type="file" id="photoInput" accept="image/*" style="display:none;" />
-      <button type="button" class="btn btn-secondary" onclick="document.getElementById('photoInput').click()">+ Add Formal Photo (Optional)</button>
-      <button type="button" class="btn btn-secondary" id="removePhotoBtn" style="display:none;" onclick="removePhoto()">Remove Photo</button>
-      <button type="button" class="btn" onclick="window.print()">Save / Print as PDF</button>
+    <div class="toolbar-row">
+      <div class="toolbar-group">
+        <strong>CV Mode:</strong>
+        <button type="button" class="mode-btn active" id="btnUk" onclick="setMode('uk')">UK / Ireland (No Photo / No DOB)</button>
+        <button type="button" class="mode-btn" id="btnEu" onclick="setMode('eu')">EU / France / Switzerland (Europass)</button>
+      </div>
+      <div class="toolbar-group">
+        <input type="file" id="photoInput" accept="image/*" style="display:none;" />
+        <button type="button" class="btn-secondary eu-only" onclick="document.getElementById('photoInput').click()">+ Add Photo</button>
+        <button type="button" class="btn-secondary eu-only hidden" id="removePhotoBtn" onclick="removePhoto()">Remove Photo</button>
+        <button type="button" class="btn-primary" onclick="window.print()">Save / Print as A4 PDF</button>
+      </div>
+    </div>
+
+    <div class="toolbar-row">
+      <div class="toolbar-group">
+        <label class="toolbar-field">
+          AIMS Class Dates:
+          <input type="text" id="othmDateInput" value="03/2026 – 02/2027" oninput="updateDates()" />
+        </label>
+        <label class="toolbar-field">
+          the elléGENTS Dates:
+          <input type="text" id="brandDateInput" value="2025 – Present" oninput="updateDates()" />
+        </label>
+        <label class="toolbar-field" style="cursor:pointer;">
+          <input type="checkbox" id="toggleWebsite" checked onchange="toggleWeb()" />
+          Show Portfolio URL
+        </label>
+      </div>
+      <div class="toolbar-note">
+        Check AIMS admission receipt for exact start month before printing. Print settings: A4 · Margins: None · Background graphics: ON.
+      </div>
     </div>
   </div>
 
+  <!-- A4 CV DOCUMENT -->
   <main class="page">
     <!-- HEADER -->
     <header class="cv-header">
       <div class="header-left">
-        <div class="eu-tag">Curriculum Vitae · Europass Format</div>
+        <div class="cv-tag uk-only">Curriculum Vitae</div>
+        <div class="cv-tag eu-only">Curriculum Vitae · Europass Format</div>
         <h1 class="candidate-name">SHAHRIAR AHMED</h1>
         <div class="contact-grid">
-          <div class="contact-item"><strong>Date of birth:</strong> 02/11/2007</div>
-          <div class="contact-item"><strong>Nationality:</strong> Bangladeshi</div>
           <div class="contact-item"><strong>Phone:</strong> +880 1533-151948</div>
           <div class="contact-item"><strong>Email:</strong> scoutshahriarahmed@gmail.com</div>
           <div class="contact-item"><strong>Address:</strong> Dakshinkhan, Uttara, 1230 Dhaka, Bangladesh</div>
-          <div class="contact-item"><strong>Website:</strong> <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></div>
+          <div class="contact-item"><strong>Nationality:</strong> Bangladeshi</div>
+          <div class="contact-item eu-only"><strong>Date of birth:</strong> 02/11/2007</div>
+          <div class="contact-item" id="headerWebsite"><strong>Portfolio:</strong> <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></div>
         </div>
       </div>
-      <div class="photo-box" id="photoBox">
+      <div class="photo-box eu-only" id="photoBox">
         <img id="photoPreview" alt="Shahriar Ahmed" />
       </div>
     </header>
 
-    <!-- ABOUT ME -->
-    <section class="section">
-      <h2 class="section-title">About Me</h2>
+    <!-- PROFILE / ABOUT ME -->
+    <section class="section keep-together">
+      <h2 class="section-title">Personal Profile</h2>
       <p class="about-text">
-        Hospitality management student completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (240 UK Credits / 120 ECTS, Bac+2 equivalent) in February 2027, with attended front-desk operations training. Applying for Year 3 direct entry into the Bachelor in Hospitality – Hotel Management Track (Bac+3) at Excelia Hotel &amp; Tourism School for September 2027. Hands-on experience in ceremonial guest protocol, high-volume event registration, emergency crowd safety, and independent brand operations across English, Bengali, Hindi, Urdu, and French (A2).
+        Undergraduate hospitality management student completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (240 UK Credits / 120 ECTS, equivalent to Year 2 of a 3-year Bachelor's degree) in February 2027, supported by attended vocational training in front-desk operations. Applying for Final-Year (Level 6 / NFQ Level 8 / Bac+3) direct entry into an on-campus Bachelor's Honours Top-Up in Hospitality, Tourism, or Business Management for September 2027. Documented hands-on experience in ceremonial guest protocol, high-volume event registration, emergency crowd safety, and independent brand operations across English, Bengali, Hindi, Urdu, and French (A2).
       </p>
     </section>
 
     <!-- EDUCATION AND TRAINING -->
     <section class="section">
-      <h2 class="section-title">Education and Training</h2>
-
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">07/2026 – 02/2027</span>
-          <span>(Expected)<br>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">OTHM Level 5 Extended Diploma in Tourism and Hospitality Management</div>
-          <div class="entry-org">Awarding Body: OTHM Qualifications, United Kingdom (Ofqual QAN: 610/0336/0 | RN5284)</div>
-          <div class="entry-sub">Delivery Centre: AIMS Academy (Bangladesh), Dhaka (ID: DHA124) | OTHM LRN: 260716054 (Registered: 16/07/2026)</div>
-          <div class="entry-sub"><strong>EQF Level 5</strong> | 240 UK Credits / <strong>120 ECTS</strong> | 2,400 TQT / 1,200 GLH (Bac+2 / Year 2 Bachelor's equivalent)</div>
-          <ul class="entry-list">
-            <li><strong>Level 4 (60 ECTS):</strong> Academic Writing and Research Skills; Business Environment for Tourism and Hospitality; Services Marketing in Tourism and Hospitality; Sustainability in Tourism and Hospitality; Events Management; The Development of the Tourism and Hospitality Industry.</li>
-            <li><strong>Level 5 (60 ECTS):</strong> Digital Marketing Management for Tourism and Hospitality; Operations Management; Management Accounting; Management of Human Resources; Customer Relationship Management; Contemporary Issues in Tourism and Hospitality.</li>
-          </ul>
+      <div class="keep-together">
+        <h2 class="section-title">Education and Training</h2>
+        <div class="entry">
+          <div class="entry-meta">
+            <span class="entry-date" id="othmDateDisplay">03/2026 – 02/2027</span>
+            <span>(Expected)<br>Dhaka, Bangladesh</span>
+          </div>
+          <div>
+            <div class="entry-title">OTHM Level 5 Extended Diploma in Tourism and Hospitality Management</div>
+            <div class="entry-org">Awarding Body: OTHM Qualifications, United Kingdom (Ofqual QAN: 610/0336/0 | Recognition No: RN5284)</div>
+            <div class="entry-sub">Delivery Centre: AIMS Academy (Bangladesh), Dhaka (ID: DHA124) | OTHM LRN: 260716054 (UK Registration: 16/07/2026)</div>
+            <div class="entry-sub"><strong>RQF / EQF Level 5</strong> | 240 UK Credits / <strong>120 ECTS</strong> | 2,400 TQT / 1,200 GLH (Accelerated Full-Time; UK HND / Year 2 Bachelor's equivalent)</div>
+            <ul class="entry-list">
+              <li><strong>Level 4 (120 UK Credits / 60 ECTS):</strong> Academic Writing and Research Skills; Business Environment for Tourism and Hospitality; Services Marketing in Tourism and Hospitality; Sustainability in Tourism and Hospitality; Events Management; The Development of the Tourism and Hospitality Industry.</li>
+              <li><strong>Level 5 (120 UK Credits / 60 ECTS):</strong> Digital Marketing Management for Tourism and Hospitality; Operations Management; Management Accounting; Management of Human Resources; Customer Relationship Management; Contemporary Issues in Tourism and Hospitality.</li>
+            </ul>
+          </div>
         </div>
       </div>
 
@@ -416,18 +514,19 @@
 
     <!-- EXPERIENCE, LEADERSHIP & OPERATIONS -->
     <section class="section">
-      <h2 class="section-title">Experience, Leadership &amp; Operations</h2>
-
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">Founder</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Founder — the elléGENTS</div>
-          <ul class="entry-list">
-            <li>Established and managed an independent youth apparel brand; handled product direction, visual positioning, pricing, and direct customer communication.</li>
-          </ul>
+      <div class="keep-together">
+        <h2 class="section-title">Experience, Leadership &amp; Operations</h2>
+        <div class="entry">
+          <div class="entry-meta">
+            <span class="entry-date" id="brandDateDisplay">2025 – Present</span>
+            <span>Dhaka, Bangladesh</span>
+          </div>
+          <div>
+            <div class="entry-title">Founder — the elléGENTS</div>
+            <ul class="entry-list">
+              <li>Established and managed an independent youth apparel brand; handled product direction, visual positioning, pricing, and direct customer communication.</li>
+            </ul>
+          </div>
         </div>
       </div>
 
@@ -492,9 +591,9 @@
     </section>
 
     <!-- LANGUAGE SKILLS -->
-    <section class="section" style="break-inside: avoid;">
+    <section class="section keep-together">
       <h2 class="section-title">Language Skills</h2>
-      <div class="mother-tongue"><strong>Mother tongue(s):</strong> Bengali</div>
+      <div class="mother-tongue"><strong>Mother tongue:</strong> Bengali</div>
       <table class="lang-table">
         <thead>
           <tr>
@@ -546,21 +645,21 @@
           </tr>
         </tbody>
       </table>
-      <div class="cefr-note">Levels: A1 and A2: Basic user – B1 and B2: Independent user – C1 and C2: Proficient user (Common European Framework of Reference for Languages)</div>
+      <div class="cefr-note">CEFR Levels: A1/A2 Basic user – B1/B2 Independent user – C1/C2 Proficient user</div>
     </section>
 
     <!-- PRACTICAL SKILLS & INDUSTRY EXPOSURE -->
-    <section class="section" style="break-inside: avoid;">
+    <section class="section keep-together">
       <h2 class="section-title">Practical Skills &amp; Industry Exposure</h2>
       <ul class="simple-list">
         <li><strong>Guest &amp; Event Operations:</strong> Front-desk registration, ceremonial guest protocol, queue/crowd management, crisis composure, and multilingual guest communication.</li>
-        <li><strong>Industry &amp; Safety Exposure:</strong> Attended technical sessions on high-rise building fire safety, egress protocols, and digital security (IFSSE 2026, ESSAB), and conducted B2B hospitality operations discussions with houseboat fleet (HOAB) and Sundarbans eco-resort (ROAS) associations at BYTE 2026 / BTTF 2025.</li>
-        <li><strong>Digital &amp; Outdoor:</strong> Microsoft Word, Excel, PowerPoint; web portfolio management (www.captainhorontoron.com); self-managed 7-day mountain trek logistics (Saka Haphong &amp; Tajindong, 03/2026).</li>
+        <li><strong>Industry &amp; Safety Exposure:</strong> Attended technical sessions on high-rise building fire safety, means of egress, and digital security (IFSSE 2026, ESSAB), and conducted B2B hospitality operations discussions with houseboat fleet (HOAB) and Sundarbans eco-resort (ROAS) associations at BYTE 2026 / BTTF 2025.</li>
+        <li><strong>Digital &amp; Outdoor:</strong> Microsoft Word, Excel, PowerPoint; <span id="inlineWebsite">web portfolio management (www.captainhorontoron.com); </span>self-managed 7-day mountain trek logistics (Saka Haphong &amp; Tajindong, 03/2026).</li>
       </ul>
     </section>
 
     <!-- HONOURS AND DISTINCTIONS -->
-    <section class="section" style="break-inside: avoid;">
+    <section class="section keep-together">
       <h2 class="section-title">Honours and Distinctions</h2>
       <ul class="simple-list">
         <li><strong>11/2026:</strong> Certificate of BNCC Appreciation (BAF Shaheen College Kurmitola, Ref: 06.03.2600.577.95.003.26.005/52A) &amp; Batch-23rd Award of Excellence.</li>
@@ -570,7 +669,7 @@
     </section>
 
     <!-- REFERENCES -->
-    <section class="section" style="break-inside: avoid;">
+    <section class="section keep-together">
       <h2 class="section-title">References</h2>
       <ul class="simple-list">
         <li><strong>Papiya Khan</strong> — Professor Under Officer &amp; Flight Commander (BNCC), BAF Shaheen College Kurmitola, Dhaka (Signed attestation on file).</li>
@@ -580,6 +679,29 @@
   </main>
 
   <script>
+    function setMode(mode) {
+      document.body.classList.remove('mode-uk', 'mode-eu');
+      document.body.classList.add('mode-' + mode);
+      document.getElementById('btnUk').classList.toggle('active', mode === 'uk');
+      document.getElementById('btnEu').classList.toggle('active', mode === 'eu');
+      document.title = mode === 'uk'
+        ? 'Shahriar_Ahmed_CV_UK_Ireland_2027'
+        : 'Shahriar_Ahmed_Europass_CV_EU_2027';
+    }
+
+    function updateDates() {
+      document.getElementById('othmDateDisplay').textContent =
+        document.getElementById('othmDateInput').value.trim() || '03/2026 – 02/2027';
+      document.getElementById('brandDateDisplay').textContent =
+        document.getElementById('brandDateInput').value.trim() || '2025 – Present';
+    }
+
+    function toggleWeb() {
+      const show = document.getElementById('toggleWebsite').checked;
+      document.getElementById('headerWebsite').classList.toggle('hidden', !show);
+      document.getElementById('inlineWebsite').classList.toggle('hidden', !show);
+    }
+
     const photoInput = document.getElementById('photoInput');
     const photoBox = document.getElementById('photoBox');
     const photoPreview = document.getElementById('photoPreview');
@@ -592,7 +714,7 @@
       reader.onload = function (evt) {
         photoPreview.src = evt.target.result;
         photoBox.classList.add('has-photo');
-        removePhotoBtn.style.display = 'inline-block';
+        removePhotoBtn.classList.remove('hidden');
       };
       reader.readAsDataURL(file);
     });
@@ -600,7 +722,7 @@
     function removePhoto() {
       photoPreview.src = '';
       photoBox.classList.remove('has-photo');
-      removePhotoBtn.style.display = 'none';
+      removePhotoBtn.classList.add('hidden');
       photoInput.value = '';
     }
   </script>
