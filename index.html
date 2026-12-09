@@ -1011,3 +1011,791 @@
   </script>
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahriar Ahmed — Live Devil's Advocate Email Canvas (2027)</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --surface: #ffffff;
+      --navy: #12233d;
+      --navy-soft: #1e3a5f;
+      --accent: #1a73e8;
+      --gold: #9a7b4f;
+      --ink: #1e242b;
+      --muted: #5a6470;
+      --border: #dce3ee;
+      --red-bg: #fef2f2;
+      --red-border: #fecaca;
+      --red-text: #b91c1c;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --amber-text: #b45309;
+      --green-bg: #ecfdf5;
+      --green-border: #a7f3d0;
+      --green-text: #047857;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 14px;
+    }
+
+    .app {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar h1 {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .topbar p {
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #f8fafc;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    /* Sidebar institution list */
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .group-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      padding: 6px 8px 2px;
+    }
+
+    .inst-btn {
+      width: 100%;
+      text-align: left;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .inst-btn:hover {
+      background: #f8fafd;
+      border-color: #b7c6dc;
+    }
+
+    .inst-btn.active {
+      background: #eef4ff;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+
+    .inst-btn-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .inst-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .inst-sub {
+      font-size: 11.2px;
+      color: var(--muted);
+    }
+
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-red { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+    .badge-amber { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+    .badge-green { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+
+    /* Main Editor Canvas */
+    .canvas {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .canvas-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .canvas-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .canvas-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .alert-box {
+      border-radius: 8px;
+      padding: 11px 13px;
+      font-size: 12.4px;
+      line-height: 1.5;
+    }
+
+    .alert-box.red { background: var(--red-bg); border: 1px solid var(--red-border); color: #7f1d1d; }
+    .alert-box.amber { background: var(--amber-bg); border: 1px solid var(--amber-border); color: #78350f; }
+    .alert-box.green { background: var(--green-bg); border: 1px solid var(--green-border); color: #065f46; }
+
+    .alert-box strong { display: block; margin-bottom: 4px; font-size: 12.5px; }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field.full { grid-column: 1 / -1; }
+
+    .field label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--navy-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      background: #fbfcfe;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      border-color: var(--accent);
+      background: #ffffff;
+      box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.14);
+    }
+
+    .field textarea {
+      min-height: 330px;
+      resize: vertical;
+      line-height: 1.55;
+      white-space: pre-wrap;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 8px;
+      padding: 9px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover { background: #1557b0; }
+
+    .btn-dark { background: var(--navy); color: #ffffff; }
+    .btn-dark:hover { background: var(--navy-soft); }
+
+    .btn-outline { background: #ffffff; color: var(--navy); border: 1px solid var(--border); }
+    .btn-outline:hover { background: #f1f5f9; }
+
+    .status-toast {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green-text);
+      margin-left: auto;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .status-toast.show { opacity: 1; }
+
+    .footer-note {
+      font-size: 11.8px;
+      color: var(--muted);
+      background: #f8fafc;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      padding: 9px 12px;
+    }
+
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; }
+      .field-grid { grid-template-columns: 1fr; }
+      .field textarea { min-height: 290px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>Devil's Advocate Live Email Draft Canvas (2027)</h1>
+        <p>Verified Contacts · Zero-Guesswork Written Surety Questions · Editable Before Sending</p>
+      </div>
+      <div class="meta-pill">OTHM L5 THM (610/0336/0) · LRN: 260716054</div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar"></aside>
+
+      <main class="canvas">
+        <div class="canvas-header">
+          <div>
+            <div class="canvas-title" id="instTitle"></div>
+            <div class="canvas-sub" id="instSub"></div>
+          </div>
+          <span class="badge" id="instBadge"></span>
+        </div>
+
+        <div class="alert-box" id="alertBox">
+          <strong id="alertTitle"></strong>
+          <div id="alertBody"></div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="toInput">To (Verified Email)</label>
+            <input type="text" id="toInput" />
+          </div>
+          <div class="field">
+            <label for="ccInput">CC (Optional / Secondary)</label>
+            <input type="text" id="ccInput" />
+          </div>
+          <div class="field full">
+            <label for="subjectInput">Subject Line</label>
+            <input type="text" id="subjectInput" />
+          </div>
+          <div class="field full">
+            <label for="bodyInput">Live Editable Email Body</label>
+            <textarea id="bodyInput"></textarea>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" onclick="openMailClient()">Open in Mail / Gmail App</button>
+          <button type="button" class="btn btn-dark" onclick="copyText('body')">Copy Email Body</button>
+          <button type="button" class="btn btn-outline" onclick="copyText('all')">Copy Full (To + Subject + Body)</button>
+          <button type="button" class="btn btn-outline" onclick="resetCurrent()">Reset Draft</button>
+          <span class="status-toast" id="toast">Copied!</span>
+        </div>
+
+        <div class="footer-note">
+          <strong>Before Pressing Send:</strong> (1) Ensure your Gmail display name is in English (<strong>Shahriar Ahmed</strong>). (2) Manually attach your fixed 2-page PDF CV (<strong>without Excelia's name in the profile</strong>) — mailto links cannot auto-attach PDFs. (3) Never pay any deposit until every numbered question above is answered in writing from an official institutional email address.
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const DRAFTS = [
+      {
+        id: "ucsi_bd",
+        group: "Bangladesh Institutions",
+        shortName: "UCSI University Bangladesh",
+        sub: "Banani, Dhaka · Malaysian Branch Campus",
+        badgeText: "MQA Limit Check",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — UCSI Bangladesh (No 1-Year UK Top-Up)",
+        alertBody: "UCSI Bangladesh awards MQA-accredited UCSI Malaysia degrees and has an official Exemption/Credit Transfer Form, but Malaysian MQA caps credit transfer and OTHM is Pass/Fail. Confirm exact exempted credits, remaining semesters, net fee after HSC 4.50 / SSC 5.00 scholarship, and French Master's recognition before paying the 1,000 BDT form fee or sitting the 3-hour English placement test.",
+        to: "info.ucsibd@ucsiuniversity.edu.my",
+        cc: "",
+        subject: "Credit Transfer & Exemption Inquiry — OTHM Level 5 THM (610/0336/0) to BBA / BHA (2027)",
+        body: `Dear UCSI University Bangladesh Admissions & Academic Office (Attn: Faculty of Business & Management / Faculty of Hospitality & Tourism Management),
+
+I am a Bangladeshi student in Dhaka (HSC Science 2025: GPA 4.50/5.00; SSC Science 2023: GPA 5.00/5.00) currently completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, registered under OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
+
+My Level 5 mandatory units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality (graded Pass/Fail under Ofqual standards).
+
+Before purchasing the admission form and sitting for the placement test, could you kindly confirm the following five points in writing:
+
+1. Exact Credit Transfer / Exemption under MQA Rules: Since my OTHM Level 5 Extended Diploma is Pass/Fail (no letter grades or GPA), is it eligible for formal Credit Transfer / Exemption into your BBA (Business Administration) or Bachelor of Hospitality Administration (BHA) programme? If yes, what is the exact maximum number of credits exempted, and exactly how many semesters / years will remain to graduate?
+2. Total Tuition & Scholarship Eligibility: What is the exact total BDT tuition and miscellaneous fee for the remaining duration? With SSC GPA 5.00 and HSC GPA 4.50, what exact scholarship percentage do I qualify for, and what minimum CGPA is required each semester to retain it?
+3. Awarding Body & France Master's Progression: Please confirm that the final degree certificate and transcript are issued directly by UCSI University Malaysia (full MQA-accredited Honours/Bachelor equivalent) suitable for Campus France / French public university Master's applications.
+4. Intake Timeline: After receiving my official OTHM certificate in March 2027, which 2027 intake (May or September 2027) would be open for credit-transfer evaluation?
+5. Refund Policy: What is the exact written refund policy if credit transfer is not approved at the expected level?
+
+I have attached my CV for reference and can share my OTHM UK registration confirmation and full unit syllabus upon request.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "ucbd_bd",
+        group: "Bangladesh Institutions",
+        shortName: "UCBD — Universal College BD",
+        sub: "Gulshan, Dhaka · UoL (LSE) & UCLan",
+        badgeText: "No 1-Yr Top-Up",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — Universal College Bangladesh (UCBD)",
+        alertBody: "UCBD delivers 3-year degrees from University of London (LSE academic direction) and University of Lancashire (UCLan) — with no Hospitality degree and no advertised 1-year OTHM Top-Up. University of London's RPL rules are strict and RPL credits may not carry marks. Ask in writing for exact RPL/advanced entry into Year 2 or Year 3 and total all-in BDT + UK GBP exam/registration fees.",
+        to: "admission@ucbd.edu.bd",
+        cc: "info@ucbd.edu.bd",
+        subject: "RPL / Advanced Entry Inquiry — OTHM Level 5 (610/0336/0) for UoL / University of Lancashire (2027)",
+        body: `Dear Universal College Bangladesh (UCBD) Admissions Team,
+
+I am a Bangladeshi student in Dhaka (HSC Science 2025: GPA 4.50/5.00; SSC Science 2023: GPA 5.00/5.00) completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
+
+I am exploring your Business programmes — specifically the University of Lancashire (UCLan) BSc (Hons) Business & Marketing and the University of London (LSE-directed) BSc Business & Management — with a view toward pursuing a Master's degree in France afterwards.
+
+Before visiting the Gulshan campus, could you kindly confirm the following five points in writing:
+
+1. Direct Year 3 (Top-Up) or RPL Credit Exemption: Do either the University of Lancashire (BSc Business & Marketing) or the University of London (BSc Business & Management) accept a Pass/Fail UK Ofqual OTHM Level 5 Extended Diploma (240 credits) for direct Year 3 entry (1-year completion) or Year 2 RPL? Or would I be required to start from Year 1 (full 3 years)?
+2. Transcript Recording of RPL: If any RPL exemption is granted, how are exempted credits recorded on the final UK transcript and degree classification (for European/French Master's admissions scrutiny)?
+3. Complete Fee Breakdown (BDT + GBP): Please provide a written breakdown of ALL costs for the remaining duration — UCBD local tuition fees (in BDT), University of London / University of Lancashire direct UK registration and examination fees (in GBP), and any hidden/admin charges.
+4. Scholarships & Refund Policy: What exact merit scholarship bands apply to HSC 4.50 / SSC 5.00, and please share your written Tuition Fee Refund Policy.
+5. Ministry of Education Approval: Please confirm the active Bangladesh Ministry of Education / UGC approval status for the specific degree pathway offered in 2027.
+
+I have attached my CV for your review. Thank you for your time and clear guidance.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "ucb_uk_bd",
+        group: "Bangladesh Institutions",
+        shortName: "UCB UK — Bangladesh Desk",
+        sub: "Birmingham, UK · Regional Director (BD)",
+        badgeText: "Verify Band & RPL",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — University College Birmingham (Bangladesh Regional Desk)",
+        alertBody: "UCB is officially OTHM-listed for BOTH IHTM Top-Up and Business Management Top-Up (N290). However, you MUST resolve in writing: (1) whether 610/0336/0 THM qualifies via RPL for Business Management Top-Up (N290), (2) the Band 1 (£17,000) vs Band 3 (£19,750) contradiction, (3) 25% Rising Talent Scholarship eligibility on 1-year top-ups, (4) Warwick award status for Sept 2027, and (5) exact BD CAS deposit & £500 refusal deduction.",
+        to: "s.prancane@ucb.ac.uk",
+        cc: "international@ucb.ac.uk",
+        subject: "Written Verification — OTHM Level 5 THM (610/0336/0) to Business Mgmt / IHTM Top-Up (Sept 2027)",
+        body: `Dear Ms. Prancane and UCB International Admissions Team,
+
+I am a Bangladeshi applicant residing in Dhaka (HSC Science 2025: GPA 4.50; SSC Science 2023: GPA 5.00) completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
+
+My Level 5 mandatory units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality.
+
+For the September 2027 intake, I am deciding between BA (Hons) Business Management (Top-up, N290) and BA (Hons) International Hospitality and Tourism Management (Top-up). Before applying, could you kindly confirm the following six points in writing:
+
+1. Direct Year 3 Entry for Business Management (N290): Will my OTHM Level 5 THM (610/0336/0) be accepted via RPL for direct 1-year entry into BA (Hons) Business Management (Top-up, N290), or am I eligible only for BA (Hons) International Hospitality and Tourism Management (Top-up)?
+2. Exact 2027/28 Tuition Fee Band: Could you confirm the exact 2027/28 international fee for both top-ups (specifically whether IHTM Top-up is Band 1 at £17,000 or Band 3 at £19,750)?
+3. Scholarships for 1-Year Top-Up Entrants: Are 1-year Level 6 top-up students eligible for the 25% Rising Talent Scholarship and/or Early Action Scholarship? (I understand the £6,000 Cost of Living Allowance is for UK Home students only.)
+4. Awarding Body (Sept 2027): Will September 2027 top-up graduates receive a University of Warwick accredited award or a UCB award?
+5. Bangladesh CAS Status, Deposit & Refund Rules: Are you actively issuing CAS for Dhaka-domiciled Bangladeshi applicants for September 2027? Is the mandatory CAS deposit 50% of gross tuition (or higher for Bangladesh), and what is the exact administrative deduction (£500 vs. other) and turnaround time in case of UKVI visa refusal or pre-decision CAS withdrawal?
+6. English Requirement: Does IELTS Academic 6.0 overall (minimum 5.5 in each band) satisfy all academic and CAS compliance rules?
+
+I have attached my updated CV for your review. Thank you very much for your assistance.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "bithm_bd",
+        group: "Bangladesh Institutions",
+        shortName: "BITHM Bangladesh (RED ALERT)",
+        sub: "Chattogram · Azteca Univ. Mexico Top-Up",
+        badgeText: "EXTREME RISK",
+        badgeType: "red",
+        alertTitle: "RED ALERT — Do NOT Pay 1 Taka Before Written RVOE & UGC Proof!",
+        alertBody: "BITHM is located in Chattogram (not Dhaka), uses a Gmail contact, and runs its Final Year Top-Up with Universidad Azteca (Mexico). Azteca's international top-ups are typically non-RVOE autonomous 'grado propio' degrees (and Tourism/Hospitality is not in Azteca's published Mexican RVOE list). ENIC-NARIC France rejects foreign degrees not officially recognised by the issuing state. Send this strict verification email first — if they cannot supply an official federal SEP RVOE code verifiable in Mexico's SIRVOE registry AND Bangladesh MoE/UGC approval, walk away immediately.",
+        to: "bithm2018@gmail.com",
+        cc: "",
+        subject: "Formal Accreditation & RVOE Verification — Final Year Top-Up (Azteca University) for France Master's",
+        body: `Dear BITHM College of Professionals Admissions & Academic Administration,
+
+I am currently completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits, OTHM LRN: 260716054) in Dhaka and expect to finish in February 2027.
+
+I noticed on your website that you offer a 1-year Final Year Top-Up with Universidad Azteca (Mexico) for BBA in Business Management and BSc in Tourism & Hospitality Management. My mandatory goal after graduation is admission to a French Public University or IAE Master's degree via Campus France and ENIC-NARIC France (France Éducation International).
+
+Because ENIC-NARIC France strictly evaluates only degrees officially recognised by the issuing state, could you please provide written, verifiable documentation for all five points below before I consider applying:
+
+1. Official Mexican Federal RVOE vs. Grado Propio: Does the Final Year Top-Up degree awarded through BITHM carry an official Mexican federal SEP RVOE (Reconocimiento de Validez Oficial de Estudios) registration, OR is it issued as an autonomous international "grado propio / título propio" (own university degree)? If it carries federal RVOE, please provide the exact SEP RVOE registration number so I can verify it directly on Mexico's official SIRVOE government database.
+2. Bangladesh Regulatory Approval & Campus Delivery: Please provide your official Bangladesh Ministry of Education / UGC approval memo number authorising foreign Bachelor's degree delivery in Bangladesh, and confirm whether classes are strictly in Chattogram or online.
+3. Exact Awarding Documents & Apostille: Please confirm whether the final degree certificate is issued with a Mexican federal SEP Cédula Profesional / RVOE stamp and Hague Apostille, and how my OTHM Level 5 credits (240 UK credits) appear on the transcript.
+4. Verified France / ENIC-NARIC Track Record: Have any BITHM–Azteca graduates previously received a positive Bac+3 / Level 6 "attestation de comparabilité" from ENIC-NARIC France and gained admission to a French public university?
+5. Total Final-Year Fee & Written Refund Policy: What is the exact total fee for Final-Year-only entry (excluding OTHM Level 4 & 5, which I am already completing), including all university registration, assessment, and apostille fees, along with your written refund policy?
+
+Thank you for your transparent written clarification on these regulatory requirements.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "dbs_ie",
+        group: "Top Overseas Business Top-Ups",
+        shortName: "Dublin Business School (DBS)",
+        sub: "Dublin, Ireland · EU QQI Level 8 (€10,365)",
+        badgeText: "Best EU Bridge",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — DBS Ireland (Verify Year 3 vs. Year 2!)",
+        alertBody: "EU State-validated QQI NFQ Level 8 degree (cleanest recognition for France Masters) + 20h/wk work + 1-year Stamp 1G (€300). Main risk: OTHM officially lists Business Management for DBS, NOT THM (610/0336/0). You MUST get written confirmation of direct Year 3 entry (1 year) and check whether €6,000 partial pre-visa payment is accepted.",
+        to: "international@dbs.ie",
+        cc: "",
+        subject: "Written Year 3 RPL Verification — OTHM Level 5 THM (610/0336/0) to BA (Hons) Business (Sept 2027)",
+        body: `Dear DBS International Admissions Team,
+
+I am a Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
+
+My Level 5 mandatory units cover Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality (plus Level 4 Business Environment, Services Marketing, Events Management, Sustainability, and Academic Research Skills).
+
+Before submitting a formal application for September 2027, could you kindly confirm the following five points in writing:
+
+1. Direct Year 3 (1-Year) RPL Entry: Since OTHM lists Business Management for DBS Year 3 progression, will my OTHM Level 5 Extended Diploma in Tourism & Hospitality Management qualify via RPL for direct 1-year Year 3 entry into BA (Hons) in Business (Management) (QQI NFQ Level 8), OR would I be placed into Year 2?
+2. 2027/28 Non-EU Fee & Scholarships: Referring to the 2026/27 fee of €10,365 (inclusive of award & PEL fees), what is the expected 2027/28 fee, and what exact scholarship/discount amount is available to Year 3 direct-entry Bangladeshi applicants?
+3. Partial Pre-Visa Payment Option: To comply with Irish Study Visa rules, will DBS issue my unconditional visa acceptance letter upon payment of €6,000 before visa approval (with the remaining balance paid after visa grant), or is 100% upfront payment mandatory?
+4. Visa-Refusal Refund Policy (Section 5.7): If the Embassy of Ireland in New Delhi refuses the visa, what exact administrative fee (if any) is deducted under DBS Terms & Conditions Section 5.7, and how many weeks does the refund take?
+5. English Requirement: Does IELTS Academic 6.0 overall (minimum 5.5 per band) meet all admission and visa criteria?
+
+I have attached my updated CV for your assessment. Thank you very much for your time and clear written response.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "cct_ie",
+        group: "Top Overseas Business Top-Ups",
+        shortName: "CCT College Dublin",
+        sub: "Dublin, Ireland · EU QQI Level 8 (€8,600)",
+        badgeText: "Lowest EU Peak",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — CCT College Dublin (Lowest EU Peak Proof ~28L BDT)",
+        alertBody: "Lowest verifiable EU QQI NFQ Level 8 tuition (€8,600), but NOT on the OTHM progression list — requires formal RP(E)L assessment with full English transcripts and unit descriptions. Confirm RP(E)L eligibility, €6,000 vs 100% pre-visa payment, and exact refund deductions in writing.",
+        to: "info@cct.ie",
+        cc: "",
+        subject: "RP(E)L Eligibility Verification — OTHM Level 5 THM (610/0336/0) to Level 8 Add-on (Sept 2027)",
+        body: `Dear CCT College Dublin Admissions Team,
+
+I am a visa-seeking Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
+
+My 12 mandatory units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, Business Environment, Services Marketing, Events Management, Sustainability, and Academic Writing & Research Skills.
+
+Before applying for September 2027, could you kindly confirm the following four points in writing:
+
+1. Direct 1-Year Level 8 Add-on via RP(E)L: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma (Pass/Fail) be accepted via RP(E)L for direct 1-year entry into your QQI-validated Bachelor of Business (Honours) (Add-on, NFQ Level 8)?
+2. 2027/28 Non-EU Fee & Medical Insurance: Please confirm the exact 2027/28 offshore non-EU tuition fee (currently €8,600), any separate QQI/PEL/admin charges, and student medical insurance cost.
+3. Pre-Visa Payment & Visa-Refusal Refund Policy: Can I pay the €6,000 statutory visa minimum prior to visa approval (instead of 100% upfront), and what exact deduction and timeline apply to tuition refunds if the Irish Embassy in New Delhi refuses the visa?
+4. English & Document Checklist: Does IELTS Academic 6.0 (min 5.5 per band) satisfy all Level 8 requirements, and should I submit the official OTHM unit specification PDF for the RP(E)L review?
+
+I have attached my updated CV for your review. Thank you for your guidance.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "ysj_uk",
+        group: "Top Overseas Business Top-Ups",
+        shortName: "York St John University (UK)",
+        sub: "York Campus (Outside London) · £12,300",
+        badgeText: "Cheapest UK Base",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — York St John (York Campus Only, NOT London!)",
+        alertBody: "Lowest verified UK gross tuition (£12,300 for Sept 2027) and 50% deposit — choose the YORK campus (outside London) to save ~8 lakh BDT in living & UKVI maintenance vs. London. Because YSJ is not on OTHM's progression registry, get written Year 3 Advanced Entry confirmation for BA (Hons) Business Management or International Tourism & Hospitality Management.",
+        to: "global@yorksj.ac.uk",
+        cc: "",
+        subject: "Year 3 Advanced Entry Verification — OTHM Level 5 THM (610/0336/0) · York Campus (Sept 2027)",
+        body: `Dear York St John University International Admissions Team,
+
+I am a Bangladeshi student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
+
+My Level 5 units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality.
+
+For the September 2027 intake specifically at your YORK campus (outside London), could you kindly confirm the following five points in writing:
+
+1. Direct 1-Year Year 3 Advanced Entry: Will my OTHM Level 5 Extended Diploma (610/0336/0) qualify for direct Year 3 (Level 6 Honours, 1-year completion) into BA (Hons) Business Management (N202) and/or BA (Hons) International Tourism and Hospitality Management, without Year 2 placement?
+2. 2027/28 Tuition & Early Payment Discount: Could you confirm that the September 2027 international fee is £12,300 and whether any scholarship or early-payment discount applies to 1-year Year 3 direct-entry students?
+3. Bangladesh CAS Status & Exact Deposit: Are you actively issuing Student Route CAS for Dhaka-domiciled Bangladeshi nationals for September 2027? Is the mandatory CAS deposit 50% (£6,150) for Bangladesh applicants?
+4. Written Refund Policy: What exact administrative deduction and refund timeline apply in case of (a) UKVI visa refusal or (b) pre-decision CAS withdrawal?
+5. Application Route & English: Please share the exact international direct application link for September 2027 and confirm that IELTS Academic 6.0 (minimum 5.5 per band) meets all CAS criteria.
+
+I have attached my updated CV for your assessment. Thank you very much for your assistance.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "psb_sg",
+        group: "Top Overseas Business Top-Ups",
+        shortName: "PSB Academy (Coventry UK)",
+        sub: "Singapore · 8-Month Blended Top-Up",
+        badgeText: "0h Work / TNE Check",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — PSB Academy Singapore (0 Hours Work Allowed!)",
+        alertBody: "Lowest total real cash outlay (19–25L BDT if 50% scholarship repeats in 2027) and 2 instalments protected by FPS, BUT Singapore MOM legally prohibits Student's Pass holders at private institutes (PEIs) from working part-time (0 hours), and an 8-month Blended offshore TNE degree faces extra scrutiny at French public universities.",
+        to: "contactus@psb-academy.edu.sg",
+        cc: "scholarship@psb-academy.edu.sg",
+        subject: "Written Verification — OTHM Level 5 THM (610/0336/0) to Coventry BA (Hons) Global Business (2027)",
+        body: `Dear PSB Academy International Admissions & Scholarship Team,
+
+I am a Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
+
+My Level 5 mandatory units cover Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality.
+
+Before applying for your July or November 2027 intake of Coventry University's BA (Hons) Global Business (Top-up, 8 months), could you kindly confirm the following five points in writing:
+
+1. Direct Year 3 Entry (RPL): Since OTHM officially lists Business Management for PSB/Coventry, will my OTHM Level 5 Extended Diploma in Tourism & Hospitality Management be accepted directly into Year 3 (8-month completion) of BA (Hons) Global Business (Top-up)?
+2. 2027 Tuition, Mandatory Fees & 2-Instalment Schedule: Please confirm the exact 2027 course fee (currently S$11,902.80), Student Development & Admin Fee (S$1,280), whether the S$490 application fee waiver applies, and the exact 1st instalment required before IPA release.
+3. 50% Coventry International Student Scholarship (2027): Will the 50% Coventry University International Student Scholarship (offered in the November 2026 cycle) be open for 2027 intakes for Bangladeshi top-up applicants, and what are the exact application deadlines?
+4. ICA Student's Pass & FPS Refund Rules: What exact financial proof / bank balance or ICA security deposit applies to Bangladeshi nationals, and what is the exact refund percentage if the ICA Student's Pass is not approved?
+5. Coventry Transcript Wording (for France Master's): Will the final degree certificate and official transcript issued by Coventry University state Full-Time Honours (360 UK credits / 180 ECTS equivalent), and how is the blended delivery mode recorded?
+
+I have attached my updated CV for your review. Thank you very much for your clear guidance.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      }
+    ];
+
+    const state = {};
+    DRAFTS.forEach(d => {
+      state[d.id] = { to: d.to, cc: d.cc, subject: d.subject, body: d.body };
+    });
+
+    let activeId = DRAFTS[0].id;
+
+    const sidebarEl = document.getElementById("sidebar");
+    const toInput = document.getElementById("toInput");
+    const ccInput = document.getElementById("ccInput");
+    const subjectInput = document.getElementById("subjectInput");
+    const bodyInput = document.getElementById("bodyInput");
+    const toastEl = document.getElementById("toast");
+
+    function saveCurrentEdits() {
+      state[activeId] = {
+        to: toInput.value,
+        cc: ccInput.value,
+        subject: subjectInput.value,
+        body: bodyInput.value
+      };
+    }
+
+    function renderSidebar() {
+      sidebarEl.innerHTML = "";
+      let lastGroup = "";
+      DRAFTS.forEach(d => {
+        if (d.group !== lastGroup) {
+          const gl = document.createElement("div");
+          gl.className = "group-label";
+          gl.textContent = d.group;
+          sidebarEl.appendChild(gl);
+          lastGroup = d.group;
+        }
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "inst-btn" + (d.id === activeId ? " active" : "");
+        btn.onclick = () => selectDraft(d.id);
+        btn.innerHTML = `
+          <div class="inst-btn-top">
+            <span class="inst-name">${d.shortName}</span>
+            <span class="badge badge-${d.badgeType}">${d.badgeText}</span>
+          </div>
+          <span class="inst-sub">${d.sub}</span>
+        `;
+        sidebarEl.appendChild(btn);
+      });
+    }
+
+    function renderEditor() {
+      const d = DRAFTS.find(x => x.id === activeId);
+      const cur = state[activeId];
+
+      document.getElementById("instTitle").textContent = d.shortName;
+      document.getElementById("instSub").textContent = d.sub;
+
+      const badge = document.getElementById("instBadge");
+      badge.textContent = d.badgeText;
+      badge.className = "badge badge-" + d.badgeType;
+
+      const alertBox = document.getElementById("alertBox");
+      alertBox.className = "alert-box " + d.badgeType;
+      document.getElementById("alertTitle").textContent = d.alertTitle;
+      document.getElementById("alertBody").textContent = d.alertBody;
+
+      toInput.value = cur.to;
+      ccInput.value = cur.cc;
+      subjectInput.value = cur.subject;
+      bodyInput.value = cur.body;
+    }
+
+    function selectDraft(id) {
+      saveCurrentEdits();
+      activeId = id;
+      renderSidebar();
+      renderEditor();
+    }
+
+    function resetCurrent() {
+      const orig = DRAFTS.find(x => x.id === activeId);
+      state[activeId] = { to: orig.to, cc: orig.cc, subject: orig.subject, body: orig.body };
+      renderEditor();
+      showToast("Draft reset to original.");
+    }
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      setTimeout(() => toastEl.classList.remove("show"), 2000);
+    }
+
+    function copyText(mode) {
+      saveCurrentEdits();
+      const cur = state[activeId];
+      const text = mode === "all"
+        ? `To: ${cur.to}\n${cur.cc ? "CC: " + cur.cc + "\n" : ""}Subject: ${cur.subject}\n\n${cur.body}`
+        : cur.body;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(mode === "all" ? "Full email copied!" : "Email body copied!"));
+      } else {
+        const tmp = document.createElement("textarea");
+        tmp.value = text;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        document.body.removeChild(tmp);
+        showToast("Copied!");
+      }
+    }
+
+    function openMailClient() {
+      saveCurrentEdits();
+      const cur = state[activeId];
+      const params = [];
+      if (cur.cc.trim()) params.push("cc=" + encodeURIComponent(cur.cc.trim()));
+      params.push("subject=" + encodeURIComponent(cur.subject));
+      params.push("body=" + encodeURIComponent(cur.body));
+      window.location.href = `mailto:${encodeURIComponent(cur.to.trim())}?${params.join("&")}`;
+    }
+
+    [toInput, ccInput, subjectInput, bodyInput].forEach(el => {
+      el.addEventListener("input", saveCurrentEdits);
+    });
+
+    renderSidebar();
+    renderEditor();
+  </script>
+</body>
+</html>
