@@ -6,12 +6,11 @@
   <title>Shahriar_Ahmed_CV_UK_Ireland_2027</title>
   <style>
     :root {
-      --eu-navy: #0e4194;
-      --eu-blue: #1d5b9b;
-      --eu-light: #f0f4fa;
-      --text-main: #1f2328;
-      --text-muted: #525860;
-      --border: #d8dee6;
+      --accent: #0e4194;
+      --accent-soft: #f0f4fa;
+      --uk-ink: #111111;
+      --uk-muted: #444444;
+      --border: #d4dae3;
       --white: #ffffff;
     }
 
@@ -22,11 +21,11 @@
     }
 
     body {
-      background: #e9edf2;
-      color: var(--text-main);
-      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 9pt;
-      line-height: 1.36;
+      background: #e5e9f0;
+      color: var(--uk-ink);
+      font-family: Calibri, Arial, "Helvetica Neue", Helvetica, sans-serif;
+      font-size: 9.8pt;
+      line-height: 1.38;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
@@ -38,11 +37,12 @@
       padding: 12px 14px;
       background: #14284b;
       color: #ffffff;
-      border-radius: 6px;
+      border-radius: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
       font-size: 12.5px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 9px;
     }
 
     .toolbar-row {
@@ -57,7 +57,7 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
 
     .mode-btn {
@@ -65,7 +65,7 @@
       color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.35);
       padding: 6px 11px;
-      border-radius: 4px;
+      border-radius: 5px;
       font-weight: 600;
       font-size: 12px;
       cursor: pointer;
@@ -82,22 +82,18 @@
       color: #052e16;
       border: none;
       padding: 7px 14px;
-      border-radius: 4px;
+      border-radius: 5px;
       font-weight: 700;
       font-size: 12.5px;
       cursor: pointer;
-    }
-
-    .btn-primary:hover {
-      background: #4ade80;
     }
 
     .btn-secondary {
       background: rgba(255, 255, 255, 0.16);
       color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.4);
-      padding: 6px 11px;
-      border-radius: 4px;
+      padding: 6px 10px;
+      border-radius: 5px;
       font-weight: 600;
       font-size: 12px;
       cursor: pointer;
@@ -112,7 +108,7 @@
     }
 
     .toolbar-field input[type="text"] {
-      width: 112px;
+      width: 158px;
       padding: 4px 7px;
       border-radius: 4px;
       border: 1px solid rgba(255, 255, 255, 0.35);
@@ -122,89 +118,172 @@
       font-weight: 600;
     }
 
-    .toolbar-note {
+    .toolbar-warning {
       font-size: 11.2px;
       color: #fde68a;
-      line-height: 1.35;
+      line-height: 1.4;
+      background: rgba(0, 0, 0, 0.22);
+      padding: 6px 9px;
+      border-radius: 5px;
     }
 
-    /* A4 Page Container */
-    .page {
-      width: 210mm;
-      min-height: 297mm;
+    /* Mode toggles */
+    body.mode-uk .eu-only { display: none !important; }
+    body.mode-eu .uk-only { display: none !important; }
+    .hidden { display: none !important; }
+
+    /* Explicit 2-Sheet A4 Preview on Screen */
+    .cv-wrapper {
+      max-width: 210mm;
       margin: 0 auto 24px;
+    }
+
+    .sheet {
       background: var(--white);
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
-      padding: 10mm 13mm 11mm;
+      width: 100%;
+      padding: 13mm 15mm;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
     }
 
-    /* Mode visibility rules */
-    body.mode-uk .eu-only {
-      display: none !important;
+    .sheet-page2 {
+      page-break-before: always;
+      break-before: page;
     }
 
-    body.mode-eu .uk-only {
-      display: none !important;
+    /* ========================
+       UK / IRELAND ATS MODE
+       (Pure Single-Column, No Tables, No Photo/DOB/CV Header)
+       ======================== */
+    body.mode-uk .cv-header {
+      border-bottom: 1.5px solid #111111;
+      padding-bottom: 8px;
+      margin-bottom: 11px;
     }
 
-    .hidden {
-      display: none !important;
+    body.mode-uk .candidate-name {
+      font-size: 19pt;
+      font-weight: 700;
+      color: #111111;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      margin-bottom: 4px;
     }
 
-    /* Header */
-    .cv-header {
+    body.mode-uk .uk-contact-line {
+      font-size: 9.2pt;
+      color: #333333;
+      line-height: 1.4;
+    }
+
+    body.mode-uk .uk-contact-line a {
+      color: #111111;
+      text-decoration: none;
+    }
+
+    body.mode-uk .section {
+      margin-bottom: 11px;
+    }
+
+    body.mode-uk .section-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #111111;
+      border-bottom: 1px solid #888888;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    body.mode-uk .entry {
+      margin-bottom: 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    body.mode-uk .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    body.mode-uk .entry-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #111111;
+    }
+
+    body.mode-uk .entry-date {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #333333;
+      white-space: nowrap;
+    }
+
+    body.mode-uk .entry-org {
+      font-size: 9.3pt;
+      font-weight: 600;
+      color: #333333;
+      margin-bottom: 2px;
+    }
+
+    body.mode-uk .entry-sub {
+      font-size: 8.9pt;
+      color: #444444;
+      margin-bottom: 2px;
+    }
+
+    /* ========================
+       EU / EUROPASS MODE
+       ======================== */
+    body.mode-eu .cv-header {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       gap: 14px;
+      border-bottom: 2px solid var(--accent);
       padding-bottom: 9px;
-      border-bottom: 2px solid var(--eu-navy);
       margin-bottom: 10px;
     }
 
-    .header-left {
-      flex: 1;
-    }
-
-    .cv-tag {
+    body.mode-eu .eu-tag {
       font-size: 8pt;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--eu-blue);
+      color: var(--accent);
       margin-bottom: 2px;
     }
 
-    .candidate-name {
+    body.mode-eu .candidate-name {
       font-size: 18.5pt;
       font-weight: 700;
-      color: var(--eu-navy);
-      letter-spacing: 0.02em;
-      line-height: 1.12;
+      color: var(--accent);
+      line-height: 1.15;
       margin-bottom: 5px;
     }
 
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 2.5px 14px;
-      font-size: 8.4pt;
-      color: var(--text-main);
+    body.mode-eu .eu-contact-grid {
+      font-size: 8.6pt;
+      color: #1f2328;
+      line-height: 1.45;
     }
 
-    .contact-item strong {
-      color: var(--eu-navy);
-      font-weight: 600;
+    body.mode-eu .eu-contact-grid strong {
+      color: var(--accent);
     }
 
-    .contact-item a {
-      color: var(--eu-blue);
+    body.mode-eu .eu-contact-grid a {
+      color: var(--accent);
       text-decoration: none;
     }
 
     .photo-box {
-      width: 28mm;
-      height: 36mm;
+      width: 27mm;
+      height: 35mm;
       border: 1px solid var(--border);
       border-radius: 3px;
       overflow: hidden;
@@ -224,105 +303,85 @@
       display: block;
     }
 
-    /* Sections & Bulletproof Anti-Orphan Wrapper */
-    .section {
-      margin-bottom: 9.5px;
+    body.mode-eu .section {
+      margin-bottom: 10px;
     }
 
-    .keep-together {
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    .section-title {
-      font-size: 9.6pt;
+    body.mode-eu .section-title {
+      font-size: 9.8pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: var(--eu-navy);
-      background: var(--eu-light);
-      border-left: 3.5px solid var(--eu-navy);
-      padding: 3.5px 8px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-left: 3.5px solid var(--accent);
+      padding: 3px 8px;
       margin-bottom: 6px;
-      break-after: avoid;
-      page-break-after: avoid;
     }
 
-    .about-text {
-      text-align: justify;
-      color: var(--text-main);
-      padding: 0 1px;
-    }
-
-    /* Two-column entries */
-    .entry {
-      display: grid;
-      grid-template-columns: 34mm 1fr;
-      gap: 9px;
-      margin-bottom: 6.5px;
+    body.mode-eu .entry {
+      margin-bottom: 7px;
       break-inside: avoid;
       page-break-inside: avoid;
     }
 
-    .section > .entry:last-child,
-    .keep-together:last-child > .entry:last-child {
-      margin-bottom: 0;
+    body.mode-eu .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
-    .entry-meta {
-      font-size: 8pt;
-      color: var(--text-muted);
-      line-height: 1.32;
-      padding-top: 1px;
-    }
-
-    .entry-date {
+    body.mode-eu .entry-title {
+      font-size: 9.6pt;
       font-weight: 700;
-      color: var(--eu-blue);
-      display: block;
+      color: #1f2328;
     }
 
-    .entry-title {
-      font-size: 9.2pt;
+    body.mode-eu .entry-date {
+      font-size: 8.6pt;
       font-weight: 700;
-      color: var(--text-main);
-      line-height: 1.28;
+      color: var(--accent);
+      white-space: nowrap;
     }
 
-    .entry-org {
-      font-size: 8.5pt;
+    body.mode-eu .entry-org {
+      font-size: 8.9pt;
       font-weight: 600;
-      color: var(--eu-blue);
+      color: #1d5b9b;
       margin-bottom: 2px;
     }
 
-    .entry-sub {
-      font-size: 8.1pt;
-      color: var(--text-muted);
+    body.mode-eu .entry-sub {
+      font-size: 8.5pt;
+      color: #525860;
       margin-bottom: 2px;
-      line-height: 1.32;
     }
 
-    .entry-list {
-      margin-left: 13px;
+    /* Shared typography & lists */
+    .about-text {
+      text-align: left;
+      color: var(--uk-ink);
+    }
+
+    .bullet-list {
+      margin-left: 15px;
       margin-top: 2px;
     }
 
-    .entry-list li {
-      margin-bottom: 2px;
+    .bullet-list li {
+      margin-bottom: 2.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
-    /* Language Table */
-    .mother-tongue {
-      font-size: 8.5pt;
-      margin-bottom: 5px;
-    }
-
+    /* EU-only CEFR Language Table */
     .lang-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 8pt;
-      margin-bottom: 3px;
+      font-size: 8.2pt;
+      margin: 4px 0 3px;
     }
 
     .lang-table th,
@@ -334,8 +393,8 @@
     }
 
     .lang-table th {
-      background: var(--eu-light);
-      color: var(--eu-navy);
+      background: var(--accent-soft);
+      color: var(--accent);
       font-weight: 700;
     }
 
@@ -347,40 +406,55 @@
     }
 
     .cefr-note {
-      font-size: 7.4pt;
-      color: var(--text-muted);
+      font-size: 7.6pt;
+      color: #525860;
     }
 
-    /* Compact lists */
-    .simple-list {
-      margin-left: 14px;
+    .ref-line {
+      font-size: 9.3pt;
+      color: #222222;
     }
 
-    .simple-list li {
-      margin-bottom: 2.8px;
-      break-inside: avoid;
-      page-break-inside: avoid;
+    /* Mobile screen readability */
+    @media screen and (max-width: 780px) {
+      body { padding: 8px; }
+      .sheet { padding: 18px 16px; }
+      .toolbar-field input[type="text"] { width: 140px; }
     }
 
-    /* Print rules */
+    /* Print rules (Desktop & iOS Safari safe) */
     @page {
-      size: A4;
+      size: A4 portrait;
       margin: 10mm 12mm;
     }
 
     @media print {
       body {
-        background: #ffffff;
+        background: #ffffff !important;
+        padding: 0 !important;
+        font-size: 9.3pt;
+        line-height: 1.34;
       }
+
       .toolbar {
         display: none !important;
       }
-      .page {
-        width: 100%;
-        min-height: auto;
+
+      .cv-wrapper {
+        max-width: none;
         margin: 0;
-        padding: 0;
-        box-shadow: none;
+      }
+
+      .sheet {
+        box-shadow: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+      }
+
+      .sheet-page2 {
+        page-break-before: always !important;
+        break-before: page !important;
       }
     }
   </style>
@@ -391,15 +465,15 @@
   <div class="toolbar">
     <div class="toolbar-row">
       <div class="toolbar-group">
-        <strong>CV Mode:</strong>
-        <button type="button" class="mode-btn active" id="btnUk" onclick="setMode('uk')">UK / Ireland (No Photo / No DOB)</button>
+        <strong>CV Standard:</strong>
+        <button type="button" class="mode-btn active" id="btnUk" onclick="setMode('uk')">UK / Ireland ATS (Single-Column, No Photo/DOB)</button>
         <button type="button" class="mode-btn" id="btnEu" onclick="setMode('eu')">EU / France / Switzerland (Europass)</button>
       </div>
       <div class="toolbar-group">
         <input type="file" id="photoInput" accept="image/*" style="display:none;" />
-        <button type="button" class="btn-secondary eu-only" onclick="document.getElementById('photoInput').click()">+ Add Photo</button>
+        <button type="button" class="btn-secondary eu-only" onclick="document.getElementById('photoInput').click()">+ Add Formal Photo</button>
         <button type="button" class="btn-secondary eu-only hidden" id="removePhotoBtn" onclick="removePhoto()">Remove Photo</button>
-        <button type="button" class="btn-primary" onclick="window.print()">Save / Print as A4 PDF</button>
+        <button type="button" class="btn-primary" onclick="window.print()">Print / Save A4 PDF</button>
       </div>
     </div>
 
@@ -407,275 +481,251 @@
       <div class="toolbar-group">
         <label class="toolbar-field">
           AIMS Class Dates:
-          <input type="text" id="othmDateInput" value="03/2026 – 02/2027" oninput="updateDates()" />
+          <input type="text" id="othmDateInput" value="March 2026 – February 2027" oninput="updateDates()" />
         </label>
         <label class="toolbar-field">
           the elléGENTS Dates:
-          <input type="text" id="brandDateInput" value="2025 – Present" oninput="updateDates()" />
+          <input type="text" id="brandDateInput" value="January 2025 – Present" oninput="updateDates()" />
         </label>
         <label class="toolbar-field" style="cursor:pointer;">
           <input type="checkbox" id="toggleWebsite" checked onchange="toggleWeb()" />
           Show Portfolio URL
         </label>
       </div>
-      <div class="toolbar-note">
-        Check AIMS admission receipt for exact start month before printing. Print settings: A4 · Margins: None · Background graphics: ON.
-      </div>
+    </div>
+
+    <div class="toolbar-warning">
+      <strong>Verify Dates Before Saving:</strong> Match AIMS start month exactly to your admission receipt (date discrepancies trigger admissions flags).<br />
+      <strong>iPhone Safari PDF Trick:</strong> Do NOT tap "Create PDF". Tap <strong>Share → Print → Paper Size: A4 → Share icon (or Pinch-Out preview) → Save to Files</strong> for an exact 2-page A4 PDF.
     </div>
   </div>
 
-  <!-- A4 CV DOCUMENT -->
-  <main class="page">
-    <!-- HEADER -->
-    <header class="cv-header">
-      <div class="header-left">
-        <div class="cv-tag uk-only">Curriculum Vitae</div>
-        <div class="cv-tag eu-only">Curriculum Vitae · Europass Format</div>
-        <h1 class="candidate-name">SHAHRIAR AHMED</h1>
-        <div class="contact-grid">
-          <div class="contact-item"><strong>Phone:</strong> +880 1533-151948</div>
-          <div class="contact-item"><strong>Email:</strong> scoutshahriarahmed@gmail.com</div>
-          <div class="contact-item"><strong>Address:</strong> Dakshinkhan, Uttara, 1230 Dhaka, Bangladesh</div>
-          <div class="contact-item"><strong>Nationality:</strong> Bangladeshi</div>
-          <div class="contact-item eu-only"><strong>Date of birth:</strong> 02/11/2007</div>
-          <div class="contact-item" id="headerWebsite"><strong>Portfolio:</strong> <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></div>
+  <main class="cv-wrapper">
+    <!-- ==================== PAGE 1 ==================== -->
+    <div class="sheet sheet-page1">
+      <header class="cv-header">
+        <div style="flex:1;">
+          <div class="eu-tag eu-only">Curriculum Vitae · Europass Format</div>
+          <h1 class="candidate-name">SHAHRIAR AHMED</h1>
+
+          <!-- UK / Ireland Contact Line (No DOB, No Photo, No Nationality, No Street Address) -->
+          <div class="uk-contact-line uk-only">
+            Dhaka, Bangladesh &nbsp;|&nbsp; +880 1533-151948 &nbsp;|&nbsp; scoutshahriarahmed@gmail.com<span id="ukWebWrap"> &nbsp;|&nbsp; <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></span>
+          </div>
+
+          <!-- EU / Europass Contact Details -->
+          <div class="eu-contact-grid eu-only">
+            <strong>Date of birth:</strong> 02/11/2007 &nbsp;|&nbsp; <strong>Nationality:</strong> Bangladeshi &nbsp;|&nbsp; <strong>Phone:</strong> +880 1533-151948<br />
+            <strong>Email:</strong> scoutshahriarahmed@gmail.com &nbsp;|&nbsp; <strong>Address:</strong> Dakshinkhan, Uttara, 1230 Dhaka, Bangladesh<span id="euWebWrap"> &nbsp;|&nbsp; <strong>Portfolio:</strong> <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></span>
+          </div>
         </div>
-      </div>
-      <div class="photo-box eu-only" id="photoBox">
-        <img id="photoPreview" alt="Shahriar Ahmed" />
-      </div>
-    </header>
 
-    <!-- PROFILE / ABOUT ME -->
-    <section class="section keep-together">
-      <h2 class="section-title">Personal Profile</h2>
-      <p class="about-text">
-        Undergraduate hospitality management student completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (240 UK Credits / 120 ECTS, equivalent to Year 2 of a 3-year Bachelor's degree) in February 2027, supported by attended vocational training in front-desk operations. Applying for Final-Year (Level 6 / NFQ Level 8 / Bac+3) direct entry into an on-campus Bachelor's Honours Top-Up in Hospitality, Tourism, or Business Management for September 2027. Documented hands-on experience in ceremonial guest protocol, high-volume event registration, emergency crowd safety, and independent brand operations across English, Bengali, Hindi, Urdu, and French (A2).
-      </p>
-    </section>
+        <div class="photo-box eu-only" id="photoBox">
+          <img id="photoPreview" alt="Shahriar Ahmed" />
+        </div>
+      </header>
 
-    <!-- EDUCATION AND TRAINING -->
-    <section class="section">
-      <div class="keep-together">
-        <h2 class="section-title">Education and Training</h2>
+      <!-- PERSONAL PROFILE -->
+      <section class="section">
+        <h2 class="section-title">Personal Profile</h2>
+        <p class="about-text">
+          Hospitality management undergraduate completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (240 UK Credits / 120 ECTS, equivalent to Year 2 of a three-year UK Bachelor's honours degree) in February 2027, supported by attended vocational training in front-desk operations. Seeking direct final-year (Level 6 / NFQ Level 8 / Bac+3) entry into an on-campus Bachelor's Honours Top-Up programme in Hospitality, Tourism, or Business Management for September 2027. Experienced in ceremonial guest protocol, high-volume event registration, emergency crowd safety, and independent brand operations across English, Bengali, Hindi, Urdu, and French (A2).
+        </p>
+      </section>
+
+      <!-- EDUCATION AND TRAINING -->
+      <section class="section">
+        <h2 class="section-title">Education and Qualifications</h2>
+
         <div class="entry">
-          <div class="entry-meta">
-            <span class="entry-date" id="othmDateDisplay">03/2026 – 02/2027</span>
-            <span>(Expected)<br>Dhaka, Bangladesh</span>
-          </div>
-          <div>
+          <div class="entry-top">
             <div class="entry-title">OTHM Level 5 Extended Diploma in Tourism and Hospitality Management</div>
-            <div class="entry-org">Awarding Body: OTHM Qualifications, United Kingdom (Ofqual QAN: 610/0336/0 | Recognition No: RN5284)</div>
-            <div class="entry-sub">Delivery Centre: AIMS Academy (Bangladesh), Dhaka (ID: DHA124) | OTHM LRN: 260716054 (UK Registration: 16/07/2026)</div>
-            <div class="entry-sub"><strong>RQF / EQF Level 5</strong> | 240 UK Credits / <strong>120 ECTS</strong> | 2,400 TQT / 1,200 GLH (Accelerated Full-Time; UK HND / Year 2 Bachelor's equivalent)</div>
-            <ul class="entry-list">
-              <li><strong>Level 4 (120 UK Credits / 60 ECTS):</strong> Academic Writing and Research Skills; Business Environment for Tourism and Hospitality; Services Marketing in Tourism and Hospitality; Sustainability in Tourism and Hospitality; Events Management; The Development of the Tourism and Hospitality Industry.</li>
-              <li><strong>Level 5 (120 UK Credits / 60 ECTS):</strong> Digital Marketing Management for Tourism and Hospitality; Operations Management; Management Accounting; Management of Human Resources; Customer Relationship Management; Contemporary Issues in Tourism and Hospitality.</li>
-            </ul>
+            <div class="entry-date" id="othmDateDisplay">March 2026 – February 2027 (Expected)</div>
           </div>
+          <div class="entry-org">Awarding Body: OTHM Qualifications, United Kingdom (Ofqual QAN: 610/0336/0 | Recognition No: RN5284)</div>
+          <div class="entry-sub">Approved Delivery Centre: AIMS Academy (Bangladesh), Dhaka (Student ID: DHA124) | OTHM LRN: 260716054 (Registered: 16 July 2026)</div>
+          <div class="entry-sub"><strong>Equivalence:</strong> RQF / EQF Level 5 | 240 UK Credits / 120 ECTS | 2,400 TQT / 1,200 GLH (UK HND / Year 2 Bachelor's equivalent; assessed 100% in English)</div>
+          <ul class="bullet-list">
+            <li><strong>Level 4 Mandatory Units (120 UK Credits / 60 ECTS):</strong> Academic Writing and Research Skills; Business Environment for Tourism and Hospitality; Services Marketing in Tourism and Hospitality; Sustainability in Tourism and Hospitality; Events Management; The Development of the Tourism and Hospitality Industry.</li>
+            <li><strong>Level 5 Mandatory Units (120 UK Credits / 60 ECTS):</strong> Digital Marketing Management for Tourism and Hospitality; Operations Management; Management Accounting; Management of Human Resources; Customer Relationship Management; Contemporary Issues in Tourism and Hospitality.</li>
+          </ul>
         </div>
-      </div>
 
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">04/2026 – 07/2026</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Front Desk &amp; Front Office Operations (Attended)</div>
+        <div class="entry">
+          <div class="entry-top">
+            <div class="entry-title">Front Desk and Front Office Operations (Attended)</div>
+            <div class="entry-date">April 2026 – July 2026</div>
+          </div>
           <div class="entry-org">Bangladesh Hotel Management and Tourism Training Institute (BHMTTI), Dhaka</div>
         </div>
-      </div>
 
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">07/2023 – 08/2025</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Higher Secondary Certificate (HSC) — Science</div>
-          <div class="entry-org">Bangladesh Air Force Shaheen College Kurmitola, Dhaka Cantt (EIIN: 107859)</div>
-          <div class="entry-sub">Grade: <strong>GPA 4.50 / 5.00</strong> (Roll: 101499 | Reg. No: 2010784281)</div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">01/2021 – 05/2023</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Secondary School Certificate (SSC) — Science</div>
-          <div class="entry-org">Civil Aviation High School, Kurmitola, Dhaka (ID: BM01116)</div>
-          <div class="entry-sub">Grade: <strong>GPA 5.00 / 5.00</strong></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE, LEADERSHIP & OPERATIONS -->
-    <section class="section">
-      <div class="keep-together">
-        <h2 class="section-title">Experience, Leadership &amp; Operations</h2>
         <div class="entry">
-          <div class="entry-meta">
-            <span class="entry-date" id="brandDateDisplay">2025 – Present</span>
-            <span>Dhaka, Bangladesh</span>
+          <div class="entry-top">
+            <div class="entry-title">Higher Secondary Certificate (HSC) — Science</div>
+            <div class="entry-date">July 2023 – August 2025</div>
           </div>
-          <div>
-            <div class="entry-title">Founder — the elléGENTS</div>
-            <ul class="entry-list">
-              <li>Established and managed an independent youth apparel brand; handled product direction, visual positioning, pricing, and direct customer communication.</li>
-            </ul>
+          <div class="entry-org">Bangladesh Air Force Shaheen College Kurmitola, Dhaka Cantt (EIIN: 107859)</div>
+          <div class="entry-sub">Result: <strong>GPA 4.50 / 5.00</strong> (Roll: 101499 | Reg. No: 2010784281)</div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-top">
+            <div class="entry-title">Secondary School Certificate (SSC) — Science</div>
+            <div class="entry-date">January 2021 – May 2023</div>
           </div>
+          <div class="entry-org">Civil Aviation High School, Kurmitola, Dhaka (ID: BM01116)</div>
+          <div class="entry-sub">Result: <strong>GPA 5.00 / 5.00</strong></div>
         </div>
-      </div>
+      </section>
+    </div>
 
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">12/2025 – Present</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Rover Mate</div>
-          <div class="entry-org">Friends Open Scout Group, Bangladesh Scouts (BS ID: AD0154)</div>
-          <ul class="entry-list">
-            <li>Trained in unit leadership (69th Course for Rover Mate), first aid, and fire safety; coordinated camp logistics across national and university-level scout gatherings.</li>
-            <li>Executed frontline emergency fire response, crowd evacuation, and relief distribution during the Korail Slum Fire (25/11/2025).</li>
+    <!-- ==================== PAGE 2 ==================== -->
+    <div class="sheet sheet-page2">
+      <!-- EXPERIENCE, LEADERSHIP AND OPERATIONS -->
+      <section class="section">
+        <h2 class="section-title">Experience, Leadership and Operations</h2>
+
+        <div class="entry">
+          <div class="entry-top">
+            <div class="entry-title">Founder — the elléGENTS (Independent Youth Apparel Venture)</div>
+            <div class="entry-date" id="brandDateDisplay">January 2025 – Present</div>
+          </div>
+          <div class="entry-org">Dhaka, Bangladesh</div>
+          <ul class="bullet-list">
+            <li>Established and managed an independent youth apparel brand; directed product planning, visual positioning, pricing, and direct customer communication.</li>
           </ul>
         </div>
-      </div>
 
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">01/2024 – 09/2026</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Event &amp; Front-Desk Operations Volunteer</div>
-          <div class="entry-org">British Council Bangladesh, Bangladesh Red Crescent Society &amp; VBD</div>
-          <ul class="entry-list">
-            <li>Operated front-desk check-in, visitor guidance, and session crowd flow at a British Council event (09/2026).</li>
-            <li>Coordinated guest reception and hospitality logistics for 300+ attendees at the 2nd National Cultural Fiesta (2024) and food/guest operations for Special Olympics / SWID Bangladesh events.</li>
-            <li>Managed high-volume public service queues for 1,500+ children (National Vitamin A+ Campaign) and 400+ students (Typhoid Vaccination Campaign, 10/2025 – 11/2025), plus a 3-month municipal civic campaign with BRAC and DNCC.</li>
+        <div class="entry">
+          <div class="entry-top">
+            <div class="entry-title">Rover Mate (Youth Unit Leader)</div>
+            <div class="entry-date">December 2025 – Present</div>
+          </div>
+          <div class="entry-org">Friends Open Scout Group, Bangladesh Scouts (BS ID: AD0154), Dhaka</div>
+          <ul class="bullet-list">
+            <li>Completed the 69th Course for Rover Mate alongside first aid and fire safety training; organised camp logistics across national and university-level scout gatherings.</li>
+            <li>Supported frontline emergency fire response, crowd evacuation, and relief distribution during the Korail Slum Fire (25 November 2025).</li>
           </ul>
         </div>
-      </div>
 
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">07/2023 – 07/2025</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Cadet Sergeant</div>
-          <div class="entry-org">56 BNCC Squadron (Air Wing), BAF Shaheen College Kurmitola (Cadet No: 23561321)</div>
-          <ul class="entry-list">
-            <li>Managed ceremonial guest protocol, venue coordination, and squad discipline for institutional college events; trained junior Batch-24th cadets.</li>
+        <div class="entry">
+          <div class="entry-top">
+            <div class="entry-title">Event and Front-Desk Operations Volunteer</div>
+            <div class="entry-date">January 2024 – September 2026</div>
+          </div>
+          <div class="entry-org">British Council Bangladesh, Bangladesh Red Crescent Society and Volunteer for Bangladesh (VBD), Dhaka</div>
+          <ul class="bullet-list">
+            <li>Operated front-desk check-in, visitor guidance, and session crowd flow at a British Council event (September 2026).</li>
+            <li>Coordinated guest reception and hospitality logistics for 300+ attendees at the 2nd National Cultural Fiesta (2024) and meal/guest operations for Special Olympics / SWID Bangladesh events.</li>
+            <li>Managed high-volume public queues for 1,500+ children (National Vitamin A+ Campaign) and 400+ students (Typhoid Vaccination Campaign, Oct–Nov 2025), alongside a three-month civic campaign with BRAC and DNCC.</li>
           </ul>
         </div>
-      </div>
 
-      <div class="entry">
-        <div class="entry-meta">
-          <span class="entry-date">01/2018 – 06/2023</span>
-          <span>Dhaka, Bangladesh</span>
-        </div>
-        <div>
-          <div class="entry-title">Patrol Leader (Service Stage)</div>
-          <div class="entry-org">159th Civil Aviation High School Scout Group</div>
-          <ul class="entry-list">
-            <li>Directed patrol operations for 5 years; completed Patrol Leaders' Training Course (PLTC).</li>
+        <div class="entry">
+          <div class="entry-top">
+            <div class="entry-title">Cadet Sergeant</div>
+            <div class="entry-date">July 2023 – July 2025</div>
+          </div>
+          <div class="entry-org">56 BNCC Squadron (Air Wing), BAF Shaheen College Kurmitola (Cadet No: 23561321), Dhaka</div>
+          <ul class="bullet-list">
+            <li>Organised ceremonial guest protocol, venue coordination, and squad discipline for institutional college ceremonies; mentored junior Batch-24th cadets.</li>
           </ul>
         </div>
-      </div>
-    </section>
 
-    <!-- LANGUAGE SKILLS -->
-    <section class="section keep-together">
-      <h2 class="section-title">Language Skills</h2>
-      <div class="mother-tongue"><strong>Mother tongue:</strong> Bengali</div>
-      <table class="lang-table">
-        <thead>
-          <tr>
-            <th>Language</th>
-            <th>Listening</th>
-            <th>Reading</th>
-            <th>Spoken Interaction</th>
-            <th>Spoken Production</th>
-            <th>Writing</th>
-            <th>Verification / Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>English</strong></td>
-            <td>B2</td>
-            <td>B2</td>
-            <td>B2</td>
-            <td>B2</td>
-            <td>B2</td>
-            <td>Studied/assessed in English (UK OTHM); IELTS Academic scheduled Q1 2027</td>
-          </tr>
-          <tr>
-            <td><strong>French</strong></td>
-            <td>A2</td>
-            <td>A2</td>
-            <td>A2</td>
-            <td>A2</td>
-            <td>A2</td>
-            <td>DELF A1 Certified (70/100, 09/2026); A2 completed at Alliance Française de Dhaka; DELF A2 exam 12/12/2026</td>
-          </tr>
-          <tr>
-            <td><strong>Hindi</strong></td>
-            <td>B2</td>
-            <td>–</td>
-            <td>B2</td>
-            <td>B2</td>
-            <td>–</td>
-            <td>Spoken and listening proficiency</td>
-          </tr>
-          <tr>
-            <td><strong>Urdu</strong></td>
-            <td>B2</td>
-            <td>–</td>
-            <td>B2</td>
-            <td>B2</td>
-            <td>–</td>
-            <td>Spoken and listening proficiency</td>
-          </tr>
-        </tbody>
-      </table>
-      <div class="cefr-note">CEFR Levels: A1/A2 Basic user – B1/B2 Independent user – C1/C2 Proficient user</div>
-    </section>
+        <div class="entry">
+          <div class="entry-top">
+            <div class="entry-title">Patrol Leader (Service Stage)</div>
+            <div class="entry-date">January 2018 – June 2023</div>
+          </div>
+          <div class="entry-org">159th Civil Aviation High School Scout Group, Dhaka</div>
+          <ul class="bullet-list">
+            <li>Directed youth patrol operations for five years and completed the Patrol Leaders' Training Course (PLTC).</li>
+          </ul>
+        </div>
+      </section>
 
-    <!-- PRACTICAL SKILLS & INDUSTRY EXPOSURE -->
-    <section class="section keep-together">
-      <h2 class="section-title">Practical Skills &amp; Industry Exposure</h2>
-      <ul class="simple-list">
-        <li><strong>Guest &amp; Event Operations:</strong> Front-desk registration, ceremonial guest protocol, queue/crowd management, crisis composure, and multilingual guest communication.</li>
-        <li><strong>Industry &amp; Safety Exposure:</strong> Attended technical sessions on high-rise building fire safety, means of egress, and digital security (IFSSE 2026, ESSAB), and conducted B2B hospitality operations discussions with houseboat fleet (HOAB) and Sundarbans eco-resort (ROAS) associations at BYTE 2026 / BTTF 2025.</li>
-        <li><strong>Digital &amp; Outdoor:</strong> Microsoft Word, Excel, PowerPoint; <span id="inlineWebsite">web portfolio management (www.captainhorontoron.com); </span>self-managed 7-day mountain trek logistics (Saka Haphong &amp; Tajindong, 03/2026).</li>
-      </ul>
-    </section>
+      <!-- LANGUAGES (Single-column in UK Mode; CEFR Table in EU Mode) -->
+      <section class="section">
+        <h2 class="section-title">Languages</h2>
 
-    <!-- HONOURS AND DISTINCTIONS -->
-    <section class="section keep-together">
-      <h2 class="section-title">Honours and Distinctions</h2>
-      <ul class="simple-list">
-        <li><strong>11/2026:</strong> Certificate of BNCC Appreciation (BAF Shaheen College Kurmitola, Ref: 06.03.2600.577.95.003.26.005/52A) &amp; Batch-23rd Award of Excellence.</li>
-        <li><strong>2024:</strong> 3rd Position (Project Display) — 5th Higgs Boson National Science Festival.</li>
-        <li><strong>2023:</strong> Honorary Best Student Award — Cambrian School, Dhaka.</li>
-      </ul>
-    </section>
+        <ul class="bullet-list uk-only">
+          <li><strong>Bengali:</strong> Native speaker.</li>
+          <li><strong>English:</strong> Independent/Fluent (CEFR B2 across all skills; OTHM programme studied and assessed in English; IELTS Academic scheduled Q1 2027).</li>
+          <li><strong>French:</strong> Elementary/Pre-Intermediate (CEFR A2; DELF A1 certified at 70/100 in September 2026; A2 completed at Alliance Française de Dhaka; sitting DELF A2 on 12 December 2026).</li>
+          <li><strong>Hindi and Urdu:</strong> Upper-Intermediate spoken and listening proficiency (CEFR B2).</li>
+        </ul>
 
-    <!-- REFERENCES -->
-    <section class="section keep-together">
-      <h2 class="section-title">References</h2>
-      <ul class="simple-list">
-        <li><strong>Papiya Khan</strong> — Professor Under Officer &amp; Flight Commander (BNCC), BAF Shaheen College Kurmitola, Dhaka (Signed attestation on file).</li>
-        <li>Academic (AIMS Academy, Dhaka) and scouting (Friends Open Scout Group, Dhaka) references available upon request.</li>
-      </ul>
-    </section>
+        <div class="eu-only">
+          <div style="font-size:8.6pt; margin-bottom:4px;"><strong>Mother tongue:</strong> Bengali</div>
+          <table class="lang-table">
+            <thead>
+              <tr>
+                <th>Language</th>
+                <th>Listening</th>
+                <th>Reading</th>
+                <th>Spoken Interaction</th>
+                <th>Spoken Production</th>
+                <th>Writing</th>
+                <th>Verification / Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>English</strong></td>
+                <td>B2</td><td>B2</td><td>B2</td><td>B2</td><td>B2</td>
+                <td>Studied/assessed in English (UK OTHM); IELTS Academic scheduled Q1 2027</td>
+              </tr>
+              <tr>
+                <td><strong>French</strong></td>
+                <td>A2</td><td>A2</td><td>A2</td><td>A2</td><td>A2</td>
+                <td>DELF A1 Certified (70/100, 09/2026); A2 completed at Alliance Française; DELF A2 exam 12/12/2026</td>
+              </tr>
+              <tr>
+                <td><strong>Hindi</strong></td>
+                <td>B2</td><td>–</td><td>B2</td><td>B2</td><td>–</td>
+                <td>Spoken and listening proficiency</td>
+              </tr>
+              <tr>
+                <td><strong>Urdu</strong></td>
+                <td>B2</td><td>–</td><td>B2</td><td>B2</td><td>–</td>
+                <td>Spoken and listening proficiency</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="cefr-note">CEFR Levels: A1/A2 Basic user – B1/B2 Independent user – C1/C2 Proficient user</div>
+        </div>
+      </section>
+
+      <!-- PRACTICAL SKILLS AND INDUSTRY EXPOSURE -->
+      <section class="section">
+        <h2 class="section-title">Skills and Industry Exposure</h2>
+        <ul class="bullet-list">
+          <li><strong>Guest and Event Operations:</strong> Front-desk registration, ceremonial guest protocol, queue and crowd management, crisis composure, and multilingual guest communication.</li>
+          <li><strong>Industry and Safety Exposure:</strong> Attended technical sessions on high-rise fire safety, means of egress, and digital security (IFSSE 2026, ESSAB), and conducted B2B hospitality operations discussions with houseboat fleet (HOAB) and Sundarbans eco-resort (ROAS) associations at BYTE 2026 and BTTF 2025.</li>
+          <li><strong>Digital and Outdoor Logistics:</strong> Microsoft Word, Excel, and PowerPoint; <span id="inlineWebsite">web portfolio management (www.captainhorontoron.com); </span>self-managed seven-day mountain trek logistics (Saka Haphong and Tajindong, March 2026).</li>
+        </ul>
+      </section>
+
+      <!-- HONOURS AND DISTINCTIONS -->
+      <section class="section">
+        <h2 class="section-title">Honours and Distinctions</h2>
+        <ul class="bullet-list">
+          <li><strong>November 2026:</strong> Certificate of BNCC Appreciation (BAF Shaheen College Kurmitola, Ref: 06.03.2600.577.95.003.26.005/52A) and Batch-23rd Award of Excellence.</li>
+          <li><strong>2024:</strong> 3rd Position (Project Display) — 5th Higgs Boson National Science Festival.</li>
+          <li><strong>2023:</strong> Honorary Best Student Award — Cambrian School, Dhaka.</li>
+        </ul>
+      </section>
+
+      <!-- REFERENCES -->
+      <section class="section" style="margin-bottom:0;">
+        <h2 class="section-title">References</h2>
+        <p class="ref-line uk-only">References available on request.</p>
+        <ul class="bullet-list eu-only">
+          <li><strong>Papiya Khan</strong> — Professor Under Officer and Flight Commander (BNCC), BAF Shaheen College Kurmitola, Dhaka (Signed attestation on file).</li>
+          <li>Academic (AIMS Academy, Dhaka) and scouting (Friends Open Scout Group, Dhaka) references available on request.</li>
+        </ul>
+      </section>
+    </div>
   </main>
 
   <script>
@@ -690,15 +740,18 @@
     }
 
     function updateDates() {
+      const othmVal = document.getElementById('othmDateInput').value.trim();
+      const brandVal = document.getElementById('brandDateInput').value.trim();
       document.getElementById('othmDateDisplay').textContent =
-        document.getElementById('othmDateInput').value.trim() || '03/2026 – 02/2027';
+        (othmVal || 'March 2026 – February 2027') + ' (Expected)';
       document.getElementById('brandDateDisplay').textContent =
-        document.getElementById('brandDateInput').value.trim() || '2025 – Present';
+        brandVal || 'January 2025 – Present';
     }
 
     function toggleWeb() {
       const show = document.getElementById('toggleWebsite').checked;
-      document.getElementById('headerWebsite').classList.toggle('hidden', !show);
+      document.getElementById('ukWebWrap').classList.toggle('hidden', !show);
+      document.getElementById('euWebWrap').classList.toggle('hidden', !show);
       document.getElementById('inlineWebsite').classList.toggle('hidden', !show);
     }
 
