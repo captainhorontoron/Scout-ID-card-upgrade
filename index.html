@@ -3,1021 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shahriar_Ahmed_Executive_CV_2027</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --navy: #132238;
-      --navy-mid: #233a5c;
-      --gold: #9a7b4f;
-      --gold-soft: #f8f5ef;
-      --slate-bg: #f6f8fb;
-      --ink: #1e242b;
-      --muted: #525d6b;
-      --line: #dde3ec;
-      --white: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background: #dde3ec;
-      color: var(--ink);
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 8.6pt;
-      line-height: 1.42;
-      -webkit-font-smoothing: antialiased;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-
-    /* Screen-only control bar */
-    .toolbar {
-      max-width: 210mm;
-      margin: 12px auto 10px;
-      padding: 12px 15px;
-      background: var(--navy);
-      color: #ffffff;
-      border-radius: 10px;
-      box-shadow: 0 6px 20px rgba(19, 34, 56, 0.25);
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-      font-size: 12px;
-    }
-
-    .toolbar-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .toolbar-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .mode-btn {
-      background: rgba(255, 255, 255, 0.1);
-      color: #e2e8f0;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 11.5px;
-      cursor: pointer;
-    }
-
-    .mode-btn.active {
-      background: #ffffff;
-      color: var(--navy);
-      border-color: #ffffff;
-    }
-
-    .btn-gold {
-      background: #c8a46b;
-      color: #132238;
-      border: none;
-      padding: 7px 15px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 12px;
-      cursor: pointer;
-    }
-
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.14);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 6px 11px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 11.5px;
-      cursor: pointer;
-    }
-
-    .toolbar-field {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 11px;
-      color: #cbd5e1;
-    }
-
-    .toolbar-field input[type="text"] {
-      width: 145px;
-      padding: 4px 8px;
-      border-radius: 5px;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      background: #ffffff;
-      color: var(--navy);
-      font-size: 11px;
-      font-weight: 600;
-    }
-
-    .toolbar-tip {
-      font-size: 11px;
-      color: #f3dfb8;
-      background: rgba(255, 255, 255, 0.08);
-      padding: 6px 10px;
-      border-radius: 6px;
-      line-height: 1.38;
-    }
-
-    /* Mode toggles */
-    body.mode-uk .eu-only { display: none !important; }
-    body.mode-eu .uk-only { display: none !important; }
-    .hidden { display: none !important; }
-
-    /* A4 Sheet Layout */
-    .cv-wrapper {
-      max-width: 210mm;
-      margin: 0 auto 24px;
-    }
-
-    .sheet {
-      background: var(--white);
-      width: 100%;
-      padding: 12mm 14mm 11mm;
-      margin-bottom: 14px;
-      box-shadow: 0 8px 28px rgba(19, 34, 56, 0.14);
-      position: relative;
-      border-top: 4px solid var(--navy);
-    }
-
-    .sheet-page2 {
-      page-break-before: always;
-      break-before: page;
-    }
-
-    /* ================= HEADER ================= */
-    .cv-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 10px;
-    }
-
-    .header-main {
-      flex: 1;
-    }
-
-    .kicker {
-      font-size: 7.4pt;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 3px;
-    }
-
-    .candidate-name {
-      font-family: "Playfair Display", Georgia, serif;
-      font-size: 22pt;
-      font-weight: 700;
-      color: var(--navy);
-      letter-spacing: 0.03em;
-      line-height: 1.1;
-      margin-bottom: 4px;
-    }
-
-    .candidate-sub {
-      font-size: 8.6pt;
-      font-weight: 500;
-      color: var(--navy-mid);
-      margin-bottom: 7px;
-    }
-
-    .contact-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4px 12px;
-      font-size: 8pt;
-      color: var(--muted);
-      line-height: 1.4;
-    }
-
-    .contact-bar span {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .contact-bar strong {
-      color: var(--navy);
-      font-weight: 600;
-    }
-
-    .contact-bar a {
-      color: var(--navy-mid);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .sep {
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    .photo-frame {
-      width: 26mm;
-      height: 33mm;
-      border: 1.5px solid var(--gold);
-      padding: 2px;
-      border-radius: 3px;
-      background: var(--white);
-      flex-shrink: 0;
-      display: none;
-    }
-
-    body.mode-eu .photo-frame.has-photo {
-      display: block;
-    }
-
-    .photo-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      border-radius: 1.5px;
-    }
-
-    /* Running Header on Page 2 */
-    .p2-banner {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 10px;
-      font-size: 7.5pt;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .p2-banner strong {
-      font-family: "Playfair Display", Georgia, serif;
-      font-size: 9.5pt;
-      letter-spacing: 0.05em;
-      color: var(--navy);
-    }
-
-    /* ================= SECTIONS ================= */
-    .section {
-      margin-bottom: 10px;
-    }
-
-    .section:last-child {
-      margin-bottom: 0;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 6px;
-      break-after: avoid;
-      page-break-after: avoid;
-    }
-
-    .section-title {
-      font-size: 8.6pt;
-      font-weight: 700;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      color: var(--navy);
-      white-space: nowrap;
-    }
-
-    .section-rule {
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(to right, var(--gold) 0%, var(--line) 35%, var(--line) 100%);
-    }
-
-    /* Executive Summary Callout */
-    .summary-box {
-      background: var(--slate-bg);
-      border-left: 3px solid var(--gold);
-      padding: 7px 10px;
-      border-radius: 0 4px 4px 0;
-      font-size: 8.4pt;
-      color: var(--ink);
-      line-height: 1.44;
-    }
-
-    /* Featured OTHM Card */
-    .featured-edu {
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--navy);
-      border-radius: 4px;
-      padding: 7px 10px;
-      margin-bottom: 7px;
-      background: var(--white);
-      break-inside: avoid;
-    }
-
-    .entry-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .entry-title {
-      font-size: 9pt;
-      font-weight: 700;
-      color: var(--navy);
-      line-height: 1.25;
-    }
-
-    .entry-date {
-      font-size: 7.8pt;
-      font-weight: 600;
-      color: var(--gold);
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .entry-org {
-      font-size: 8.1pt;
-      font-weight: 600;
-      color: var(--navy-mid);
-      margin-top: 1px;
-    }
-
-    .meta-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4px;
-      margin: 5px 0 6px;
-    }
-
-    .pill {
-      font-size: 7.2pt;
-      font-weight: 600;
-      color: var(--navy);
-      background: var(--gold-soft);
-      border: 1px solid #e5d8c0;
-      padding: 1.5px 6px;
-      border-radius: 3px;
-    }
-
-    .pill-navy {
-      background: var(--slate-bg);
-      border-color: var(--line);
-      color: var(--navy-mid);
-    }
-
-    .unit-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      border-top: 1px dashed var(--line);
-      padding-top: 5px;
-      font-size: 7.7pt;
-      color: var(--muted);
-      line-height: 1.38;
-    }
-
-    .unit-col-head {
-      font-size: 7.4pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--navy);
-      margin-bottom: 2px;
-    }
-
-    /* Compact Secondary Education Grid */
-    .edu-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 7px;
-      margin-top: 6px;
-    }
-
-    .mini-card {
-      background: var(--slate-bg);
-      border: 1px solid var(--line);
-      border-radius: 4px;
-      padding: 6px 8px;
-      break-inside: avoid;
-    }
-
-    .mini-card-full {
-      grid-column: 1 / -1;
-      background: var(--white);
-      padding: 5px 8px;
-    }
-
-    .mini-meta {
-      font-size: 7.6pt;
-      color: var(--muted);
-      margin-top: 1.5px;
-    }
-
-    /* Experience Entries */
-    .exp-item {
-      margin-bottom: 7px;
-      padding-left: 9px;
-      border-left: 1.5px solid var(--line);
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    .exp-item:last-child {
-      margin-bottom: 0;
-    }
-
-    .clean-list {
-      list-style: none;
-      margin-top: 3px;
-    }
-
-    .clean-list li {
-      position: relative;
-      padding-left: 10px;
-      margin-bottom: 2px;
-      font-size: 8.2pt;
-      color: var(--ink);
-      line-height: 1.38;
-    }
-
-    .clean-list li::before {
-      content: "▪";
-      position: absolute;
-      left: 0;
-      top: 0;
-      color: var(--gold);
-      font-size: 7.5pt;
-    }
-
-    /* Languages Grid / Cards */
-    .lang-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 6px;
-    }
-
-    .lang-card {
-      border: 1px solid var(--line);
-      border-radius: 4px;
-      padding: 5.5px 8px;
-      background: var(--white);
-      break-inside: avoid;
-    }
-
-    .lang-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 2px;
-    }
-
-    .lang-name {
-      font-size: 8.4pt;
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .cefr-badge {
-      font-size: 7.1pt;
-      font-weight: 700;
-      color: var(--white);
-      background: var(--navy);
-      padding: 1px 6px;
-      border-radius: 3px;
-      letter-spacing: 0.03em;
-    }
-
-    .cefr-badge-gold {
-      background: var(--gold);
-    }
-
-    .lang-desc {
-      font-size: 7.6pt;
-      color: var(--muted);
-      line-height: 1.34;
-    }
-
-    /* Skills 3-column / structured list */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 7px;
-    }
-
-    .skill-box {
-      background: var(--slate-bg);
-      border: 1px solid var(--line);
-      border-top: 2px solid var(--gold);
-      border-radius: 4px;
-      padding: 6px 8px;
-      break-inside: avoid;
-    }
-
-    .skill-box-title {
-      font-size: 7.6pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--navy);
-      margin-bottom: 3px;
-    }
-
-    .skill-box p {
-      font-size: 7.6pt;
-      color: var(--ink);
-      line-height: 1.38;
-    }
-
-    /* Bottom 2-Column Split: Honours + References */
-    .bottom-split {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 12px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    .ref-card {
-      background: var(--gold-soft);
-      border: 1px solid #e5d8c0;
-      border-radius: 4px;
-      padding: 7px 9px;
-      font-size: 7.9pt;
-      color: var(--ink);
-      line-height: 1.4;
-    }
-
-    .ref-card strong {
-      color: var(--navy);
-    }
-
-    /* Mobile Preview Adjustments */
-    @media screen and (max-width: 760px) {
-      body { padding: 6px; }
-      .sheet { padding: 14px 12px; }
-      .unit-grid, .edu-grid, .lang-grid, .skills-grid, .bottom-split {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* ================= BULLETPROOF 2-PAGE A4 PRINT ================= */
-    @page {
-      size: A4 portrait;
-      margin: 8mm 10mm;
-    }
-
-    @media print {
-      body {
-        background: #ffffff !important;
-        padding: 0 !important;
-        font-size: 8.2pt;
-        line-height: 1.35;
-      }
-
-      .toolbar {
-        display: none !important;
-      }
-
-      .cv-wrapper {
-        max-width: none;
-        margin: 0;
-      }
-
-      .sheet {
-        box-shadow: none !important;
-        margin: 0 !important;
-        padding: 3mm 0 0 !important;
-        width: 100% !important;
-        border-top: 3.5px solid var(--navy) !important;
-      }
-
-      .sheet-page2 {
-        page-break-before: always !important;
-        break-before: page !important;
-      }
-
-      /* Preserve grids on mobile iOS print */
-      .unit-grid, .edu-grid, .lang-grid {
-        grid-template-columns: 1fr 1fr !important;
-      }
-
-      .skills-grid {
-        grid-template-columns: repeat(3, 1fr) !important;
-      }
-
-      .bottom-split {
-        grid-template-columns: 1.25fr 0.75fr !important;
-      }
-    }
-  </style>
-</head>
-<body class="mode-uk">
-
-  <!-- SCREEN-ONLY CONTROL BAR -->
-  <div class="toolbar">
-    <div class="toolbar-row">
-      <div class="toolbar-group">
-        <strong>Edition:</strong>
-        <button type="button" class="mode-btn active" id="btnUk" onclick="setMode('uk')">UK / Ireland Executive</button>
-        <button type="button" class="mode-btn" id="btnEu" onclick="setMode('eu')">EU / France / Swiss (With Photo &amp; DOB)</button>
-      </div>
-      <div class="toolbar-group">
-        <input type="file" id="photoInput" accept="image/*" style="display:none;" />
-        <button type="button" class="btn-ghost eu-only" onclick="document.getElementById('photoInput').click()">+ Add Formal Photo</button>
-        <button type="button" class="btn-ghost eu-only hidden" id="removePhotoBtn" onclick="removePhoto()">Remove Photo</button>
-        <button type="button" class="btn-gold" onclick="window.print()">Print / Save A4 PDF</button>
-      </div>
-    </div>
-
-    <div class="toolbar-row">
-      <div class="toolbar-group">
-        <label class="toolbar-field">
-          AIMS Class Dates:
-          <input type="text" id="othmDateInput" value="Mar 2026 – Feb 2027" oninput="updateDates()" />
-        </label>
-        <label class="toolbar-field">
-          the elléGENTS:
-          <input type="text" id="brandDateInput" value="Jan 2025 – Present" oninput="updateDates()" />
-        </label>
-        <label class="toolbar-field" style="cursor:pointer;">
-          <input type="checkbox" id="toggleWebsite" checked onchange="toggleWeb()" />
-          Portfolio Link
-        </label>
-      </div>
-    </div>
-
-    <div class="toolbar-tip">
-      <strong>Exact 2-Page A4 Lock (iPhone Safari):</strong> Tap <strong>Share → Print → Paper Size: A4</strong> (confirm <strong>Pages 1–2</strong> at 100% Scale) → tap top Share icon → <strong>Save to Files</strong>.
-    </div>
-  </div>
-
-  <main class="cv-wrapper">
-    <!-- ==================== PAGE 1 ==================== -->
-    <div class="sheet sheet-page1">
-      <header class="cv-header">
-        <div class="header-main">
-          <div class="kicker uk-only">Hospitality &amp; Hotel Management · Final-Year Honours Top-Up Candidate</div>
-          <div class="kicker eu-only">Curriculum Vitae · International Hospitality &amp; Hotel Management</div>
-          <h1 class="candidate-name">SHAHRIAR AHMED</h1>
-          <div class="candidate-sub">OTHM Level 5 Extended Diploma (120 ECTS / Bac+2) · Multilingual Guest Operations &amp; Protocol</div>
-
-          <!-- UK / Ireland Contact Line -->
-          <div class="contact-bar uk-only">
-            <span><strong>Location:</strong> Dhaka, Bangladesh</span>
-            <span class="sep">·</span>
-            <span><strong>Phone:</strong> +880 1533-151948</span>
-            <span class="sep">·</span>
-            <span><strong>Email:</strong> scoutshahriarahmed@gmail.com</span>
-            <span id="ukWebWrap"><span class="sep">·</span> <strong>Portfolio:</strong> <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></span>
-          </div>
-
-          <!-- EU / France / Switzerland Contact Line -->
-          <div class="contact-bar eu-only">
-            <span><strong>DOB:</strong> 02 Nov 2007</span>
-            <span class="sep">·</span>
-            <span><strong>Nationality:</strong> Bangladeshi</span>
-            <span class="sep">·</span>
-            <span><strong>Phone:</strong> +880 1533-151948</span>
-            <span class="sep">·</span>
-            <span><strong>Email:</strong> scoutshahriarahmed@gmail.com</span>
-            <span class="sep">·</span>
-            <span><strong>Address:</strong> Uttara, Dhaka-1230, Bangladesh</span>
-            <span id="euWebWrap"><span class="sep">·</span> <strong>Portfolio:</strong> <a href="https://www.captainhorontoron.com">www.captainhorontoron.com</a></span>
-          </div>
-        </div>
-
-        <div class="photo-frame eu-only" id="photoBox">
-          <img id="photoPreview" alt="Shahriar Ahmed" />
-        </div>
-      </header>
-
-      <!-- EXECUTIVE PROFILE -->
-      <section class="section">
-        <div class="section-head">
-          <h2 class="section-title">Executive Profile</h2>
-          <div class="section-rule"></div>
-        </div>
-        <div class="summary-box">
-          Undergraduate hospitality management candidate completing the UK Ofqual-regulated <strong>OTHM Level 5 Extended Diploma in Tourism &amp; Hospitality Management</strong> (240 UK Credits / 120 ECTS, Year 2 Bachelor's / Bac+2 equivalent) in February 2027, complemented by attended front-desk operations training. Applying for direct final-year (<strong>Level 6 / NFQ Level 8 / Bac+3</strong>) entry into an on-campus Bachelor's Honours Top-Up in Hospitality, Hotel, or Business Management for September 2027. Verified background in ceremonial VIP guest protocol, high-volume event registration, emergency crowd safety, and independent brand management across English, Bengali, Hindi, Urdu, and French (A2).
-        </div>
-      </section>
-
-      <!-- EDUCATION & QUALIFICATIONS -->
-      <section class="section">
-        <div class="section-head">
-          <h2 class="section-title">Education &amp; Academic Qualifications</h2>
-          <div class="section-rule"></div>
-        </div>
-
-        <div class="featured-edu">
-          <div class="entry-top">
-            <div class="entry-title">OTHM Level 5 Extended Diploma in Tourism and Hospitality Management</div>
-            <div class="entry-date" id="othmDateDisplay">Mar 2026 – Feb 2027 (Expected)</div>
-          </div>
-          <div class="entry-org">OTHM Qualifications, United Kingdom · Delivered at AIMS Academy (Bangladesh), Dhaka (ID: DHA124)</div>
-          <div class="meta-pills">
-            <span class="pill">Ofqual QAN: 610/0336/0 (RN5284)</span>
-            <span class="pill">240 UK Credits / 120 ECTS (EQF L5)</span>
-            <span class="pill pill-navy">OTHM LRN: 260716054 (Reg: 16 Jul 2026)</span>
-            <span class="pill pill-navy">2,400 TQT · 100% English Assessed</span>
-          </div>
-          <div class="unit-grid">
-            <div>
-              <div class="unit-col-head">Level 4 Mandatory Units (60 ECTS)</div>
-              Academic Writing &amp; Research Skills · Business Environment for T&amp;H · Services Marketing in T&amp;H · Sustainability in T&amp;H · Events Management · Development of the T&amp;H Industry
-            </div>
-            <div>
-              <div class="unit-col-head">Level 5 Mandatory Units (60 ECTS)</div>
-              Digital Marketing Management for T&amp;H · Operations Management · Management Accounting · Management of Human Resources · Customer Relationship Management · Contemporary Issues in T&amp;H
-            </div>
-          </div>
-        </div>
-
-        <div class="edu-grid">
-          <div class="mini-card mini-card-full">
-            <div class="entry-top">
-              <div class="entry-title" style="font-size:8.4pt;">Front Desk &amp; Front Office Operations (Attended)</div>
-              <div class="entry-date">Apr 2026 – Jul 2026</div>
-            </div>
-            <div class="mini-meta">Bangladesh Hotel Management and Tourism Training Institute (BHMTTI), Dhaka</div>
-          </div>
-
-          <div class="mini-card">
-            <div class="entry-top">
-              <div class="entry-title" style="font-size:8.4pt;">HSC — Science</div>
-              <div class="entry-date">Jul 2023 – Aug 2025</div>
-            </div>
-            <div class="mini-meta"><strong>GPA 4.50 / 5.00</strong> · BAF Shaheen College Kurmitola (EIIN: 107859) · Roll: 101499</div>
-          </div>
-
-          <div class="mini-card">
-            <div class="entry-top">
-              <div class="entry-title" style="font-size:8.4pt;">SSC — Science</div>
-              <div class="entry-date">Jan 2021 – May 2023</div>
-            </div>
-            <div class="mini-meta"><strong>GPA 5.00 / 5.00</strong> · Civil Aviation High School, Kurmitola (ID: BM01116)</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- LEADERSHIP & EXPERIENCE (PART 1) -->
-      <section class="section">
-        <div class="section-head">
-          <h2 class="section-title">Leadership, Operations &amp; Entrepreneurship</h2>
-          <div class="section-rule"></div>
-        </div>
-
-        <div class="exp-item">
-          <div class="entry-top">
-            <div class="entry-title">Founder — the elléGENTS (Youth Apparel Brand)</div>
-            <div class="entry-date" id="brandDateDisplay">Jan 2025 – Present</div>
-          </div>
-          <div class="entry-org">Independent Venture · Dhaka, Bangladesh</div>
-          <ul class="clean-list">
-            <li>Founded and managed an independent apparel brand, directing product concept, classic visual identity, pricing, and direct customer communication.</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <div class="entry-top">
-            <div class="entry-title">Rover Mate (Youth Unit Leader)</div>
-            <div class="entry-date">Dec 2025 – Present</div>
-          </div>
-          <div class="entry-org">Friends Open Scout Group, Bangladesh Scouts (BS ID: AD0154) · Dhaka</div>
-          <ul class="clean-list">
-            <li>Graduated from the 69th Course for Rover Mate with first aid and fire safety training; organised camp logistics across national and university scout gatherings.</li>
-            <li>Executed frontline emergency fire response, crowd evacuation, and relief distribution during the Korail Slum Fire (25 Nov 2025).</li>
-          </ul>
-        </div>
-      </section>
-    </div>
-
-    <!-- ==================== PAGE 2 ==================== -->
-    <div class="sheet sheet-page2">
-      <div class="p2-banner">
-        <strong>SHAHRIAR AHMED</strong>
-        <span>Hospitality &amp; Hotel Management Dossier · Page 2 of 2</span>
-      </div>
-
-      <!-- LEADERSHIP & EXPERIENCE (PART 2) -->
-      <section class="section">
-        <div class="section-head">
-          <h2 class="section-title">Leadership &amp; Guest Operations (Continued)</h2>
-          <div class="section-rule"></div>
-        </div>
-
-        <div class="exp-item">
-          <div class="entry-top">
-            <div class="entry-title">Event &amp; Front-Desk Operations Volunteer</div>
-            <div class="entry-date">Jan 2024 – Sep 2026</div>
-          </div>
-          <div class="entry-org">British Council Bangladesh · Bangladesh Red Crescent Society · Volunteer for Bangladesh (VBD)</div>
-          <ul class="clean-list">
-            <li>Managed front-desk registration, visitor reception, and session crowd flow at a British Council event (Sep 2026).</li>
-            <li>Coordinated guest reception and hospitality logistics for 300+ attendees at the 2nd National Cultural Fiesta (2024) and meal/guest operations for Special Olympics / SWID Bangladesh events.</li>
-            <li>Directed high-volume public queues for 1,500+ children (National Vitamin A+ Campaign) and 400+ students (Typhoid Vaccination Campaign, Oct–Nov 2025), alongside a 3-month civic campaign with BRAC &amp; DNCC.</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <div class="entry-top">
-            <div class="entry-title">Cadet Sergeant</div>
-            <div class="entry-date">Jul 2023 – Jul 2025</div>
-          </div>
-          <div class="entry-org">56 BNCC Squadron (Air Wing), BAF Shaheen College Kurmitola (Cadet No: 23561321)</div>
-          <ul class="clean-list">
-            <li>Organised ceremonial VIP guest protocol, venue coordination, and squad discipline for institutional ceremonies; mentored junior Batch-24th cadets.</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <div class="entry-top">
-            <div class="entry-title">Patrol Leader (Service Stage)</div>
-            <div class="entry-date">Jan 2018 – Jun 2023</div>
-          </div>
-          <div class="entry-org">159th Civil Aviation High School Scout Group · Dhaka</div>
-          <ul class="clean-list">
-            <li>Directed youth patrol operations for five years and completed the Patrol Leaders' Training Course (PLTC).</li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- LANGUAGES -->
-      <section class="section">
-        <div class="section-head">
-          <h2 class="section-title">Multilingual Proficiency (CEFR)</h2>
-          <div class="section-rule"></div>
-        </div>
-        <div class="lang-grid">
-          <div class="lang-card">
-            <div class="lang-top">
-              <span class="lang-name">English</span>
-              <span class="cefr-badge">CEFR B2 · All Skills</span>
-            </div>
-            <div class="lang-desc">Studied &amp; assessed 100% in English (UK OTHM); IELTS Academic scheduled Q1 2027.</div>
-          </div>
-
-          <div class="lang-card">
-            <div class="lang-top">
-              <span class="lang-name">French</span>
-              <span class="cefr-badge cefr-badge-gold">CEFR A2 · All Skills</span>
-            </div>
-            <div class="lang-desc">DELF A1 Certified (70/100, Sep 2026); A2 completed at Alliance Française; DELF A2 exam 12 Dec 2026.</div>
-          </div>
-
-          <div class="lang-card">
-            <div class="lang-top">
-              <span class="lang-name">Hindi &amp; Urdu</span>
-              <span class="cefr-badge">CEFR B2 · Spoken/Listening</span>
-            </div>
-            <div class="lang-desc">Fluent verbal &amp; listening communication for South Asian international guest hospitality.</div>
-          </div>
-
-          <div class="lang-card">
-            <div class="lang-top">
-              <span class="lang-name">Bengali</span>
-              <span class="cefr-badge">Native · Mother Tongue</span>
-            </div>
-            <div class="lang-desc">Full native academic, professional, and formal written proficiency.</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SKILLS & INDUSTRY EXPOSURE -->
-      <section class="section">
-        <div class="section-head">
-          <h2 class="section-title">Core Competencies &amp; Industry Exposure</h2>
-          <div class="section-rule"></div>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-box">
-            <div class="skill-box-title">Guest &amp; Event Operations</div>
-            <p>Front-desk check-in, ceremonial VIP protocol, queue &amp; crowd control, crisis composure, and multilingual guest service.</p>
-          </div>
-          <div class="skill-box">
-            <div class="skill-box-title">Hospitality &amp; Life Safety</div>
-            <p>High-rise fire safety, means of egress &amp; digital security seminars (IFSSE 2026, ESSAB); B2B discussions with HOAB &amp; ROAS (BYTE 2026 / BTTF 2025).</p>
-          </div>
-          <div class="skill-box">
-            <div class="skill-box-title">Digital &amp; Field Logistics</div>
-            <p>MS Word, Excel &amp; PowerPoint; <span id="inlineWebsite">web portfolio (captainhorontoron.com); </span>self-managed 7-day mountain trek (Saka Haphong &amp; Tajindong, Mar 2026).</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- HONOURS + REFERENCES SIDE-BY-SIDE FOOTER -->
-      <section class="section">
-        <div class="bottom-split">
-          <div>
-            <div class="section-head">
-              <h2 class="section-title">Honours &amp; Distinctions</h2>
-              <div class="section-rule"></div>
-            </div>
-            <ul class="clean-list">
-              <li><strong>Nov 2026:</strong> Certificate of BNCC Appreciation (BAF Shaheen College Kurmitola, Ref: 06.03.2600.577.95.003.26.005/52A) &amp; Batch-23rd Award of Excellence.</li>
-              <li><strong>2024:</strong> 3rd Position (Project Display) — 5th Higgs Boson National Science Festival.</li>
-              <li><strong>2023:</strong> Honorary Best Student Award — Cambrian School, Dhaka.</li>
-            </ul>
-          </div>
-
-          <div>
-            <div class="section-head">
-              <h2 class="section-title">References</h2>
-              <div class="section-rule"></div>
-            </div>
-            <div class="ref-card uk-only">
-              <strong>References available upon request.</strong><br />
-              Signed institutional attestations from BAF Shaheen College Kurmitola (BNCC) and AIMS Academy ready for verification.
-            </div>
-            <div class="ref-card eu-only">
-              <strong>Papiya Khan</strong> — Professor Under Officer &amp; Flight Commander (BNCC), BAF Shaheen College Kurmitola (Signed attestation on file).<br /><br />
-              Academic (AIMS Academy) &amp; Scouting (Friends Open Scout Group) references available on request.
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
-  </main>
-
-  <script>
-    function setMode(mode) {
-      document.body.classList.remove('mode-uk', 'mode-eu');
-      document.body.classList.add('mode-' + mode);
-      document.getElementById('btnUk').classList.toggle('active', mode === 'uk');
-      document.getElementById('btnEu').classList.toggle('active', mode === 'eu');
-      document.title = mode === 'uk'
-        ? 'Shahriar_Ahmed_CV_UK_Ireland_2027'
-        : 'Shahriar_Ahmed_CV_Europe_2027';
-    }
-
-    function updateDates() {
-      const othmVal = document.getElementById('othmDateInput').value.trim();
-      const brandVal = document.getElementById('brandDateInput').value.trim();
-      document.getElementById('othmDateDisplay').textContent =
-        (othmVal || 'Mar 2026 – Feb 2027') + ' (Expected)';
-      document.getElementById('brandDateDisplay').textContent =
-        brandVal || 'Jan 2025 – Present';
-    }
-
-    function toggleWeb() {
-      const show = document.getElementById('toggleWebsite').checked;
-      document.getElementById('ukWebWrap').classList.toggle('hidden', !show);
-      document.getElementById('euWebWrap').classList.toggle('hidden', !show);
-      document.getElementById('inlineWebsite').classList.toggle('hidden', !show);
-    }
-
-    const photoInput = document.getElementById('photoInput');
-    const photoBox = document.getElementById('photoBox');
-    const photoPreview = document.getElementById('photoPreview');
-    const removePhotoBtn = document.getElementById('removePhotoBtn');
-
-    photoInput.addEventListener('change', function (e) {
-      const file = e.target.files && e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function (evt) {
-        photoPreview.src = evt.target.result;
-        photoBox.classList.add('has-photo');
-        removePhotoBtn.classList.remove('hidden');
-      };
-      reader.readAsDataURL(file);
-    });
-
-    function removePhoto() {
-      photoPreview.src = '';
-      photoBox.classList.remove('has-photo');
-      removePhotoBtn.classList.add('hidden');
-      photoInput.value = '';
-    }
-  </script>
-</body>
-</html>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shahriar Ahmed — Live Devil's Advocate Email Canvas (2027)</title>
+  <title>Shahriar Ahmed — Middle East, France &amp; Germany Live Email Canvas (2027)</title>
   <style>
     :root {
       --bg: #f3f6fb;
@@ -1047,20 +33,18 @@
       background: var(--bg);
       color: var(--ink);
       line-height: 1.5;
-      padding: 14px;
+      padding: 12px 12px 40px;
     }
 
-    .app {
-      max-width: 1120px;
-      margin: 0 auto;
-    }
+    .app { max-width: 1120px; margin: 0 auto; }
 
     .topbar {
       background: var(--navy);
       color: #ffffff;
       border-radius: 12px;
-      padding: 16px 20px;
-      margin-bottom: 14px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      border-bottom: 3px solid var(--gold);
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
@@ -1068,36 +52,64 @@
       gap: 10px;
     }
 
-    .topbar h1 {
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
+    .topbar h1 { font-size: 17.5px; font-weight: 700; }
+    .topbar p { font-size: 12.2px; color: #cbd5e1; margin-top: 2px; }
 
-    .topbar p {
-      font-size: 12.5px;
-      color: #cbd5e1;
-      margin-top: 2px;
-    }
-
+    .pills { display: flex; flex-wrap: wrap; gap: 7px; }
     .meta-pill {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.13);
       border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 999px;
-      padding: 5px 12px;
-      font-size: 11.5px;
+      padding: 4px 11px;
+      font-size: 11.2px;
       font-weight: 600;
       color: #f8fafc;
     }
 
+    .rule-bar {
+      background: #fffbeb;
+      border: 1px solid #f5d08a;
+      border-left: 4px solid #d97706;
+      border-radius: 8px;
+      padding: 10px 13px;
+      margin-bottom: 12px;
+      font-size: 12px;
+      color: #78350f;
+    }
+
+    .rule-bar strong { color: #451a03; }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    .filter-btn {
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
     .layout {
       display: grid;
-      grid-template-columns: 290px 1fr;
+      grid-template-columns: 300px 1fr;
       gap: 14px;
       align-items: start;
     }
 
-    /* Sidebar institution list */
     .sidebar {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1114,7 +126,7 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--muted);
-      padding: 6px 8px 2px;
+      padding: 6px 6px 2px;
     }
 
     .inst-btn {
@@ -1123,18 +135,14 @@
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 9px 11px;
+      padding: 9px 10px;
       cursor: pointer;
       display: flex;
       flex-direction: column;
       gap: 3px;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
-    .inst-btn:hover {
-      background: #f8fafd;
-      border-color: #b7c6dc;
-    }
+    .inst-btn:hover { background: #f8fafd; border-color: #b7c6dc; }
 
     .inst-btn.active {
       background: #eef4ff;
@@ -1142,26 +150,20 @@
       box-shadow: 0 0 0 1px var(--accent);
     }
 
-    .inst-btn-top {
+    .inst-btn.is-sent { opacity: 0.65; }
+
+    .inst-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 6px;
     }
 
-    .inst-name {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .inst-sub {
-      font-size: 11.2px;
-      color: var(--muted);
-    }
+    .inst-name { font-size: 12.8px; font-weight: 700; color: var(--navy); }
+    .inst-sub { font-size: 11px; color: var(--muted); }
 
     .badge {
-      font-size: 10px;
+      font-size: 9.8px;
       font-weight: 700;
       padding: 2px 7px;
       border-radius: 999px;
@@ -1172,68 +174,66 @@
     .badge-amber { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
     .badge-green { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
 
-    /* Main Editor Canvas */
     .canvas {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
 
-    .canvas-header {
+    .canvas-head {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
       gap: 10px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
+      padding-bottom: 10px;
     }
 
-    .canvas-title {
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--navy);
-    }
+    .canvas-title { font-size: 16.5px; font-weight: 700; color: var(--navy); }
+    .canvas-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
 
-    .canvas-sub {
+    .sent-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       font-size: 12px;
-      color: var(--muted);
-      margin-top: 2px;
+      font-weight: 600;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
     }
 
     .alert-box {
       border-radius: 8px;
-      padding: 11px 13px;
-      font-size: 12.4px;
+      padding: 10px 12px;
+      font-size: 12.2px;
       line-height: 1.5;
     }
 
     .alert-box.red { background: var(--red-bg); border: 1px solid var(--red-border); color: #7f1d1d; }
     .alert-box.amber { background: var(--amber-bg); border: 1px solid var(--amber-border); color: #78350f; }
     .alert-box.green { background: var(--green-bg); border: 1px solid var(--green-border); color: #065f46; }
-
-    .alert-box strong { display: block; margin-bottom: 4px; font-size: 12.5px; }
+    .alert-box strong { display: block; margin-bottom: 3px; }
 
     .field-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      gap: 9px;
     }
 
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
+    .field { display: flex; flex-direction: column; gap: 3px; }
     .field.full { grid-column: 1 / -1; }
 
     .field label {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       color: var(--navy-soft);
       text-transform: uppercase;
@@ -1244,12 +244,12 @@
     .field textarea {
       width: 100%;
       font-family: inherit;
-      font-size: 13px;
+      font-size: 12.8px;
       color: var(--ink);
       background: #fbfcfe;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 9px 11px;
+      border-radius: 7px;
+      padding: 8px 10px;
       outline: none;
     }
 
@@ -1261,9 +261,9 @@
     }
 
     .field textarea {
-      min-height: 330px;
+      min-height: 315px;
       resize: vertical;
-      line-height: 1.55;
+      line-height: 1.52;
       white-space: pre-wrap;
     }
 
@@ -1272,32 +272,22 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      padding-top: 4px;
     }
 
     .btn {
       border: none;
-      border-radius: 8px;
-      padding: 9px 15px;
-      font-size: 13px;
+      border-radius: 7px;
+      padding: 8px 13px;
+      font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      text-decoration: none;
     }
 
     .btn-primary { background: var(--accent); color: #ffffff; }
-    .btn-primary:hover { background: #1557b0; }
-
     .btn-dark { background: var(--navy); color: #ffffff; }
-    .btn-dark:hover { background: var(--navy-soft); }
-
     .btn-outline { background: #ffffff; color: var(--navy); border: 1px solid var(--border); }
-    .btn-outline:hover { background: #f1f5f9; }
 
-    .status-toast {
+    .toast {
       font-size: 12px;
       font-weight: 600;
       color: var(--green-text);
@@ -1306,21 +296,12 @@
       transition: opacity 0.2s ease;
     }
 
-    .status-toast.show { opacity: 1; }
-
-    .footer-note {
-      font-size: 11.8px;
-      color: var(--muted);
-      background: #f8fafc;
-      border: 1px dashed var(--border);
-      border-radius: 8px;
-      padding: 9px 12px;
-    }
+    .toast.show { opacity: 1; }
 
     @media (max-width: 820px) {
       .layout { grid-template-columns: 1fr; }
       .field-grid { grid-template-columns: 1fr; }
-      .field textarea { min-height: 290px; }
+      .field textarea { min-height: 270px; }
     }
   </style>
 </head>
@@ -1328,22 +309,38 @@
   <div class="app">
     <header class="topbar">
       <div>
-        <h1>Devil's Advocate Live Email Draft Canvas (2027)</h1>
-        <p>Verified Contacts · Zero-Guesswork Written Surety Questions · Editable Before Sending</p>
+        <h1>Middle East, France &amp; Germany — Live Email Command Canvas (2027)</h1>
+        <p>Devil's Advocate Written-Surety Drafts · OTHM Level 5 THM (610/0336/0) · LRN: 260716054</p>
       </div>
-      <div class="meta-pill">OTHM L5 THM (610/0336/0) · LRN: 260716054</div>
+      <div class="pills">
+        <span class="meta-pill">240 UK Credits / 120 ECTS</span>
+        <span class="meta-pill" id="sentCount">Sent: 0 / 8</span>
+      </div>
     </header>
+
+    <div class="rule-bar">
+      <strong>3 Strict Pre-Send Rules:</strong> (1) Send ONLY from <strong>scoutshahriarahmed@gmail.com</strong> (NOT captainhorontoron@gmail.com, so your sender address matches your CV &amp; OTHM records). (2) Rename your attached 2-page PDF neutrally to <strong>Shahriar_Ahmed_CV_2027.pdf</strong> (NEVER "CV for UK Institutions"). (3) Save this file now and send after your <strong>12 Dec DELF A2 exam</strong>!
+    </div>
+
+    <div class="filter-row">
+      <button type="button" class="filter-btn active" onclick="setFilter('all', this)">All Must-Send (8)</button>
+      <button type="button" class="filter-btn" onclick="setFilter('eu', this)">France, Germany &amp; Netherlands (4)</button>
+      <button type="button" class="filter-btn" onclick="setFilter('me', this)">Middle East — UAE &amp; Bahrain (4)</button>
+    </div>
 
     <div class="layout">
       <aside class="sidebar" id="sidebar"></aside>
 
       <main class="canvas">
-        <div class="canvas-header">
+        <div class="canvas-head">
           <div>
-            <div class="canvas-title" id="instTitle"></div>
-            <div class="canvas-sub" id="instSub"></div>
+            <div class="canvas-title" id="cTitle"></div>
+            <div class="canvas-sub" id="cSub"></div>
           </div>
-          <span class="badge" id="instBadge"></span>
+          <label class="sent-box">
+            <input type="checkbox" id="sentCheck" onchange="toggleSentCurrent(this.checked)" />
+            Mark as Sent
+          </label>
         </div>
 
         <div class="alert-box" id="alertBox">
@@ -1353,33 +350,29 @@
 
         <div class="field-grid">
           <div class="field">
-            <label for="toInput">To (Verified Email)</label>
+            <label for="toInput">To (Verified Official Email)</label>
             <input type="text" id="toInput" />
           </div>
           <div class="field">
-            <label for="ccInput">CC (Optional / Secondary)</label>
+            <label for="ccInput">CC (Optional)</label>
             <input type="text" id="ccInput" />
           </div>
           <div class="field full">
-            <label for="subjectInput">Subject Line</label>
+            <label for="subjectInput">Subject Line (Editable)</label>
             <input type="text" id="subjectInput" />
           </div>
           <div class="field full">
-            <label for="bodyInput">Live Editable Email Body</label>
+            <label for="bodyInput">Email Body (Editable)</label>
             <textarea id="bodyInput"></textarea>
           </div>
         </div>
 
         <div class="actions">
-          <button type="button" class="btn btn-primary" onclick="openMailClient()">Open in Mail / Gmail App</button>
-          <button type="button" class="btn btn-dark" onclick="copyText('body')">Copy Email Body</button>
-          <button type="button" class="btn btn-outline" onclick="copyText('all')">Copy Full (To + Subject + Body)</button>
-          <button type="button" class="btn btn-outline" onclick="resetCurrent()">Reset Draft</button>
-          <span class="status-toast" id="toast">Copied!</span>
-        </div>
-
-        <div class="footer-note">
-          <strong>Before Pressing Send:</strong> (1) Ensure your Gmail display name is in English (<strong>Shahriar Ahmed</strong>). (2) Manually attach your fixed 2-page PDF CV (<strong>without Excelia's name in the profile</strong>) — mailto links cannot auto-attach PDFs. (3) Never pay any deposit until every numbered question above is answered in writing from an official institutional email address.
+          <button type="button" class="btn btn-primary" onclick="openMail()">Open in Mail / Gmail App</button>
+          <button type="button" class="btn btn-dark" onclick="copyPart('body')">Copy Body</button>
+          <button type="button" class="btn btn-outline" onclick="copyPart('all')">Copy Full (To + Subject + Body)</button>
+          <button type="button" class="btn btn-outline" onclick="resetDraft()">Reset</button>
+          <span class="toast" id="toast">Copied!</span>
         </div>
       </main>
     </div>
@@ -1388,103 +381,33 @@
   <script>
     const DRAFTS = [
       {
-        id: "ucsi_bd",
-        group: "Bangladesh Institutions",
-        shortName: "UCSI University Bangladesh",
-        sub: "Banani, Dhaka · Malaysian Branch Campus",
-        badgeText: "MQA Limit Check",
-        badgeType: "amber",
-        alertTitle: "Devil's Advocate Check — UCSI Bangladesh (No 1-Year UK Top-Up)",
-        alertBody: "UCSI Bangladesh awards MQA-accredited UCSI Malaysia degrees and has an official Exemption/Credit Transfer Form, but Malaysian MQA caps credit transfer and OTHM is Pass/Fail. Confirm exact exempted credits, remaining semesters, net fee after HSC 4.50 / SSC 5.00 scholarship, and French Master's recognition before paying the 1,000 BDT form fee or sitting the 3-hour English placement test.",
-        to: "info.ucsibd@ucsiuniversity.edu.my",
-        cc: "",
-        subject: "Credit Transfer & Exemption Inquiry — OTHM Level 5 THM (610/0336/0) to BBA / BHA (2027)",
-        body: `Dear UCSI University Bangladesh Admissions & Academic Office (Attn: Faculty of Business & Management / Faculty of Hospitality & Tourism Management),
-
-I am a Bangladeshi student in Dhaka (HSC Science 2025: GPA 4.50/5.00; SSC Science 2023: GPA 5.00/5.00) currently completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, registered under OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
-
-My Level 5 mandatory units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality (graded Pass/Fail under Ofqual standards).
-
-Before purchasing the admission form and sitting for the placement test, could you kindly confirm the following five points in writing:
-
-1. Exact Credit Transfer / Exemption under MQA Rules: Since my OTHM Level 5 Extended Diploma is Pass/Fail (no letter grades or GPA), is it eligible for formal Credit Transfer / Exemption into your BBA (Business Administration) or Bachelor of Hospitality Administration (BHA) programme? If yes, what is the exact maximum number of credits exempted, and exactly how many semesters / years will remain to graduate?
-2. Total Tuition & Scholarship Eligibility: What is the exact total BDT tuition and miscellaneous fee for the remaining duration? With SSC GPA 5.00 and HSC GPA 4.50, what exact scholarship percentage do I qualify for, and what minimum CGPA is required each semester to retain it?
-3. Awarding Body & France Master's Progression: Please confirm that the final degree certificate and transcript are issued directly by UCSI University Malaysia (full MQA-accredited Honours/Bachelor equivalent) suitable for Campus France / French public university Master's applications.
-4. Intake Timeline: After receiving my official OTHM certificate in March 2027, which 2027 intake (May or September 2027) would be open for credit-transfer evaluation?
-5. Refund Policy: What is the exact written refund policy if credit transfer is not approved at the expected level?
-
-I have attached my CV for reference and can share my OTHM UK registration confirmation and full unit syllabus upon request.
-
-Kind regards,
-
-Shahriar Ahmed
-Dhaka, Bangladesh
-Phone / WhatsApp: +880 1533-151948
-Email: scoutshahriarahmed@gmail.com`
-      },
-      {
-        id: "ucbd_bd",
-        group: "Bangladesh Institutions",
-        shortName: "UCBD — Universal College BD",
-        sub: "Gulshan, Dhaka · UoL (LSE) & UCLan",
-        badgeText: "No 1-Yr Top-Up",
-        badgeType: "amber",
-        alertTitle: "Devil's Advocate Check — Universal College Bangladesh (UCBD)",
-        alertBody: "UCBD delivers 3-year degrees from University of London (LSE academic direction) and University of Lancashire (UCLan) — with no Hospitality degree and no advertised 1-year OTHM Top-Up. University of London's RPL rules are strict and RPL credits may not carry marks. Ask in writing for exact RPL/advanced entry into Year 2 or Year 3 and total all-in BDT + UK GBP exam/registration fees.",
-        to: "admission@ucbd.edu.bd",
-        cc: "info@ucbd.edu.bd",
-        subject: "RPL / Advanced Entry Inquiry — OTHM Level 5 (610/0336/0) for UoL / University of Lancashire (2027)",
-        body: `Dear Universal College Bangladesh (UCBD) Admissions Team,
-
-I am a Bangladeshi student in Dhaka (HSC Science 2025: GPA 4.50/5.00; SSC Science 2023: GPA 5.00/5.00) completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
-
-I am exploring your Business programmes — specifically the University of Lancashire (UCLan) BSc (Hons) Business & Marketing and the University of London (LSE-directed) BSc Business & Management — with a view toward pursuing a Master's degree in France afterwards.
-
-Before visiting the Gulshan campus, could you kindly confirm the following five points in writing:
-
-1. Direct Year 3 (Top-Up) or RPL Credit Exemption: Do either the University of Lancashire (BSc Business & Marketing) or the University of London (BSc Business & Management) accept a Pass/Fail UK Ofqual OTHM Level 5 Extended Diploma (240 credits) for direct Year 3 entry (1-year completion) or Year 2 RPL? Or would I be required to start from Year 1 (full 3 years)?
-2. Transcript Recording of RPL: If any RPL exemption is granted, how are exempted credits recorded on the final UK transcript and degree classification (for European/French Master's admissions scrutiny)?
-3. Complete Fee Breakdown (BDT + GBP): Please provide a written breakdown of ALL costs for the remaining duration — UCBD local tuition fees (in BDT), University of London / University of Lancashire direct UK registration and examination fees (in GBP), and any hidden/admin charges.
-4. Scholarships & Refund Policy: What exact merit scholarship bands apply to HSC 4.50 / SSC 5.00, and please share your written Tuition Fee Refund Policy.
-5. Ministry of Education Approval: Please confirm the active Bangladesh Ministry of Education / UGC approval status for the specific degree pathway offered in 2027.
-
-I have attached my CV for your review. Thank you for your time and clear guidance.
-
-Kind regards,
-
-Shahriar Ahmed
-Dhaka, Bangladesh
-Phone / WhatsApp: +880 1533-151948
-Email: scoutshahriarahmed@gmail.com`
-      },
-      {
-        id: "ucb_uk_bd",
-        group: "Bangladesh Institutions",
-        shortName: "UCB UK — Bangladesh Desk",
-        sub: "Birmingham, UK · Regional Director (BD)",
-        badgeText: "Verify Band & RPL",
+        id: "rennes_fr",
+        region: "eu",
+        group: "France & Europe (Schengen)",
+        name: "1. Rennes School of Business (France)",
+        sub: "Rennes · Bachelor in Management Year 3 (100% English)",
+        badgeText: "Priority France",
         badgeType: "green",
-        alertTitle: "Devil's Advocate Check — University College Birmingham (Bangladesh Regional Desk)",
-        alertBody: "UCB is officially OTHM-listed for BOTH IHTM Top-Up and Business Management Top-Up (N290). However, you MUST resolve in writing: (1) whether 610/0336/0 THM qualifies via RPL for Business Management Top-Up (N290), (2) the Band 1 (£17,000) vs Band 3 (£19,750) contradiction, (3) 25% Rising Talent Scholarship eligibility on 1-year top-ups, (4) Warwick award status for Sept 2027, and (5) exact BD CAS deposit & £500 refusal deduction.",
-        to: "s.prancane@ucb.ac.uk",
-        cc: "international@ucb.ac.uk",
-        subject: "Written Verification — OTHM Level 5 THM (610/0336/0) to Business Mgmt / IHTM Top-Up (Sept 2027)",
-        body: `Dear Ms. Prancane and UCB International Admissions Team,
+        alertTitle: "Devil's Advocate Check — Rennes SB (France)",
+        alertBody: "Offers 100% English Bachelor in Management Year 3 (BiM3) with lower regional living costs than Paris and direct progression inside France (no 2nd visa needed for Masters). Must verify in writing: (1) OTHM 610/0336/0 (120 ECTS, Pass/Fail) accepted into Year 3 (not Year 2), (2) State-recognised Grade de Licence/VISA status for public/IAE Masters, (3) 2027/28 tuition & scholarship, and (4) visa-refusal refund terms.",
+        to: "admissions@rennes-sb.com",
+        cc: "contact@rennes-sb.com",
+        subject: "Sept 2027 BiM Year 3 Eligibility Check — OTHM Level 5 THM (120 ECTS, QAN 610/0336/0) — Bangladesh",
+        body: `Dear Rennes School of Business International Admissions Team,
 
-I am a Bangladeshi applicant residing in Dhaka (HSC Science 2025: GPA 4.50; SSC Science 2023: GPA 5.00) completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
+I am a Bangladeshi student residing in Dhaka (HSC Science 2025: GPA 4.50/5.00; SSC Science 2023: GPA 5.00/5.00) completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
 
-My Level 5 mandatory units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality.
+My Level 5 mandatory curriculum includes Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality.
 
-For the September 2027 intake, I am deciding between BA (Hons) Business Management (Top-up, N290) and BA (Hons) International Hospitality and Tourism Management (Top-up). Before applying, could you kindly confirm the following six points in writing:
+Before submitting my formal application for the September 2027 intake (Bachelor in Management – 100% English, Year 3 / BiM3), could you kindly confirm the following five points in writing:
 
-1. Direct Year 3 Entry for Business Management (N290): Will my OTHM Level 5 THM (610/0336/0) be accepted via RPL for direct 1-year entry into BA (Hons) Business Management (Top-up, N290), or am I eligible only for BA (Hons) International Hospitality and Tourism Management (Top-up)?
-2. Exact 2027/28 Tuition Fee Band: Could you confirm the exact 2027/28 international fee for both top-ups (specifically whether IHTM Top-up is Band 1 at £17,000 or Band 3 at £19,750)?
-3. Scholarships for 1-Year Top-Up Entrants: Are 1-year Level 6 top-up students eligible for the 25% Rising Talent Scholarship and/or Early Action Scholarship? (I understand the £6,000 Cost of Living Allowance is for UK Home students only.)
-4. Awarding Body (Sept 2027): Will September 2027 top-up graduates receive a University of Warwick accredited award or a UCB award?
-5. Bangladesh CAS Status, Deposit & Refund Rules: Are you actively issuing CAS for Dhaka-domiciled Bangladeshi applicants for September 2027? Is the mandatory CAS deposit 50% of gross tuition (or higher for Bangladesh), and what is the exact administrative deduction (£500 vs. other) and turnaround time in case of UKVI visa refusal or pre-decision CAS withdrawal?
-6. English Requirement: Does IELTS Academic 6.0 overall (minimum 5.5 in each band) satisfy all academic and CAS compliance rules?
+1. Direct Year 3 (BiM3) Eligibility: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma (graded Pass/Fail) qualify for direct 1-year entry into Bachelor in Management Year 3 (without placement into Year 2)?
+2. Accreditation for Master's Progression: Please confirm that Year 3 direct-entry graduates receive full Bac+3 / 180-ECTS State-recognised status suitable for future Master's admission in France (including French public universities / IAEs and Rennes SB MSc programmes).
+3. 2027/28 Tuition, Deposit & Scholarships: What is the exact 2027/28 non-EU Year 3 tuition fee, mandatory admission deposit, and what scholarships or early-bird reductions are open to Year 3 direct-entry Bangladeshi students?
+4. Visa-Refusal Refund Policy: In the event of a VLS-TS student visa refusal via Campus France Bangladesh / French Embassy Dhaka, what exact percentage of the deposit is refunded and what administrative fee is deducted?
+5. English Requirement & South Asia Contact: Will IELTS Academic 6.0 (or 6.5) satisfy all Year 3 entry requirements, or does an English-assessed UK OTHM diploma qualify for a test waiver?
 
-I have attached my updated CV for your review. Thank you very much for your assistance.
+I have attached my updated CV (listing all 12 OTHM units) for preliminary review. Thank you very much for your guidance.
 
 Kind regards,
 
@@ -1494,32 +417,67 @@ Phone / WhatsApp: +880 1533-151948
 Email: scoutshahriarahmed@gmail.com`
       },
       {
-        id: "bithm_bd",
-        group: "Bangladesh Institutions",
-        shortName: "BITHM Bangladesh (RED ALERT)",
-        sub: "Chattogram · Azteca Univ. Mexico Top-Up",
-        badgeText: "EXTREME RISK",
+        id: "icn_fr",
+        region: "eu",
+        group: "France & Europe (Schengen)",
+        name: "2. ICN Business School (Nancy / Paris, France)",
+        sub: "Triple-Accredited · Bachelor in Management Year 3",
+        badgeText: "Priority France",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — ICN Business School (Nancy Campus Preferred)",
+        alertBody: "Triple-accredited (AACSB, EQUIS, AMBA) French Grande École with Bachelor in Management Year 3 (120 ECTS). Nancy campus saves ~5–7 lakh BDT/year in rent vs. Paris. Must confirm in writing: direct Year 3 acceptance from OTHM 610/0336/0, 2027/28 tuition & €4,000 deposit refund clause, and Grade de Licence status.",
+        to: "studyabroad@icn-artem.com",
+        cc: "catherine.schwartz@icn-artem.com",
+        subject: "Sept 2027 Year 3 Direct Entry Check — OTHM Level 5 THM (120 ECTS) — Nancy Campus",
+        body: `Dear ICN Business School International Admissions Team and Ms. Schwartz,
+
+I am a Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+My Level 5 core management modules cover Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, and Digital Marketing Management.
+
+Before applying for September 2027 (Bachelor in Management – Direct Year 3, 100% English Track, preferably at the Nancy campus), could you kindly confirm the following five points in writing:
+
+1. Direct Year 3 Eligibility: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma (Pass/Fail) qualify for direct 1-year Year 3 entry into the ICN Bachelor in Management (without Year 2 placement)?
+2. Campus & Accreditation: Is the 100% English Year 3 track running at the Nancy campus for September 2027, and does graduation confer full State-recognised Bac+3 (180 ECTS / Grade de Licence) status for Master's progression in France?
+3. 2027/28 Tuition, Deposit & Merit Scholarships: Please confirm the exact 2027/28 Year 3 tuition fee, mandatory deposit amount, and whether Pass/Fail OTHM Year 3 entrants are eligible for ICN international scholarships or early-payment discounts.
+4. Visa-Refusal Refund Terms: If the French Embassy in Dhaka refuses the VLS-TS student visa, please confirm in writing that the tuition deposit is refunded and specify any non-refundable administrative deduction.
+5. English Proof: Is IELTS Academic 6.0 (min 5.5) strictly required alongside my English-assessed UK OTHM diploma?
+
+I have attached my updated CV for your preliminary review. Thank you very much for your time.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "arden_de",
+        region: "eu",
+        group: "France & Europe (Schengen)",
+        name: "3. Arden University Berlin (Germany)",
+        sub: "Berlin · BA (Hons) Business Management (Top-Up)",
+        badgeText: "Dhaka Visa Queue Risk",
         badgeType: "red",
-        alertTitle: "RED ALERT — Do NOT Pay 1 Taka Before Written RVOE & UGC Proof!",
-        alertBody: "BITHM is located in Chattogram (not Dhaka), uses a Gmail contact, and runs its Final Year Top-Up with Universidad Azteca (Mexico). Azteca's international top-ups are typically non-RVOE autonomous 'grado propio' degrees (and Tourism/Hospitality is not in Azteca's published Mexican RVOE list). ENIC-NARIC France rejects foreign degrees not officially recognised by the issuing state. Send this strict verification email first — if they cannot supply an official federal SEP RVOE code verifiable in Mexico's SIRVOE registry AND Bangladesh MoE/UGC approval, walk away immediately.",
-        to: "bithm2018@gmail.com",
+        alertTitle: "RED WARNING — German Embassy Dhaka Appointment Wait & €11,904 Sperrkonto!",
+        alertBody: "German Embassy Dhaka launched the digital Consular Services Portal (CSP) in mid-Nov 2026, but officially warns waiting times will NOT drop immediately (old queue was 27+ months / several years; university fee waivers do NOT grant fast-track). Also requires €11,904 blocked account, in-person IELTS/TOEFL under 1 year old, and Bangladesh was NOT on Arden Berlin's 2026 Regional Offer list. Confirm 2027 EUR fee, free deferral policy if Dhaka visa is delayed, and France Master's recognition.",
+        to: "studyberlin@arden.ac.uk",
         cc: "",
-        subject: "Formal Accreditation & RVOE Verification — Final Year Top-Up (Azteca University) for France Master's",
-        body: `Dear BITHM College of Professionals Admissions & Academic Administration,
+        subject: "Sept 2027 Berlin Top-Up Verification — OTHM Level 5 THM (610/0336/0) & Bangladesh Visa Deferral Policy",
+        body: `Dear Arden University Berlin Admissions Team,
 
-I am currently completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits, OTHM LRN: 260716054) in Dhaka and expect to finish in February 2027.
+I am a Bangladeshi applicant living in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. My Level 5 modules include Operations Management, Management Accounting, Human Resource Management, CRM, and Digital Marketing Management.
 
-I noticed on your website that you offer a 1-year Final Year Top-Up with Universidad Azteca (Mexico) for BBA in Business Management and BSc in Tourism & Hospitality Management. My mandatory goal after graduation is admission to a French Public University or IAE Master's degree via Campus France and ENIC-NARIC France (France Éducation International).
+Before applying for your on-campus BA (Hons) Business Management (Top-Up) in Berlin, could you kindly confirm the following five points in writing:
 
-Because ENIC-NARIC France strictly evaluates only degrees officially recognised by the issuing state, could you please provide written, verifiable documentation for all five points below before I consider applying:
+1. Direct 1-Year Top-Up Eligibility (RPL): Will my OTHM Level 5 Extended Diploma in Tourism & Hospitality Management be accepted directly into the 1-year full-time on-campus BA (Hons) Business Management (Top-Up) in Berlin?
+2. Exact 2027 EUR Tuition, Regional Offer & Deposit: Because exact EUR figures and Bangladesh eligibility are not shown on the Berlin course page, please confirm the exact 2027 non-EU tuition fee in EUR, whether Bangladesh qualifies for any Berlin Regional Offer or scholarship, and the exact holding deposit required for the visa admission letter.
+3. Dhaka German Embassy Queue & Free Deferral / Refund: Because the German Embassy in Dhaka recently transitioned to the Consular Services Portal (CSP) after multi-year waiting lists, if my visa appointment is delayed beyond my target intake, does Arden Berlin allow free intake deferrals — and what is the exact written refund policy (deductions & timeline) if a German Type D visa is refused?
+4. English Test Validity for German Embassy: Since the German Embassy Dhaka requires an in-person IELTS/TOEFL certificate less than 1 year old, please confirm whether IELTS Academic 6.0 (min 5.5) meets all Arden Berlin requirements.
+5. Recognition for Future Master's in France: Since this is a UK degree awarded by Arden University and delivered in Berlin, please confirm how the 360 UK credits / 180 ECTS and full-time on-campus study appear on the transcript for European / French Master's applications.
 
-1. Official Mexican Federal RVOE vs. Grado Propio: Does the Final Year Top-Up degree awarded through BITHM carry an official Mexican federal SEP RVOE (Reconocimiento de Validez Oficial de Estudios) registration, OR is it issued as an autonomous international "grado propio / título propio" (own university degree)? If it carries federal RVOE, please provide the exact SEP RVOE registration number so I can verify it directly on Mexico's official SIRVOE government database.
-2. Bangladesh Regulatory Approval & Campus Delivery: Please provide your official Bangladesh Ministry of Education / UGC approval memo number authorising foreign Bachelor's degree delivery in Bangladesh, and confirm whether classes are strictly in Chattogram or online.
-3. Exact Awarding Documents & Apostille: Please confirm whether the final degree certificate is issued with a Mexican federal SEP Cédula Profesional / RVOE stamp and Hague Apostille, and how my OTHM Level 5 credits (240 UK credits) appear on the transcript.
-4. Verified France / ENIC-NARIC Track Record: Have any BITHM–Azteca graduates previously received a positive Bac+3 / Level 6 "attestation de comparabilité" from ENIC-NARIC France and gained admission to a French public university?
-5. Total Final-Year Fee & Written Refund Policy: What is the exact total fee for Final-Year-only entry (excluding OTHM Level 4 & 5, which I am already completing), including all university registration, assessment, and apostille fees, along with your written refund policy?
-
-Thank you for your transparent written clarification on these regulatory requirements.
+I have attached my updated CV for your assessment. Thank you very much for your written response.
 
 Kind regards,
 
@@ -1529,136 +487,165 @@ Phone / WhatsApp: +880 1533-151948
 Email: scoutshahriarahmed@gmail.com`
       },
       {
-        id: "dbs_ie",
-        group: "Top Overseas Business Top-Ups",
-        shortName: "Dublin Business School (DBS)",
-        sub: "Dublin, Ireland · EU QQI Level 8 (€10,365)",
-        badgeText: "Best EU Bridge",
-        badgeType: "green",
-        alertTitle: "Devil's Advocate Check — DBS Ireland (Verify Year 3 vs. Year 2!)",
-        alertBody: "EU State-validated QQI NFQ Level 8 degree (cleanest recognition for France Masters) + 20h/wk work + 1-year Stamp 1G (€300). Main risk: OTHM officially lists Business Management for DBS, NOT THM (610/0336/0). You MUST get written confirmation of direct Year 3 entry (1 year) and check whether €6,000 partial pre-visa payment is accepted.",
-        to: "international@dbs.ie",
-        cc: "",
-        subject: "Written Year 3 RPL Verification — OTHM Level 5 THM (610/0336/0) to BA (Hons) Business (Sept 2027)",
-        body: `Dear DBS International Admissions Team,
-
-I am a Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
-
-My Level 5 mandatory units cover Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality (plus Level 4 Business Environment, Services Marketing, Events Management, Sustainability, and Academic Research Skills).
-
-Before submitting a formal application for September 2027, could you kindly confirm the following five points in writing:
-
-1. Direct Year 3 (1-Year) RPL Entry: Since OTHM lists Business Management for DBS Year 3 progression, will my OTHM Level 5 Extended Diploma in Tourism & Hospitality Management qualify via RPL for direct 1-year Year 3 entry into BA (Hons) in Business (Management) (QQI NFQ Level 8), OR would I be placed into Year 2?
-2. 2027/28 Non-EU Fee & Scholarships: Referring to the 2026/27 fee of €10,365 (inclusive of award & PEL fees), what is the expected 2027/28 fee, and what exact scholarship/discount amount is available to Year 3 direct-entry Bangladeshi applicants?
-3. Partial Pre-Visa Payment Option: To comply with Irish Study Visa rules, will DBS issue my unconditional visa acceptance letter upon payment of €6,000 before visa approval (with the remaining balance paid after visa grant), or is 100% upfront payment mandatory?
-4. Visa-Refusal Refund Policy (Section 5.7): If the Embassy of Ireland in New Delhi refuses the visa, what exact administrative fee (if any) is deducted under DBS Terms & Conditions Section 5.7, and how many weeks does the refund take?
-5. English Requirement: Does IELTS Academic 6.0 overall (minimum 5.5 per band) meet all admission and visa criteria?
-
-I have attached my updated CV for your assessment. Thank you very much for your time and clear written response.
-
-Kind regards,
-
-Shahriar Ahmed
-Dhaka, Bangladesh
-Phone / WhatsApp: +880 1533-151948
-Email: scoutshahriarahmed@gmail.com`
-      },
-      {
-        id: "cct_ie",
-        group: "Top Overseas Business Top-Ups",
-        shortName: "CCT College Dublin",
-        sub: "Dublin, Ireland · EU QQI Level 8 (€8,600)",
-        badgeText: "Lowest EU Peak",
-        badgeType: "green",
-        alertTitle: "Devil's Advocate Check — CCT College Dublin (Lowest EU Peak Proof ~28L BDT)",
-        alertBody: "Lowest verifiable EU QQI NFQ Level 8 tuition (€8,600), but NOT on the OTHM progression list — requires formal RP(E)L assessment with full English transcripts and unit descriptions. Confirm RP(E)L eligibility, €6,000 vs 100% pre-visa payment, and exact refund deductions in writing.",
-        to: "info@cct.ie",
-        cc: "",
-        subject: "RP(E)L Eligibility Verification — OTHM Level 5 THM (610/0336/0) to Level 8 Add-on (Sept 2027)",
-        body: `Dear CCT College Dublin Admissions Team,
-
-I am a visa-seeking Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
-
-My 12 mandatory units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, Business Environment, Services Marketing, Events Management, Sustainability, and Academic Writing & Research Skills.
-
-Before applying for September 2027, could you kindly confirm the following four points in writing:
-
-1. Direct 1-Year Level 8 Add-on via RP(E)L: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma (Pass/Fail) be accepted via RP(E)L for direct 1-year entry into your QQI-validated Bachelor of Business (Honours) (Add-on, NFQ Level 8)?
-2. 2027/28 Non-EU Fee & Medical Insurance: Please confirm the exact 2027/28 offshore non-EU tuition fee (currently €8,600), any separate QQI/PEL/admin charges, and student medical insurance cost.
-3. Pre-Visa Payment & Visa-Refusal Refund Policy: Can I pay the €6,000 statutory visa minimum prior to visa approval (instead of 100% upfront), and what exact deduction and timeline apply to tuition refunds if the Irish Embassy in New Delhi refuses the visa?
-4. English & Document Checklist: Does IELTS Academic 6.0 (min 5.5 per band) satisfy all Level 8 requirements, and should I submit the official OTHM unit specification PDF for the RP(E)L review?
-
-I have attached my updated CV for your review. Thank you for your guidance.
-
-Kind regards,
-
-Shahriar Ahmed
-Dhaka, Bangladesh
-Phone / WhatsApp: +880 1533-151948
-Email: scoutshahriarahmed@gmail.com`
-      },
-      {
-        id: "ysj_uk",
-        group: "Top Overseas Business Top-Ups",
-        shortName: "York St John University (UK)",
-        sub: "York Campus (Outside London) · £12,300",
-        badgeText: "Cheapest UK Base",
-        badgeType: "green",
-        alertTitle: "Devil's Advocate Check — York St John (York Campus Only, NOT London!)",
-        alertBody: "Lowest verified UK gross tuition (£12,300 for Sept 2027) and 50% deposit — choose the YORK campus (outside London) to save ~8 lakh BDT in living & UKVI maintenance vs. London. Because YSJ is not on OTHM's progression registry, get written Year 3 Advanced Entry confirmation for BA (Hons) Business Management or International Tourism & Hospitality Management.",
-        to: "global@yorksj.ac.uk",
-        cc: "",
-        subject: "Year 3 Advanced Entry Verification — OTHM Level 5 THM (610/0336/0) · York Campus (Sept 2027)",
-        body: `Dear York St John University International Admissions Team,
-
-I am a Bangladeshi student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027.
-
-My Level 5 units include Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality.
-
-For the September 2027 intake specifically at your YORK campus (outside London), could you kindly confirm the following five points in writing:
-
-1. Direct 1-Year Year 3 Advanced Entry: Will my OTHM Level 5 Extended Diploma (610/0336/0) qualify for direct Year 3 (Level 6 Honours, 1-year completion) into BA (Hons) Business Management (N202) and/or BA (Hons) International Tourism and Hospitality Management, without Year 2 placement?
-2. 2027/28 Tuition & Early Payment Discount: Could you confirm that the September 2027 international fee is £12,300 and whether any scholarship or early-payment discount applies to 1-year Year 3 direct-entry students?
-3. Bangladesh CAS Status & Exact Deposit: Are you actively issuing Student Route CAS for Dhaka-domiciled Bangladeshi nationals for September 2027? Is the mandatory CAS deposit 50% (£6,150) for Bangladesh applicants?
-4. Written Refund Policy: What exact administrative deduction and refund timeline apply in case of (a) UKVI visa refusal or (b) pre-decision CAS withdrawal?
-5. Application Route & English: Please share the exact international direct application link for September 2027 and confirm that IELTS Academic 6.0 (minimum 5.5 per band) meets all CAS criteria.
-
-I have attached my updated CV for your assessment. Thank you very much for your assistance.
-
-Kind regards,
-
-Shahriar Ahmed
-Dhaka, Bangladesh
-Phone / WhatsApp: +880 1533-151948
-Email: scoutshahriarahmed@gmail.com`
-      },
-      {
-        id: "psb_sg",
-        group: "Top Overseas Business Top-Ups",
-        shortName: "PSB Academy (Coventry UK)",
-        sub: "Singapore · 8-Month Blended Top-Up",
-        badgeText: "0h Work / TNE Check",
+        id: "wittenborg_nl",
+        region: "eu",
+        group: "France & Europe (Schengen)",
+        name: "4. Wittenborg University of Applied Sciences (Netherlands)",
+        sub: "Apeldoorn · Direct Entry Final Year (6 Intakes/Yr)",
+        badgeText: "High Cost (~41L Peak)",
         badgeType: "amber",
-        alertTitle: "Devil's Advocate Check — PSB Academy Singapore (0 Hours Work Allowed!)",
-        alertBody: "Lowest total real cash outlay (19–25L BDT if 50% scholarship repeats in 2027) and 2 instalments protected by FPS, BUT Singapore MOM legally prohibits Student's Pass holders at private institutes (PEIs) from working part-time (0 hours), and an 8-month Blended offshore TNE degree faces extra scrutiny at French public universities.",
-        to: "contactus@psb-academy.edu.sg",
-        cc: "scholarship@psb-academy.edu.sg",
-        subject: "Written Verification — OTHM Level 5 THM (610/0336/0) to Coventry BA (Hons) Global Business (2027)",
-        body: `Dear PSB Academy International Admissions & Scholarship Team,
+        alertTitle: "Devil's Advocate Check — Wittenborg Netherlands (Fast IND Visa, High Cost)",
+        alertBody: "Huge advantage: 6 intakes per year (zero year-loss if delayed) and Wittenborg acts directly as IND sponsor for MVV visa + 1-year Orientation Year (Zoekjaar) post-study. Catch: Visa package (~€15,970) + IND living proof (~€13,569) = ~€29,500+ (~41+ lakh BDT), and work is capped at 16h/wk. Confirm 2027 exact package fee, OTHM THM final-year entry, and MVV refusal refund policy.",
+        to: "admission@wittenborg.eu",
+        cc: "",
+        subject: "2027 Direct Final Year Inquiry — OTHM Level 5 THM (610/0336/0, 120 ECTS) — Bangladesh Applicant",
+        body: `Dear Wittenborg University of Applied Sciences Admissions Team,
 
 I am a Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
 
-My Level 5 mandatory units cover Operations Management, Management Accounting, Management of Human Resources, Customer Relationship Management, Digital Marketing Management, and Contemporary Issues in Tourism & Hospitality.
+Before applying for your 2027 Direct Entry Final Year (1-year completion) in BBA Hospitality Business Administration or International Business Administration (Apeldoorn campus), could you kindly confirm the following four points in writing:
 
-Before applying for your July or November 2027 intake of Coventry University's BA (Hons) Global Business (Top-up, 8 months), could you kindly confirm the following five points in writing:
+1. Direct Final-Year (1-Year) Eligibility: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma (graded Pass/Fail) qualify for direct 1-year Final Year entry (60 ECTS remaining, NVAO-accredited HBO Bachelor's degree) without requiring extra bridging phases or mandatory work placement extensions?
+2. Exact 2027 Visa Package Fee & IND Living Proof: Please confirm the exact 2027 total tuition/visa package fee (including housing & insurance) and the mandatory IND living-cost transfer required prior to MVV submission, as well as any scholarships available for Final-Year direct entrants from Bangladesh.
+3. MVV Refusal Refund Policy: In the event the Dutch IND / Embassy refuses the MVV visa, please confirm the exact administrative fee deducted and refund timeline.
+4. English & Next Suitable Intake: With IELTS Academic 6.0 (min 5.5) and my OTHM certificate issued in March 2027, which 2027 block intake (August/October 2027) do you recommend?
 
-1. Direct Year 3 Entry (RPL): Since OTHM officially lists Business Management for PSB/Coventry, will my OTHM Level 5 Extended Diploma in Tourism & Hospitality Management be accepted directly into Year 3 (8-month completion) of BA (Hons) Global Business (Top-up)?
-2. 2027 Tuition, Mandatory Fees & 2-Instalment Schedule: Please confirm the exact 2027 course fee (currently S$11,902.80), Student Development & Admin Fee (S$1,280), whether the S$490 application fee waiver applies, and the exact 1st instalment required before IPA release.
-3. 50% Coventry International Student Scholarship (2027): Will the 50% Coventry University International Student Scholarship (offered in the November 2026 cycle) be open for 2027 intakes for Bangladeshi top-up applicants, and what are the exact application deadlines?
-4. ICA Student's Pass & FPS Refund Rules: What exact financial proof / bank balance or ICA security deposit applies to Bangladeshi nationals, and what is the exact refund percentage if the ICA Student's Pass is not approved?
-5. Coventry Transcript Wording (for France Master's): Will the final degree certificate and official transcript issued by Coventry University state Full-Time Honours (360 UK credits / 180 ECTS equivalent), and how is the blended delivery mode recorded?
+I have attached my updated CV listing all 12 OTHM units for preliminary evaluation. Thank you very much.
 
-I have attached my updated CV for your review. Thank you very much for your clear guidance.
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "bathspa_rak",
+        region: "me",
+        group: "Middle East (UAE & Bahrain)",
+        name: "5. Bath Spa University Academic Centre RAK (UAE)",
+        sub: "Ras Al Khaimah, UAE · Affordable UK Branch Option",
+        badgeText: "Verify BD Visa & Top-Up",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — Bath Spa RAK (Verify 1-Yr Top-Up, BD Visa & CAA Status!)",
+        alertBody: "Aggregator fees range widely (AED 17,500–40,000/yr) and no official 1-year OTHM Top-Up is listed on OTHM's registry for RAK. Also verify in writing: (1) whether they are actively obtaining UAE student visas for Bangladeshi nationals in 2027, (2) exact all-in AED tuition + visa + exam fees, (3) UK QAA vs. UAE MoHESR/CAA accreditation (crucial for France ENIC-NARIC), and (4) refund policy if UAE visa is rejected.",
+        to: "admissions@bathspa.ae",
+        cc: "",
+        subject: "Sept 2027 Year 3 Top-Up & Bangladesh Student Visa Verification — OTHM Level 5 THM (610/0336/0)",
+        body: `Dear Bath Spa University Academic Centre RAK Admissions Team,
+
+I am a Bangladeshi student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) at AIMS Academy (Bangladesh) in February 2027. My Level 5 modules include Operations Management, Management Accounting, HR Management, CRM, and Digital Marketing Management.
+
+Before applying for September 2027, I would appreciate written confirmation on the following five points:
+
+1. Direct Year 3 (1-Year Honours Top-Up) Eligibility: Do you offer direct 1-year Final Year (Level 6) entry into BA (Hons) Business and Management (or Hospitality/Tourism) at the RAK campus for holders of OTHM Level 5 Extended Diploma in THM (240 UK credits), without needing Year 2?
+2. Active UAE Student Visa Sponsorship for Bangladeshi Nationals: Are you currently obtaining UAE Student Visas smoothly for Bangladeshi passport holders applying from Bangladesh? Please confirm the exact UAE student visa processing fee, medical/Emirates ID charges, and security deposit.
+3. Exact 2027 All-In Fee & Partial Deposit: Please provide a complete breakdown in AED (annual tuition, VAT, registration, UK university exam/award fees), available scholarships, instalment plans, and minimum deposit required to initiate the UAE student visa.
+4. Visa-Refusal Refund Policy: If UAE Immigration declines the student visa entry permit, what exact refund percentage and admin deduction apply?
+5. Accreditation & France Master's Recognition: Please confirm that graduates receive the standard UK Bath Spa University Honours degree (360 UK credits / 180 ECTS) and clarify your UAE licensing/accreditation status (RAK / MoHESR / CAA) for future Campus France / ENIC-NARIC France Master's applications.
+
+I have attached my updated CV for your preliminary review. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "bolton_rak",
+        region: "me",
+        group: "Middle East (UAE & Bahrain)",
+        name: "6. Univ. of Bolton / Greater Manchester RAK (UAE)",
+        sub: "Ras Al Khaimah, UAE · BSc (Hons) Business Mgmt",
+        badgeText: "Hidden Fees + BD Visa Check",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — Bolton RAK (Watch Extra Fees & UK Pause Spillover!)",
+        alertBody: "Official 2026/27 fees show UG ~AED 34,650–38,750/yr PLUS 5% VAT, AED 1,500 application fee, AED 2,200/yr registration, AED 5,700 visa + AED 1,000 security deposit, AND an extra annual UK examination fee paid to Bolton UK! Also, the UK home campus paused Bangladesh recruitment — so verify in writing that RAK actively sponsors Bangladeshi student visas and accepts OTHM L5 THM into Year 3.",
+        to: "admissions@boltonac.ae",
+        cc: "",
+        subject: "Sept 2027 Final Year Top-Up & Bangladesh Visa Check — OTHM Level 5 THM (610/0336/0)",
+        body: `Dear University of Greater Manchester (Bolton) Academic Centre RAK Admissions Team,
+
+I am a Bangladeshi applicant residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
+
+Because the UK home campus currently restricts direct UK recruitment from Bangladesh, I am enquiring specifically about studying on-campus in Ras Al Khaimah (UAE) for September 2027. Could you kindly confirm these five points in writing:
+
+1. Direct Final-Year (1-Year Honours) Entry: Will my OTHM Level 5 Extended Diploma in Tourism & Hospitality Management (including Operations Management, Management Accounting, HR, CRM, and Digital Marketing) qualify for direct 1-year Final Year entry into BSc (Hons) Business Management at the RAK campus?
+2. Active UAE Student Visa for Bangladeshis: Are you actively issuing UAE Student Visas for Bangladeshi passport holders in 2026/2027, and what is your recent approval experience?
+3. Exact All-In 2027 Cost Breakdown: Referring to your 2026/27 fee structure (plus 5% VAT, AED 1,500 application, AED 2,200 registration, AED 5,700 visa, AED 1,000 security deposit, and annual Bolton UK examination fee), please confirm the exact total AED + GBP payable for 1 year, available scholarships/grants, and instalment plan.
+4. Visa-Refusal Refund Policy: If UAE Immigration refuses the student entry permit, please confirm in writing the exact refund terms for tuition and visa fees.
+5. Degree Awarding Body & France Master's Parity: Please confirm the exact UK awarding title (University of Greater Manchester / Bolton) and whether transcripts clearly reflect full-time on-campus study (360 UK credits / 180 ECTS) for European / French Master's applications.
+
+I have attached my CV for your assessment. Thank you very much for your clear written guidance.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "mdx_dubai",
+        region: "me",
+        group: "Middle East (UAE & Bahrain)",
+        name: "7. Middlesex University Dubai (UAE)",
+        sub: "Dubai Knowledge Park · KHDA 5-Star, CAA & QAA",
+        badgeText: "Expensive (AED 64.5k)",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — Middlesex Dubai (Strongest UAE Accreditation, High Cost)",
+        alertBody: "Accredited by CAA, MoHESR, KHDA (5-star) & UK QAA — strongest UAE brand for France Master's. BUT Year 3 BA Business Management is AED 64,557 (incl. VAT) + AED 5,555.22 visa/ID/insurance + steep Dubai living costs (AED 3,000–4,200+/mo), and student reviews warn part-time jobs are scarce. Only viable if they confirm Year 3 direct entry + substantial International Study Grant / scholarship + active Bangladesh UAE student visa.",
+        to: "admissions@mdx.ac.ae",
+        cc: "info@mdx.ac.ae",
+        subject: "Sept 2027 Direct Year 3 Entry & Scholarship Check — OTHM Level 5 THM (610/0336/0) — Bangladesh",
+        body: `Dear Middlesex University Dubai Admissions Team,
+
+I am a Bangladeshi student residing in Dhaka (HSC Science 2025: GPA 4.50/5.00; SSC Science 2023: GPA 5.00/5.00) completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027.
+
+Before applying for September 2027 (BA Honours Business Management – Direct Year 3 Entry), could you kindly confirm these five points in writing:
+
+1. Direct Year 3 (1-Year Honours) Eligibility: Will my 12-unit OTHM Level 5 Extended Diploma in Tourism & Hospitality Management (including Operations Management, Management Accounting, HR, CRM, and Digital Marketing) qualify for direct Year 3 entry into BA (Hons) Business Management (without Year 2 placement)?
+2. Net Tuition After Grants/Scholarships: With published Year 3 tuition at AED 64,557 (inclusive of VAT), what exact International Study Grant or merit scholarship reduction would I qualify for as a Bangladeshi Year 3 direct entrant, and what is the exact net payable balance across the 4-instalment plan?
+3. Active UAE Student Visa for Bangladeshi Nationals: Are you actively sponsoring and obtaining Dubai Student Visas (AED 5,555.22 package) for Bangladeshi passport holders in 2026/2027?
+4. Deposit & Visa-Refusal Refund Policy: If I pay the AED 3,000 deposit and visa fee, what exact refund applies if UAE Immigration declines the entry permit?
+5. English Requirement: Does IELTS Academic 6.0 (min 5.5) satisfy all Year 3 admission requirements?
+
+I have attached my updated CV for your preliminary evaluation. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_bh",
+        region: "me",
+        group: "Middle East (UAE & Bahrain)",
+        name: "8. Vatel Bahrain (Hospitality School)",
+        sub: "Al Jasra, Bahrain · BD 2,500/yr Tuition",
+        badgeText: "No Listed Yr3 Entry",
+        badgeType: "red",
+        alertTitle: "Devil's Advocate Warning — Vatel Bahrain (Very Cheap BD 2,500/yr, BUT Year 3 Unlisted!)",
+        alertBody: "Official Bachelor tuition is remarkably low at BD 2,500/yr (+ BD 50 activity + BD 20 tech + BD 250 reg + BD 20 app), and Bahrain HEC accredited + Vatel French global brand (strong for France Masters!). HOWEVER, Vatel Bahrain's official site only lists Year 1 direct entry (skipping Foundation) — NO external Year 3 transfer rule is published. Ask in writing BEFORE paying the BD 20 application fee whether OTHM Level 5 (120 ECTS) allows Year 3 entry!",
+        to: "admissions@vatel.bh",
+        cc: "",
+        subject: "Direct Year 3 Transfer Inquiry — UK OTHM Level 5 THM (120 ECTS, QAN 610/0336/0) — Sept 2027",
+        body: `Dear Vatel Bahrain Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+I am very interested in Vatel Bahrain's Bachelor in International Hotel Management (especially given Vatel's French hospitality heritage and my goal of progressing to a Master's degree in France). Before submitting an application and paying the BD 20 fee for September 2027, could you kindly confirm the following four points in writing:
+
+1. Direct Year 3 (1-Year Completion) Credit Transfer: Your website outlines Year 1 direct entry from Foundation/A-Levels, but does not specify external credit transfer into Year 3. Can my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma in Tourism & Hospitality Management qualify for direct Year 3 entry (1 year remaining), OR would I be required to enter Year 1 or Year 2?
+2. Full 2027/28 Fee & Visa Support for Bangladeshi Nationals: Please confirm the exact annual tuition (published at BD 2,500/year plus mandatory fees) and whether Vatel Bahrain sponsors Bahrain student residence visas smoothly for Bangladeshi passport holders, along with visa costs and refund terms if a visa is refused.
+3. French / European Recognition: Please confirm that graduates receive the HEC Bahrain accredited Bachelor's degree (EQF Level 6 / 180 ECTS) recognised by French universities and Campus France for Master's admission.
+4. English & Interview Requirements: Does IELTS Academic 6.0 (min 5.5) satisfy entry alongside your personal admission interview?
+
+I have attached my updated CV (with all 12 OTHM units) for your academic team's preliminary review. Thank you very much.
 
 Kind regards,
 
@@ -1669,11 +656,14 @@ Email: scoutshahriarahmed@gmail.com`
       }
     ];
 
-    const state = {};
-    DRAFTS.forEach(d => {
-      state[d.id] = { to: d.to, cc: d.cc, subject: d.subject, body: d.body };
-    });
+    const STORE_KEY = "shahriar_me_fr_de_sent_v1";
+    let sentMap = {};
+    try { sentMap = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch (e) { sentMap = {}; }
 
+    const edits = {};
+    DRAFTS.forEach(d => { edits[d.id] = { to: d.to, cc: d.cc, subject: d.subject, body: d.body }; });
+
+    let currentFilter = "all";
     let activeId = DRAFTS[0].id;
 
     const sidebarEl = document.getElementById("sidebar");
@@ -1681,10 +671,16 @@ Email: scoutshahriarahmed@gmail.com`
     const ccInput = document.getElementById("ccInput");
     const subjectInput = document.getElementById("subjectInput");
     const bodyInput = document.getElementById("bodyInput");
+    const sentCheck = document.getElementById("sentCheck");
     const toastEl = document.getElementById("toast");
 
-    function saveCurrentEdits() {
-      state[activeId] = {
+    function updateSentCounter() {
+      const n = DRAFTS.filter(d => sentMap[d.id]).length;
+      document.getElementById("sentCount").textContent = `Sent: ${n} / ${DRAFTS.length}`;
+    }
+
+    function saveEdits() {
+      edits[activeId] = {
         to: toInput.value,
         cc: ccInput.value,
         subject: subjectInput.value,
@@ -1692,24 +688,37 @@ Email: scoutshahriarahmed@gmail.com`
       };
     }
 
+    function setFilter(f, btn) {
+      saveEdits();
+      currentFilter = f;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const visible = DRAFTS.filter(d => f === "all" || d.region === f);
+      if (visible.length && !visible.some(d => d.id === activeId)) {
+        activeId = visible[0].id;
+      }
+      renderSidebar();
+      renderCanvas();
+    }
+
     function renderSidebar() {
       sidebarEl.innerHTML = "";
       let lastGroup = "";
-      DRAFTS.forEach(d => {
+      DRAFTS.filter(d => currentFilter === "all" || d.region === currentFilter).forEach(d => {
         if (d.group !== lastGroup) {
-          const gl = document.createElement("div");
-          gl.className = "group-label";
-          gl.textContent = d.group;
-          sidebarEl.appendChild(gl);
+          const g = document.createElement("div");
+          g.className = "group-label";
+          g.textContent = d.group;
+          sidebarEl.appendChild(g);
           lastGroup = d.group;
         }
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = "inst-btn" + (d.id === activeId ? " active" : "");
-        btn.onclick = () => selectDraft(d.id);
+        btn.className = "inst-btn" + (d.id === activeId ? " active" : "") + (sentMap[d.id] ? " is-sent" : "");
+        btn.onclick = () => { saveEdits(); activeId = d.id; renderSidebar(); renderCanvas(); };
         btn.innerHTML = `
-          <div class="inst-btn-top">
-            <span class="inst-name">${d.shortName}</span>
+          <div class="inst-top">
+            <span class="inst-name">${sentMap[d.id] ? "✓ " : ""}${d.name}</span>
             <span class="badge badge-${d.badgeType}">${d.badgeText}</span>
           </div>
           <span class="inst-sub">${d.sub}</span>
@@ -1718,19 +727,15 @@ Email: scoutshahriarahmed@gmail.com`
       });
     }
 
-    function renderEditor() {
+    function renderCanvas() {
       const d = DRAFTS.find(x => x.id === activeId);
-      const cur = state[activeId];
+      const cur = edits[activeId];
+      document.getElementById("cTitle").textContent = d.name;
+      document.getElementById("cSub").textContent = d.sub;
+      sentCheck.checked = !!sentMap[activeId];
 
-      document.getElementById("instTitle").textContent = d.shortName;
-      document.getElementById("instSub").textContent = d.sub;
-
-      const badge = document.getElementById("instBadge");
-      badge.textContent = d.badgeText;
-      badge.className = "badge badge-" + d.badgeType;
-
-      const alertBox = document.getElementById("alertBox");
-      alertBox.className = "alert-box " + d.badgeType;
+      const ab = document.getElementById("alertBox");
+      ab.className = "alert-box " + d.badgeType;
       document.getElementById("alertTitle").textContent = d.alertTitle;
       document.getElementById("alertBody").textContent = d.alertBody;
 
@@ -1740,18 +745,18 @@ Email: scoutshahriarahmed@gmail.com`
       bodyInput.value = cur.body;
     }
 
-    function selectDraft(id) {
-      saveCurrentEdits();
-      activeId = id;
+    function toggleSentCurrent(val) {
+      sentMap[activeId] = val;
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(sentMap)); } catch (e) {}
       renderSidebar();
-      renderEditor();
+      updateSentCounter();
     }
 
-    function resetCurrent() {
+    function resetDraft() {
       const orig = DRAFTS.find(x => x.id === activeId);
-      state[activeId] = { to: orig.to, cc: orig.cc, subject: orig.subject, body: orig.body };
-      renderEditor();
-      showToast("Draft reset to original.");
+      edits[activeId] = { to: orig.to, cc: orig.cc, subject: orig.subject, body: orig.body };
+      renderCanvas();
+      showToast("Draft reset.");
     }
 
     function showToast(msg) {
@@ -1760,29 +765,28 @@ Email: scoutshahriarahmed@gmail.com`
       setTimeout(() => toastEl.classList.remove("show"), 2000);
     }
 
-    function copyText(mode) {
-      saveCurrentEdits();
-      const cur = state[activeId];
+    function copyPart(mode) {
+      saveEdits();
+      const cur = edits[activeId];
       const text = mode === "all"
         ? `To: ${cur.to}\n${cur.cc ? "CC: " + cur.cc + "\n" : ""}Subject: ${cur.subject}\n\n${cur.body}`
         : cur.body;
-
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => showToast(mode === "all" ? "Full email copied!" : "Email body copied!"));
+        navigator.clipboard.writeText(text).then(() => showToast(mode === "all" ? "Full email copied!" : "Body copied!"));
       } else {
-        const tmp = document.createElement("textarea");
-        tmp.value = text;
-        document.body.appendChild(tmp);
-        tmp.select();
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
         document.execCommand("copy");
-        document.body.removeChild(tmp);
+        document.body.removeChild(ta);
         showToast("Copied!");
       }
     }
 
-    function openMailClient() {
-      saveCurrentEdits();
-      const cur = state[activeId];
+    function openMail() {
+      saveEdits();
+      const cur = edits[activeId];
       const params = [];
       if (cur.cc.trim()) params.push("cc=" + encodeURIComponent(cur.cc.trim()));
       params.push("subject=" + encodeURIComponent(cur.subject));
@@ -1790,12 +794,11 @@ Email: scoutshahriarahmed@gmail.com`
       window.location.href = `mailto:${encodeURIComponent(cur.to.trim())}?${params.join("&")}`;
     }
 
-    [toInput, ccInput, subjectInput, bodyInput].forEach(el => {
-      el.addEventListener("input", saveCurrentEdits);
-    });
+    [toInput, ccInput, subjectInput, bodyInput].forEach(el => el.addEventListener("input", saveEdits));
 
     renderSidebar();
-    renderEditor();
+    renderCanvas();
+    updateSentCounter();
   </script>
 </body>
 </html>
