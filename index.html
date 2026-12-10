@@ -802,3 +802,836 @@ Email: scoutshahriarahmed@gmail.com`
   </script>
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahriar Ahmed — Global Vatel Year 3 Direct Entry Email Canvas (2027)</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --navy: #141c2f;
+      --burgundy: #7a1c2e;
+      --gold: #a67c37;
+      --accent: #1a73e8;
+      --ink: #1e242b;
+      --muted: #5a6470;
+      --border: #dce2ec;
+      --red-bg: #fef2f2;
+      --red-border: #fecaca;
+      --red-text: #b91c1c;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --amber-text: #b45309;
+      --green-bg: #ecfdf5;
+      --green-border: #a7f3d0;
+      --green-text: #047857;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 12px 12px 44px;
+    }
+
+    .app { max-width: 1140px; margin: 0 auto; }
+
+    .topbar {
+      background: linear-gradient(135deg, var(--navy) 0%, #241928 100%);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      border-bottom: 3px solid var(--gold);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar h1 { font-size: 17.5px; font-weight: 700; }
+    .topbar p { font-size: 12.2px; color: #cbd5e1; margin-top: 2px; }
+
+    .pills { display: flex; flex-wrap: wrap; gap: 7px; }
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 11.2px;
+      font-weight: 600;
+      color: #f8fafc;
+    }
+
+    .danger-banner {
+      background: #fef2f2;
+      border: 1px solid #fca5a5;
+      border-left: 4px solid #dc2626;
+      border-radius: 8px;
+      padding: 10px 13px;
+      margin-bottom: 12px;
+      font-size: 12.2px;
+      color: #7f1d1d;
+    }
+
+    .danger-banner strong { color: #991b1b; }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    .filter-btn {
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--burgundy);
+      color: #ffffff;
+      border-color: var(--burgundy);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 315px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .group-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      padding: 6px 6px 2px;
+    }
+
+    .inst-btn {
+      width: 100%;
+      text-align: left;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .inst-btn:hover { background: #f8fafd; border-color: #b7c6dc; }
+    .inst-btn.active {
+      background: #fdf2f4;
+      border-color: var(--burgundy);
+      box-shadow: 0 0 0 1px var(--burgundy);
+    }
+    .inst-btn.is-sent { opacity: 0.62; }
+
+    .inst-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .inst-name { font-size: 12.6px; font-weight: 700; color: var(--navy); }
+    .inst-sub { font-size: 11px; color: var(--muted); }
+
+    .badge {
+      font-size: 9.6px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-red { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+    .badge-amber { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+    .badge-green { background: var(--green-bg); color: var(--green-text); border: 1px solid var(--green-border); }
+
+    .canvas {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .canvas-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .canvas-title { font-size: 16.5px; font-weight: 700; color: var(--navy); }
+    .canvas-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .sent-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .alert-box {
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.2px;
+      line-height: 1.5;
+    }
+
+    .alert-box.red { background: var(--red-bg); border: 1px solid var(--red-border); color: #7f1d1d; }
+    .alert-box.amber { background: var(--amber-bg); border: 1px solid var(--amber-border); color: #78350f; }
+    .alert-box.green { background: var(--green-bg); border: 1px solid var(--green-border); color: #065f46; }
+    .alert-box strong { display: block; margin-bottom: 3px; }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+
+    .field { display: flex; flex-direction: column; gap: 3px; }
+    .field.full { grid-column: 1 / -1; }
+
+    .field label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 12.8px;
+      color: var(--ink);
+      background: #fbfcfe;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 10px;
+      outline: none;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      border-color: var(--burgundy);
+      background: #ffffff;
+      box-shadow: 0 0 0 2px rgba(122, 28, 46, 0.14);
+    }
+
+    .field textarea {
+      min-height: 315px;
+      resize: vertical;
+      line-height: 1.52;
+      white-space: pre-wrap;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 7px;
+      padding: 8px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-primary { background: var(--burgundy); color: #ffffff; }
+    .btn-dark { background: var(--navy); color: #ffffff; }
+    .btn-outline { background: #ffffff; color: var(--navy); border: 1px solid var(--border); }
+
+    .toast {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green-text);
+      margin-left: auto;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .toast.show { opacity: 1; }
+
+    @media (max-width: 840px) {
+      .layout { grid-template-columns: 1fr; }
+      .field-grid { grid-template-columns: 1fr; }
+      .field textarea { min-height: 270px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>Global Vatel Campuses — Bachelor Year 3 Direct Entry Email Canvas (2027)</h1>
+        <p>Verified English-Track Campuses · OTHM Level 5 THM (610/0336/0 · 120 ECTS · LRN: 260716054)</p>
+      </div>
+      <div class="pills">
+        <span class="meta-pill">Inquiry Emails ONLY (Not Forms)</span>
+        <span class="meta-pill" id="sentCount">Sent: 0 / 9</span>
+      </div>
+    </header>
+
+    <div class="danger-banner">
+      <strong>CRITICAL VATEL GROUP RULE:</strong> Sending <em>preliminary inquiry emails</em> below is safe, but <strong>NEVER submit formal Vatel Application Forms to more than ONE Vatel school</strong> — Vatel Group automatically rejects ALL applications if you apply to multiple campuses! Also send ONLY from <strong>scoutshahriarahmed@gmail.com</strong> with CV renamed <strong>Shahriar_Ahmed_CV_2027.pdf</strong> (Note: Vatel Bahrain was already emailed — do not duplicate).
+    </div>
+
+    <div class="filter-row">
+      <button type="button" class="filter-btn active" onclick="setFilter('all', this)">All Must-Email Vatel (9)</button>
+      <button type="button" class="filter-btn" onclick="setFilter('budget', this)">Cheapest Budget Tier (5)</button>
+      <button type="button" class="filter-btn" onclick="setFilter('schengen', this)">France, Belgium &amp; Switzerland (4)</button>
+    </div>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar"></aside>
+
+      <main class="canvas">
+        <div class="canvas-head">
+          <div>
+            <div class="canvas-title" id="cTitle"></div>
+            <div class="canvas-sub" id="cSub"></div>
+          </div>
+          <label class="sent-box">
+            <input type="checkbox" id="sentCheck" onchange="toggleSentCurrent(this.checked)" />
+            Mark as Sent
+          </label>
+        </div>
+
+        <div class="alert-box" id="alertBox">
+          <strong id="alertTitle"></strong>
+          <div id="alertBody"></div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="toInput">To (Verified Official Email)</label>
+            <input type="text" id="toInput" />
+          </div>
+          <div class="field">
+            <label for="ccInput">CC (Optional)</label>
+            <input type="text" id="ccInput" />
+          </div>
+          <div class="field full">
+            <label for="subjectInput">Subject Line (Editable)</label>
+            <input type="text" id="subjectInput" />
+          </div>
+          <div class="field full">
+            <label for="bodyInput">Email Body (Editable)</label>
+            <textarea id="bodyInput"></textarea>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" onclick="openMail()">Open in Mail / Gmail App</button>
+          <button type="button" class="btn btn-dark" onclick="copyPart('body')">Copy Body</button>
+          <button type="button" class="btn btn-outline" onclick="copyPart('all')">Copy Full (To + Subject + Body)</button>
+          <button type="button" class="btn btn-outline" onclick="resetDraft()">Reset</button>
+          <span class="toast" id="toast">Copied!</span>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const DRAFTS = [
+      {
+        id: "vatel_me",
+        region: "budget",
+        group: "Tier 1 — Cheapest Budget Campuses (12L–22L BDT)",
+        name: "1. Vatel Montenegro (Podgorica, UDG)",
+        sub: "€2,800/yr Tuition · Yr3 Officially Listed · ~14.2L Real All-In",
+        badgeText: "Cheapest Europe",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — Vatel Montenegro (Best Cost-to-Brand Ratio)",
+        alertBody: "Explicitly lists Bachelor Year 3 Direct Entry ('High School + 2 years', IELTS 5.5) at just €2,800/year! Modeled 1-year total all-in is only ~14.22 Lakh BDT (Peak proof ~10.85L). Traps to verify in writing: (1) Montenegro Ministry of Education diploma recognition (€50 + 3 court-certified translations) timeline for OTHM, (2) whether Bangladeshis can complete the 5–6 month Year 3 internship in Montenegro if Schengen internship visa is delayed, and (3) refund terms if New Delhi Embassy refuses visa.",
+        to: "fkt@udg.edu.me",
+        cc: "vatel.fkt@udg.edu.me, udg@udg.edu.me",
+        subject: "Bachelor Year 3 Direct Entry Inquiry (Sept/Oct 2027) — UK OTHM Level 5 THM (120 ECTS, QAN 610/0336/0)",
+        body: `Dear Vatel Montenegro (Faculty for Culture and Tourism, UDG) Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+I noticed on vatel.me that Vatel Montenegro offers Direct Entry into Bachelor Year 3 (English-taught) for students holding High School Diploma + 2 years of higher study, with annual tuition published at EUR 2,800. Before submitting a single-campus formal application for the 2027/28 academic year, could you kindly confirm the following five points in writing:
+
+1. Direct Bachelor Year 3 Eligibility: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma (graded Pass/Fail) qualify for direct 1-year Year 3 entry into the European Bachelor in International Hotel Management (60 ECTS remaining), without Year 1 or Year 2 placement?
+2. Ministry of Education Recognition Procedure: For a UK Ofqual OTHM diploma plus Bangladesh HSC, please clarify the exact Ministry of Education diploma recognition steps (EUR 50 fee and certified translations) and whether recognition can be processed alongside or after arrival.
+3. 2027/28 Tuition, Deposit & Visa-Refusal Refund: Please confirm the exact 2027/28 annual tuition fee, pre-visa deposit required for the Montenegro study visa (applied via New Delhi), and the written refund policy if a visa is refused.
+4. Year 3 Internship (5–6 Months): Can non-EU/Bangladeshi Year 3 students complete the mandatory 5–6 month operational internship at partner 4/5-star hotels within Montenegro if an EU/Schengen internship visa is not feasible?
+5. Degree Award & France Master's Progression: Please confirm that Year 3 direct-entry graduates receive both the Montenegrin UDG Bachelor's degree (180 ECTS) and the Vatel French RNCP Level 6 / Eurhodip EQF Level 6 qualification suitable for French public university / IAE Master's admission.
+
+I have attached my updated CV (listing all 12 OTHM units) for preliminary review. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_rw",
+        region: "budget",
+        group: "Tier 1 — Cheapest Budget Campuses (12L–22L BDT)",
+        name: "2. Vatel Rwanda (Kigali)",
+        sub: "$5,500/yr + Merit Scholarships · Yr3 Listed · Easiest Visa",
+        badgeText: "Easiest Visa",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — Vatel Rwanda (Easiest Visa + Official Yr3 Listed)",
+        alertBody: "Explicitly lists Bachelor Year 3 Direct Entry ('High School + 2 years', IELTS 5.5), offers academic scholarships, and Rwanda gives Bangladeshis free 30-day visa-on-arrival / 4-day online visa! Modeled 1-year all-in is ~14.92 Lakh BDT. Traps to verify: (1) Can entrance exam & director interview be taken remotely from Dhaka, (2) scholarship % for Year 3, (3) Year 3 internship placement inside Rwanda, and (4) Rwandan HEC + French RNCP Level 6 recognition for France Master's.",
+        to: "admissions@vatel.rw",
+        cc: "",
+        subject: "Bachelor Year 3 Direct Entry & Scholarship Check (2027) — UK OTHM Level 5 THM (120 ECTS)",
+        body: `Dear Vatel Rwanda Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+Your website lists Direct Entry into Bachelor Year 3 for students with High School + 2 years of study, annual tuition of USD 5,500 (plus USD 200 registration), and academic scholarships. Before submitting a formal application for the 2027 intake, could you kindly confirm the following five points in writing:
+
+1. Direct Bachelor Year 3 Eligibility: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma qualify for direct 1-year Year 3 entry into the Bachelor in International Hotel Management (without needing Year 1 or Year 2)?
+2. Remote Entrance Exam & Director Interview: Can international applicants in Bangladesh complete both the Vatel entrance exam and the validation interview with the School Director remotely online before travelling to Kigali?
+3. 2027 Fees, Instalments & Scholarship: Could you confirm the 2027 Year 3 fee (USD 5,500 + USD 200 registration), instalment schedule, and eligibility criteria for Vatel Rwanda's academic merit scholarship for Year 3 direct entrants?
+4. Year 3 Internship (5–6 Months) & Student Pass: Does Vatel Rwanda assist with N1 Student Pass registration upon arrival and guarantee 5–6 month Year 3 internship placement at partner hotels in Kigali/Rwanda for Bangladeshi nationals?
+5. Degree Recognition for France Master's: Please confirm that Year 3 direct-entry graduates receive the full Vatel French RNCP Level 6 Bachelor's degree (180 ECTS equivalent) recognised for Master's admission in France.
+
+I have attached my updated CV (listing all 12 OTHM units) for preliminary review. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_rs",
+        region: "budget",
+        group: "Tier 1 — Cheapest Budget Campuses (12L–22L BDT)",
+        name: "3. Vatel Belgrade (Serbia)",
+        sub: "~€3,500/yr Est. · Yr3 Optional Internship · ~15.6L Real",
+        badgeText: "Verify Yr3 & Fee",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — Vatel Belgrade (Year 3 Criteria & Exact Fee Unlisted)",
+        alertBody: "Affordable European campus (~15.62L BDT modeled 1-yr all-in) where Year 3 Semester 6 internship is OPTIONAL (helpful for non-EU visa!). However, vatel.rs does NOT publish exact Year 3 direct-entry criteria or exact 2027 EUR tuition online — verify both in writing with Admissions Officer Natasa Micevic before applying, plus refund terms for Serbia D-visa (New Delhi).",
+        to: "admissions@vatel.rs",
+        cc: "",
+        subject: "Bachelor Year 3 (60 ECTS) Direct Entry & Fee Verification (2027) — UK OTHM Level 5 THM",
+        body: `Dear Ms. Micevic and Vatel Belgrade Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+Before submitting a single-campus formal application for the 2027/28 academic year, could you kindly confirm the following five points in writing:
+
+1. Direct Bachelor Year 3 (60 ECTS) Eligibility: Because Year 3 parallel admission requirements are not detailed on vatel.rs, can my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma qualify for direct 1-year Year 3 entry into the Bachelor in International Hotel Management?
+2. Exact 2027/28 Tuition, Deposit & Visa Refund: What is the exact 2027/28 annual tuition and registration fee for non-EU students, what deposit is required for the Serbian Type D study visa letter (via New Delhi), and what is your written refund policy if a visa is refused?
+3. Optional Year 3 Internship (Semester 6): Your website notes the 6-month Year 3 internship is optional. If I take it, can it be completed within Serbia, and is it required to receive the Eurhodip EQF Level 6 / French RNCP Level 6 award?
+4. English & Remote Entrance Exam: Will IELTS Academic 6.0 (website notes 5.5) satisfy entry, and can the entrance exam and interview be completed remotely from Dhaka?
+5. Degree Recognition for France Master's: Please confirm the exact degree certificates awarded (Serbian accredited Bachelor / French RNCP Level 6 / Eurhodip EQF 6) for French public university / IAE Master's admission.
+
+I have attached my updated CV (listing all 12 OTHM units) for preliminary review. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_tr",
+        region: "budget",
+        group: "Tier 1 — Cheapest Budget Campuses (12L–22L BDT)",
+        name: "4. Vatel Istanbul (Turkey)",
+        sub: "€6,950 (Up to -50% Discount!) + €1,850 Non-Ref Reg · 5 Instalments",
+        badgeText: "Up to -50% / High Reg Fee",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Warning — €1,850 Non-Refundable Registration Fee!",
+        alertBody: "Vatel Istanbul offers up to 5 instalments AND scholarships/early discounts up to -50% (dropping 1-yr total from ~22.6L to ~17.75L BDT) and notes Year 3 students receive the Vatel Bachelor from France. HUGE TRAP: The €1,850 foreign registration fee is explicitly NON-REFUNDABLE! Confirm in writing: (1) Direct Year 3 entry from OTHM, (2) exact -50% scholarship %, (3) whether €1,850 is paid AFTER visa approval (not before!), and (4) Turkish YÖK recognition vs. Vatel France award.",
+        to: "admissions@vatel.com.tr",
+        cc: "",
+        subject: "Bachelor Year 3 Direct Entry, Scholarship & Registration Fee Check (Oct 2027) — UK OTHM Level 5 THM",
+        body: `Dear Vatel Istanbul Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+I saw on vatel.com.tr that international Bachelor tuition is EUR 6,950 (with up to 5 instalments and special scholarship / early registration discounts up to -50%), plus EUR 1,850 registration fee. Before applying for the October 2027 intake, could you kindly confirm the following five points in writing:
+
+1. Direct Bachelor Year 3 (1-Year) Eligibility: Can my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma qualify for direct 1-year Year 3 entry into the English-taught Bachelor in International Hotel Management (without Year 1 or Year 2)?
+2. Exact 2027 Scholarship & Instalment Schedule: What exact scholarship or early-registration discount percentage (up to -50%) can I qualify for as a Year 3 direct entrant, and what would be my net payable tuition across the 5-instalment plan?
+3. EUR 1,850 Non-Refundable Fee & Visa-Refusal Protection: Since the EUR 1,850 foreign registration fee is marked non-refundable, can it be paid ONLY AFTER Turkish student visa approval in Dhaka, and what is your written refund policy for tuition deposits if the Turkish Embassy refuses the visa?
+4. Awarding Body & France Master's Progression: Your website notes students are registered with a local partner university and receive the Vatel Bachelor's degree from France in Year 3. Please name the exact local Turkish partner university and confirm that Year 3 direct-entry graduates receive full YÖK-recognised / French RNCP Level 6 (180 ECTS) documentation suitable for Master's admission in France.
+5. Remote Entrance Tests: Can the general culture, personality, and English entrance tests be completed remotely online from Bangladesh?
+
+I have attached my updated CV (listing all 12 OTHM units) for your assessment. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_mu",
+        region: "budget",
+        group: "Tier 1 — Cheapest Budget Campuses (12L–22L BDT)",
+        name: "5. Vatel Mauritius (Optional Backup)",
+        sub: "~MUR 192k/yr · Bilingual EN/FR · ~14.3L Real All-In (Yr3)",
+        badgeText: "Optional Backup",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Note — Vatel Mauritius (Only If Direct Year 3 Granted)",
+        alertBody: "Included as a low-cost backup ONLY if they confirm 1-year direct Year 3 entry (~14.33 Lakh BDT all-in, 20h/wk legal work, English-French bilingual resort environment). Year 3 direct-entry rules and 2027 MUR tuition are not published on vatel.mu — confirm in writing before considering.",
+        to: "admissions@vatel.mu",
+        cc: "",
+        subject: "Bachelor Year 3 Direct Entry & 2027 Fee Inquiry — UK OTHM Level 5 THM (120 ECTS)",
+        body: `Dear Vatel Mauritius Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+Because Year 3 transfer requirements and 2027 tuition fees are not published on vatel.mu, could you kindly confirm the following four points in writing for the 2027 intake:
+
+1. Direct Bachelor Year 3 (1-Year) Eligibility: Can my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma qualify for direct 1-year entry into Year 3 of the Bachelor in International Hotel Management (without Year 1 or Year 2)?
+2. Exact 2027 International Fees & Deposit: What is the exact total fee in MUR/EUR for Year 3 (tuition, administration, uniform, insurance), required pre-visa deposit, and written refund policy if a Mauritius student permit is refused?
+3. Year 3 Internship & Degree Recognition: Is the Year 3 internship completed in Mauritius, and do Year 3 direct-entry graduates receive the full HEC Mauritius accredited + French RNCP Level 6 Bachelor's degree (180 ECTS) for Master's admission in France?
+4. English & Remote Interview: Does IELTS Academic 6.0 (or 5.5) satisfy entry alongside a remote online interview?
+
+I have attached my updated CV (listing all 12 OTHM units) for preliminary review. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_nimes",
+        region: "schengen",
+        group: "Tier 2 — Direct France, Belgium & Switzerland",
+        name: "6. Vatel Nîmes (France — Flagship Campus)",
+        sub: "€10,500/yr + €450 Reg · 100% English Track · ~31.5L Real",
+        badgeText: "Priority France",
+        badgeType: "green",
+        alertTitle: "Devil's Advocate Check — Vatel Nîmes (Flagship Direct France Campus)",
+        alertBody: "Vatel's largest flagship campus in southern France (lower living cost than Paris; English program contact: Ritam Dharod). Modeled Year 3 peak visa proof is ~31.93L BDT (incl. €10,530 living proof + BDT 12,170 EEF fee). Critical checks: (1) Direct Bachelor Year 3 (NOT MBA Foundation Year!), (2) whether RNCP Level 6 allows public university / IAE Masters or only Vatel MBA, (3) exact seat deposit (~€3,450 cited for South Asia) & visa-refusal refund BEFORE paying the €130 non-refundable exam fee.",
+        to: "admissions.nimes@vatel.fr",
+        cc: "info.nimes@vatel.fr",
+        subject: "Sept 2027 Bachelor Year 3 (English Track) Direct Entry Check — UK OTHM Level 5 THM (120 ECTS)",
+        body: `Dear Mr. Dharod and Vatel Nîmes International Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS — Bac+2 equivalent, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+Because Vatel Nîmes is Vatel Group's flagship campus offering the 100% English track in southern France, I would be very grateful for written confirmation on the following five points before paying the €130 entrance exam fee for September 2027:
+
+1. Direct Bachelor Year 3 (NOT Foundation Year): Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma (graded Pass/Fail) qualify via parallel admissions for direct 1-year entry into Bachelor Year 3 (English track) — leading directly to the full French State-certified RNCP Level 6 Bachelor's degree (180 ECTS) — rather than being placed into Bachelor Year 2 or the MBA Preparatory/Foundation Year?
+2. 2027/28 Non-EU Fees & Seat Deposit: Please confirm the exact 2027/28 non-EU Year 3 tuition fee (indicative €10,500 + €450 annual registration), the exact initial deposit required for the Campus France / VLS-TS visa letter, and whether instalments are allowed for non-EU students.
+3. Visa-Refusal Refund Policy: If the French Embassy in Dhaka refuses my VLS-TS student visa, please confirm in writing the exact percentage of tuition and admission fees refunded and any non-refundable deductions.
+4. Year 3 Optional Internship & Master's Progression: Your FAQ notes the Year 3 Semester 6 management internship (4–5 months) is optional. Does completing Year 3 directly grant full 180-ECTS eligibility for Master's / MBA progression in France (including French public universities / IAEs and Vatel MBA)?
+5. Remote Entrance Exam & English Proof: Can the 3-hour entrance exam and 15-minute motivation interview be taken remotely from Dhaka, and will IELTS Academic 6.0 (or 5.5) satisfy English requirements?
+
+I have attached my updated CV (listing all 12 OTHM units) for preliminary eligibility review. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_bordeaux",
+        region: "schengen",
+        group: "Tier 2 — Direct France, Belgium & Switzerland",
+        name: "7. Vatel Bordeaux (France)",
+        sub: "€10,800 Non-EU + €450 Reg · IELTS 6.0 · ~33.6L Real",
+        badgeText: "Verify Yr3 vs Foundation",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — Vatel Bordeaux (Foundation Year Trap + IELTS 6.0!)",
+        alertBody: "English track contact: Bianca Bekker. Non-EU tuition is €10,800/yr + €450 reg + €130 exam (peak proof ~32.35L BDT). TWO CRITICAL TRAPS: (1) Bordeaux's brochure routes 2-year diploma holders into a 1-year MBA Foundation Year (60 ECTS) instead of Bachelor Year 3 — confirm explicitly that you get the full RNCP Level 6 Bachelor in Year 3! (2) Bordeaux requires IELTS 6.0 (higher than Nîmes' 5.5). Upside: Vatel Bordeaux nominates strong Master's candidates for the €1,200/mo Eiffel Scholarship.",
+        to: "admissions.bordeaux@vatel.fr",
+        cc: "info.bordeaux@vatel.fr",
+        subject: "Sept 2027 Parallel Admissions (Bachelor Year 3 vs. Foundation Year) — UK OTHM Level 5 THM (120 ECTS)",
+        body: `Dear Ms. Bekker and Vatel Bordeaux Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS — Bac+2 equivalent, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+Before submitting a single-campus formal application and paying the €130 entrance exam fee for September 2027 (100% English track), could you kindly clarify the following five points in writing:
+
+1. Bachelor Year 3 vs. Foundation Year: I noticed in Vatel Bordeaux's brochure that students with a 2-year post-high-school diploma are often directed to the 1-year Foundation Year (60 ECTS). Can my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma in Tourism & Hospitality Management instead enter directly into Bachelor Year 3 (Parallel Admissions) so that I graduate with the full RNCP Level 6 Bachelor's degree (180 ECTS) in 1 year?
+2. Exact 2027/28 Non-EU Fees & Deposit: Referring to your published non-EU rate of €10,800/year (plus €450 admission fee and €130 intake fee), please confirm the 2027/28 total, the exact pre-visa deposit required for Campus France Bangladesh, and whether instalments are permitted for non-EU students.
+3. Visa-Refusal Refund Policy: In the event of a VLS-TS visa refusal by the French Embassy in Dhaka, please confirm in writing the exact refund terms and any non-refundable deductions.
+4. English Requirement (IELTS 6.0): Your admissions page specifies IELTS 6.0 (TOEFL iBT 80) for the English Bachelor track. Does an English-assessed UK OTHM diploma waive this test, or is IELTS 6.0 strictly mandatory?
+5. Master's / Eiffel Scholarship Pathway: After graduating with the Vatel Bordeaux Bachelor's degree, would I be eligible to apply for Master's programmes in France (including French public universities / IAEs or Vatel Bordeaux MBA with Eiffel Scholarship nomination)?
+
+I have attached my updated CV (listing all 12 OTHM units) for preliminary assessment. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_be",
+        region: "schengen",
+        group: "Tier 2 — Direct France, Belgium & Switzerland",
+        name: "8. Vatel Brussels (Belgium — HIGH VISA RISK)",
+        sub: "€12,000 (2027/28) + €450 Reg · NOT Recognised by Belgium!",
+        badgeText: "RED ALERT: Visa Risk",
+        badgeType: "red",
+        alertTitle: "RED ALERT — Vatel Brussels Is NOT Officially Recognised by Belgium!",
+        alertBody: "Vatel Brussels' OWN FAQ admits: 'Its titles are not officially recognized by the French-speaking Community of Belgium' (certified only by French RNCP). Non-EU students applying for a Belgian Type D student visa at unrecognised private institutions face severe visa refusal risks & stricter sponsor/solvency rules! Also 2027/28 tuition is €12,000 + €450 (higher than Nîmes & Bordeaux in France!). Only email to verify if they have special Belgian visa authorisation — otherwise choose Vatel Nîmes/Bordeaux instead.",
+        to: "admissions@vatel-brussels.be",
+        cc: "",
+        subject: "Sept 2027 Parallel Year 3 & Non-EU Belgian Student Visa Verification — UK OTHM Level 5 THM",
+        body: `Dear Ms. Le Gros and Vatel Brussels Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+Before considering an application for September 2027 (English track, published 2027/28 tuition €12,000 + €450 registration), I require written clarification on four critical compliance points:
+
+1. Non-EU Student Visa Eligibility (Belgian Recognition): Your FAQ transparently states that Vatel Brussels titles are French RNCP-certified and not officially recognised by the French-speaking Community of Belgium. Can a non-EU Bangladeshi applicant legally obtain a Belgian Long-Stay Type D Student Visa for Vatel Brussels (and do you hold special Immigration Office authorisation), or are non-EU visa applications subject to extra refusal risks?
+2. Direct Bachelor Year 3 (Parallel Admission): Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma qualify for direct 1-year Year 3 entry into the English-taught Bachelor in Hospitality Management?
+3. Pre-Visa Payment & Visa-Refusal Refund: What upfront deposit is required for the visa admission letter (given monthly/quarterly payment is noted on the website), and what exact refund applies if the Belgian Embassy refuses the visa?
+4. Master's Progression to France: Confirm that Year 3 direct-entry graduates receive the full French State RNCP Level 6 + Europass/Eurhodip EQF Level 6 documentation recognised for Master's admission in France.
+
+I have attached my updated CV (listing all 12 OTHM units) for preliminary review. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      },
+      {
+        id: "vatel_ch",
+        region: "schengen",
+        group: "Tier 2 — Direct France, Belgium & Switzerland",
+        name: "9. Vatel Switzerland (Martigny)",
+        sub: "CHF 15,900+ Tuition · High Proof (~57.4L) · CHF 2,390/mo Internship",
+        badgeText: "High Cost (~57L Peak)",
+        badgeType: "amber",
+        alertTitle: "Devil's Advocate Check — Vatel Switzerland (CHF 21k Living Proof + ES vs HES Distinction)",
+        alertBody: "Much cheaper than SHMS (CHF 92.9k!), with base tuition cited around CHF 15,900 and Swiss internships paying CHF 2,390 gross/month! HOWEVER: (1) Swiss Embassy Dhaka requires ~CHF 21,000/yr living proof on top of tuition (peak proof ~57.42L BDT — way above 30–35L budget!), (2) Vatel's cantonal 40% subsidy applies ONLY to Swiss/Liechtenstein residents, NOT Bangladeshis, and (3) check carefully whether Year 3 awards a Swiss ES vocational diploma vs. academic Bachelor (180 ECTS) accepted by French public universities.",
+        to: "admissions@vatel.ch",
+        cc: "",
+        subject: "Sept 2027 Bachelor Year 3 Direct Entry & Exact Non-EU Cost Check — UK OTHM Level 5 THM (120 ECTS)",
+        body: `Dear Ms. Sounigo, Ms. Duay, and Vatel Switzerland Admissions Team,
+
+I am a Bangladeshi hospitality student residing in Dhaka completing the UK Ofqual-regulated OTHM Level 5 Extended Diploma in Tourism and Hospitality Management (Ofqual QAN: 610/0336/0 | 240 UK Credits / 120 ECTS, OTHM LRN: 260716054) in February 2027. I also hold DELF A1 in French and am sitting for DELF A2 in December 2026.
+
+Before considering an application for September 2027 (English track at Martigny), could you kindly confirm the following five points in writing:
+
+1. Direct Bachelor Year 3 Eligibility: Will my 120-ECTS UK Ofqual OTHM Level 5 Extended Diploma qualify for direct 1-year Year 3 entry (Semester 5 academic + Semester 6 paid Swiss internship at CHF 2,390 gross/month), without Year 1 or Year 2 placement?
+2. Exact 2027/28 Non-EU All-In Fees & Deposit: Please provide the exact 2027/28 Year 3 tuition fee in CHF (understanding that AES cantonal subsidies do not apply to non-EU students), campus room/board costs (if included or separate), pre-visa deposit, and written refund policy upon Swiss Type D visa refusal.
+3. ES (École Supérieure) vs. Academic Bachelor Recognition for France Master's: Your FAQ distinguishes between Swiss federal ES (higher vocational) and HES degrees. Please clarify the exact degree title(s) awarded to Year 3 direct-entry graduates (French RNCP Level 6 / Eurhodip EQF 6 / Swiss ES) and whether graduates cleanly qualify for French public university / IAE Master's admission.
+4. Non-EU Internship Work Permit: For Bangladeshi students entering directly in Year 3, is a paid 5–6 month Semester 6 internship in Switzerland guaranteed with cantonal work authorisation?
+5. English & Swiss Embassy Proof of Funds: Does IELTS Academic 6.0 (or 5.5) satisfy entry, and what exact bank proof of funds is required by Valais cantonal authorities for a 1-year Year 3 student?
+
+I have attached my updated CV (listing all 12 OTHM units) for your assessment. Thank you very much.
+
+Kind regards,
+
+Shahriar Ahmed
+Dhaka, Bangladesh
+Phone / WhatsApp: +880 1533-151948
+Email: scoutshahriarahmed@gmail.com`
+      }
+    ];
+
+    const STORE_KEY = "shahriar_vatel_global_sent_v1";
+    let sentMap = {};
+    try { sentMap = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch (e) { sentMap = {}; }
+
+    const edits = {};
+    DRAFTS.forEach(d => { edits[d.id] = { to: d.to, cc: d.cc, subject: d.subject, body: d.body }; });
+
+    let currentFilter = "all";
+    let activeId = DRAFTS[0].id;
+
+    const sidebarEl = document.getElementById("sidebar");
+    const toInput = document.getElementById("toInput");
+    const ccInput = document.getElementById("ccInput");
+    const subjectInput = document.getElementById("subjectInput");
+    const bodyInput = document.getElementById("bodyInput");
+    const sentCheck = document.getElementById("sentCheck");
+    const toastEl = document.getElementById("toast");
+
+    function updateSentCounter() {
+      const n = DRAFTS.filter(d => sentMap[d.id]).length;
+      document.getElementById("sentCount").textContent = `Sent: ${n} / ${DRAFTS.length}`;
+    }
+
+    function saveEdits() {
+      edits[activeId] = {
+        to: toInput.value,
+        cc: ccInput.value,
+        subject: subjectInput.value,
+        body: bodyInput.value
+      };
+    }
+
+    function setFilter(f, btn) {
+      saveEdits();
+      currentFilter = f;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const visible = DRAFTS.filter(d => f === "all" || d.region === f);
+      if (visible.length && !visible.some(d => d.id === activeId)) {
+        activeId = visible[0].id;
+      }
+      renderSidebar();
+      renderCanvas();
+    }
+
+    function renderSidebar() {
+      sidebarEl.innerHTML = "";
+      let lastGroup = "";
+      DRAFTS.filter(d => currentFilter === "all" || d.region === currentFilter).forEach(d => {
+        if (d.group !== lastGroup) {
+          const g = document.createElement("div");
+          g.className = "group-label";
+          g.textContent = d.group;
+          sidebarEl.appendChild(g);
+          lastGroup = d.group;
+        }
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "inst-btn" + (d.id === activeId ? " active" : "") + (sentMap[d.id] ? " is-sent" : "");
+        btn.onclick = () => { saveEdits(); activeId = d.id; renderSidebar(); renderCanvas(); };
+        btn.innerHTML = `
+          <div class="inst-top">
+            <span class="inst-name">${sentMap[d.id] ? "✓ " : ""}${d.name}</span>
+            <span class="badge badge-${d.badgeType}">${d.badgeText}</span>
+          </div>
+          <span class="inst-sub">${d.sub}</span>
+        `;
+        sidebarEl.appendChild(btn);
+      });
+    }
+
+    function renderCanvas() {
+      const d = DRAFTS.find(x => x.id === activeId);
+      const cur = edits[activeId];
+      document.getElementById("cTitle").textContent = d.name;
+      document.getElementById("cSub").textContent = d.sub;
+      sentCheck.checked = !!sentMap[activeId];
+
+      const ab = document.getElementById("alertBox");
+      ab.className = "alert-box " + d.badgeType;
+      document.getElementById("alertTitle").textContent = d.alertTitle;
+      document.getElementById("alertBody").textContent = d.alertBody;
+
+      toInput.value = cur.to;
+      ccInput.value = cur.cc;
+      subjectInput.value = cur.subject;
+      bodyInput.value = cur.body;
+    }
+
+    function toggleSentCurrent(val) {
+      sentMap[activeId] = val;
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(sentMap)); } catch (e) {}
+      renderSidebar();
+      updateSentCounter();
+    }
+
+    function resetDraft() {
+      const orig = DRAFTS.find(x => x.id === activeId);
+      edits[activeId] = { to: orig.to, cc: orig.cc, subject: orig.subject, body: orig.body };
+      renderCanvas();
+      showToast("Draft reset.");
+    }
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      setTimeout(() => toastEl.classList.remove("show"), 2000);
+    }
+
+    function copyPart(mode) {
+      saveEdits();
+      const cur = edits[activeId];
+      const text = mode === "all"
+        ? `To: ${cur.to}\n${cur.cc ? "CC: " + cur.cc + "\n" : ""}Subject: ${cur.subject}\n\n${cur.body}`
+        : cur.body;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(mode === "all" ? "Full email copied!" : "Body copied!"));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("Copied!");
+      }
+    }
+
+    function openMail() {
+      saveEdits();
+      const cur = edits[activeId];
+      const params = [];
+      if (cur.cc.trim()) params.push("cc=" + encodeURIComponent(cur.cc.trim()));
+      params.push("subject=" + encodeURIComponent(cur.subject));
+      params.push("body=" + encodeURIComponent(cur.body));
+      window.location.href = `mailto:${encodeURIComponent(cur.to.trim())}?${params.join("&")}`;
+    }
+
+    [toInput, ccInput, subjectInput, bodyInput].forEach(el => el.addEventListener("input", saveEdits));
+
+    renderSidebar();
+    renderCanvas();
+    updateSentCounter();
+  </script>
+</body>
+</html>
